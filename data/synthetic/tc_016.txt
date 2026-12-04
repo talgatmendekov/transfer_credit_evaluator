@@ -1,0 +1,15 @@
+Университет: Partner University A (СИНТЕТИЧЕСКИЙ)
+Дисциплина: INF477 — Microeconomics
+Кредиты ECTS: 4
+Трудоёмкость, часов: 120
+Курс: 2
+Темы дисциплины:
+1. basics of supply and demand
+2. producer theory
+3. introduction to market structures
+4. introduction to game theory fundamentals
+5. consumer theory
+
+Выписка из зачётной книжки:
+Оценка: 4
+Год окончания: 2026

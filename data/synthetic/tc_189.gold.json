@@ -1,0 +1,27 @@
+{
+ "kind": "unrelated",
+ "target": null,
+ "gold_decision": "none",
+ "record": {
+  "university": "Partner University C",
+  "code": "CMP401",
+  "title": "World History",
+  "ects": 4,
+  "hours": 120,
+  "year_level": 3,
+  "topics": [
+   "decolonization in practice",
+   "cold war",
+   "the middle ages",
+   "introduction to ancient civilizations and applications",
+   "basics of industrial revolution concepts",
+   "introduction to world wars concepts"
+  ],
+  "grade": "A-",
+  "year_taken": 2025
+ },
+ "ru_title": null,
+ "ru_topics": null,
+ "id": "tc_189",
+ "layout": "english"
+}

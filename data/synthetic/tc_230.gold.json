@@ -1,0 +1,36 @@
+{
+ "kind": "equivalent",
+ "target": "CS303",
+ "gold_decision": "none",
+ "record": {
+  "university": "Partner University A",
+  "code": "CSE339",
+  "title": "Principles of Web Development",
+  "ects": 5,
+  "hours": 150,
+  "year_level": 3,
+  "topics": [
+   "JavaScript in practice",
+   "introduction to HTML and CSS in practice",
+   "basics of web frameworks",
+   "advanced authentication on the web",
+   "basics of client server architecture in practice",
+   "deployment",
+   "responsive design"
+  ],
+  "grade": "C",
+  "year_taken": 2017
+ },
+ "ru_title": "Веб-разработка",
+ "ru_topics": [
+  "JavaScript",
+  "HTML и CSS",
+  "веб-фреймворки",
+  "аутентификация в вебе",
+  "клиент-серверная архитектура",
+  "развёртывание приложений",
+  "адаптивный дизайн"
+ ],
+ "id": "tc_230",
+ "layout": "prose"
+}

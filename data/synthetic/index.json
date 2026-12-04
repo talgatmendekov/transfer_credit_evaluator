@@ -1,0 +1,1922 @@
+[
+ {
+  "id": "tc_000",
+  "layout": "english",
+  "kind": "equivalent",
+  "target": "CS402",
+  "gold_decision": "full",
+  "split": "test"
+ },
+ {
+  "id": "tc_001",
+  "layout": "russian",
+  "kind": "equivalent",
+  "target": "CS301",
+  "gold_decision": "full",
+  "split": "train"
+ },
+ {
+  "id": "tc_002",
+  "layout": "prose",
+  "kind": "partial",
+  "target": "CS303",
+  "gold_decision": "elective",
+  "split": "train"
+ },
+ {
+  "id": "tc_003",
+  "layout": "english",
+  "kind": "partial",
+  "target": "CS301",
+  "gold_decision": "none",
+  "split": "train"
+ },
+ {
+  "id": "tc_004",
+  "layout": "russian",
+  "kind": "equivalent",
+  "target": "CS301",
+  "gold_decision": "full",
+  "split": "dev"
+ },
+ {
+  "id": "tc_005",
+  "layout": "prose",
+  "kind": "unrelated",
+  "target": null,
+  "gold_decision": "none",
+  "split": "test"
+ },
+ {
+  "id": "tc_006",
+  "layout": "english",
+  "kind": "equivalent",
+  "target": "MATH101",
+  "gold_decision": "elective",
+  "split": "train"
+ },
+ {
+  "id": "tc_007",
+  "layout": "russian",
+  "kind": "equivalent",
+  "target": "MATH101",
+  "gold_decision": "full",
+  "split": "train"
+ },
+ {
+  "id": "tc_008",
+  "layout": "prose",
+  "kind": "partial",
+  "target": "CS303",
+  "gold_decision": "elective",
+  "split": "train"
+ },
+ {
+  "id": "tc_009",
+  "layout": "english",
+  "kind": "partial",
+  "target": "CS302",
+  "gold_decision": "elective",
+  "split": "dev"
+ },
+ {
+  "id": "tc_010",
+  "layout": "russian",
+  "kind": "equivalent",
+  "target": "MATH101",
+  "gold_decision": "full",
+  "split": "test"
+ },
+ {
+  "id": "tc_011",
+  "layout": "prose",
+  "kind": "partial",
+  "target": "CS102",
+  "gold_decision": "elective",
+  "split": "train"
+ },
+ {
+  "id": "tc_012",
+  "layout": "english",
+  "kind": "partial",
+  "target": "MATH201",
+  "gold_decision": "elective",
+  "split": "train"
+ },
+ {
+  "id": "tc_013",
+  "layout": "russian",
+  "kind": "partial",
+  "target": "CS101",
+  "gold_decision": "elective",
+  "split": "train"
+ },
+ {
+  "id": "tc_014",
+  "layout": "prose",
+  "kind": "unrelated",
+  "target": null,
+  "gold_decision": "none",
+  "split": "dev"
+ },
+ {
+  "id": "tc_015",
+  "layout": "english",
+  "kind": "partial",
+  "target": "CS403",
+  "gold_decision": "elective",
+  "split": "test"
+ },
+ {
+  "id": "tc_016",
+  "layout": "russian",
+  "kind": "unrelated",
+  "target": null,
+  "gold_decision": "none",
+  "split": "train"
+ },
+ {
+  "id": "tc_017",
+  "layout": "prose",
+  "kind": "equivalent",
+  "target": "CS302",
+  "gold_decision": "elective",
+  "split": "train"
+ },
+ {
+  "id": "tc_018",
+  "layout": "english",
+  "kind": "unrelated",
+  "target": null,
+  "gold_decision": "none",
+  "split": "train"
+ },
+ {
+  "id": "tc_019",
+  "layout": "russian",
+  "kind": "partial",
+  "target": "CS202",
+  "gold_decision": "none",
+  "split": "dev"
+ },
+ {
+  "id": "tc_020",
+  "layout": "prose",
+  "kind": "equivalent",
+  "target": "CS402",
+  "gold_decision": "full",
+  "split": "test"
+ },
+ {
+  "id": "tc_021",
+  "layout": "english",
+  "kind": "equivalent",
+  "target": "CS102",
+  "gold_decision": "full",
+  "split": "train"
+ },
+ {
+  "id": "tc_022",
+  "layout": "russian",
+  "kind": "partial",
+  "target": "CS402",
+  "gold_decision": "elective",
+  "split": "train"
+ },
+ {
+  "id": "tc_023",
+  "layout": "prose",
+  "kind": "equivalent",
+  "target": "CS304",
+  "gold_decision": "none",
+  "split": "train"
+ },
+ {
+  "id": "tc_024",
+  "layout": "english",
+  "kind": "equivalent",
+  "target": "CS303",
+  "gold_decision": "none",
+  "split": "dev"
+ },
+ {
+  "id": "tc_025",
+  "layout": "russian",
+  "kind": "unrelated",
+  "target": null,
+  "gold_decision": "none",
+  "split": "test"
+ },
+ {
+  "id": "tc_026",
+  "layout": "prose",
+  "kind": "equivalent",
+  "target": "CS301",
+  "gold_decision": "full",
+  "split": "train"
+ },
+ {
+  "id": "tc_027",
+  "layout": "english",
+  "kind": "equivalent",
+  "target": "CS303",
+  "gold_decision": "full",
+  "split": "train"
+ },
+ {
+  "id": "tc_028",
+  "layout": "russian",
+  "kind": "partial",
+  "target": "CS303",
+  "gold_decision": "elective",
+  "split": "train"
+ },
+ {
+  "id": "tc_029",
+  "layout": "prose",
+  "kind": "unrelated",
+  "target": null,
+  "gold_decision": "none",
+  "split": "dev"
+ },
+ {
+  "id": "tc_030",
+  "layout": "english",
+  "kind": "equivalent",
+  "target": "CS301",
+  "gold_decision": "elective",
+  "split": "test"
+ },
+ {
+  "id": "tc_031",
+  "layout": "russian",
+  "kind": "equivalent",
+  "target": "CS302",
+  "gold_decision": "none",
+  "split": "train"
+ },
+ {
+  "id": "tc_032",
+  "layout": "prose",
+  "kind": "equivalent",
+  "target": "CS401",
+  "gold_decision": "none",
+  "split": "train"
+ },
+ {
+  "id": "tc_033",
+  "layout": "english",
+  "kind": "equivalent",
+  "target": "CS303",
+  "gold_decision": "full",
+  "split": "train"
+ },
+ {
+  "id": "tc_034",
+  "layout": "russian",
+  "kind": "partial",
+  "target": "CS201",
+  "gold_decision": "none",
+  "split": "dev"
+ },
+ {
+  "id": "tc_035",
+  "layout": "prose",
+  "kind": "unrelated",
+  "target": null,
+  "gold_decision": "none",
+  "split": "test"
+ },
+ {
+  "id": "tc_036",
+  "layout": "english",
+  "kind": "unrelated",
+  "target": null,
+  "gold_decision": "none",
+  "split": "train"
+ },
+ {
+  "id": "tc_037",
+  "layout": "russian",
+  "kind": "unrelated",
+  "target": null,
+  "gold_decision": "none",
+  "split": "train"
+ },
+ {
+  "id": "tc_038",
+  "layout": "prose",
+  "kind": "equivalent",
+  "target": "CS102",
+  "gold_decision": "none",
+  "split": "train"
+ },
+ {
+  "id": "tc_039",
+  "layout": "english",
+  "kind": "partial",
+  "target": "MATH101",
+  "gold_decision": "elective",
+  "split": "dev"
+ },
+ {
+  "id": "tc_040",
+  "layout": "russian",
+  "kind": "equivalent",
+  "target": "CS303",
+  "gold_decision": "none",
+  "split": "test"
+ },
+ {
+  "id": "tc_041",
+  "layout": "prose",
+  "kind": "unrelated",
+  "target": null,
+  "gold_decision": "none",
+  "split": "train"
+ },
+ {
+  "id": "tc_042",
+  "layout": "english",
+  "kind": "equivalent",
+  "target": "CS102",
+  "gold_decision": "full",
+  "split": "train"
+ },
+ {
+  "id": "tc_043",
+  "layout": "russian",
+  "kind": "partial",
+  "target": "CS401",
+  "gold_decision": "none",
+  "split": "train"
+ },
+ {
+  "id": "tc_044",
+  "layout": "prose",
+  "kind": "unrelated",
+  "target": null,
+  "gold_decision": "none",
+  "split": "dev"
+ },
+ {
+  "id": "tc_045",
+  "layout": "english",
+  "kind": "partial",
+  "target": "CS303",
+  "gold_decision": "elective",
+  "split": "test"
+ },
+ {
+  "id": "tc_046",
+  "layout": "russian",
+  "kind": "partial",
+  "target": "MATH201",
+  "gold_decision": "elective",
+  "split": "train"
+ },
+ {
+  "id": "tc_047",
+  "layout": "prose",
+  "kind": "equivalent",
+  "target": "CS102",
+  "gold_decision": "full",
+  "split": "train"
+ },
+ {
+  "id": "tc_048",
+  "layout": "english",
+  "kind": "partial",
+  "target": "CS202",
+  "gold_decision": "none",
+  "split": "train"
+ },
+ {
+  "id": "tc_049",
+  "layout": "russian",
+  "kind": "equivalent",
+  "target": "CS401",
+  "gold_decision": "full",
+  "split": "dev"
+ },
+ {
+  "id": "tc_050",
+  "layout": "prose",
+  "kind": "equivalent",
+  "target": "MATH202",
+  "gold_decision": "full",
+  "split": "test"
+ },
+ {
+  "id": "tc_051",
+  "layout": "english",
+  "kind": "unrelated",
+  "target": null,
+  "gold_decision": "none",
+  "split": "train"
+ },
+ {
+  "id": "tc_052",
+  "layout": "russian",
+  "kind": "partial",
+  "target": "CS401",
+  "gold_decision": "elective",
+  "split": "train"
+ },
+ {
+  "id": "tc_053",
+  "layout": "prose",
+  "kind": "partial",
+  "target": "MATH201",
+  "gold_decision": "elective",
+  "split": "train"
+ },
+ {
+  "id": "tc_054",
+  "layout": "english",
+  "kind": "unrelated",
+  "target": null,
+  "gold_decision": "none",
+  "split": "dev"
+ },
+ {
+  "id": "tc_055",
+  "layout": "russian",
+  "kind": "equivalent",
+  "target": "CS101",
+  "gold_decision": "full",
+  "split": "test"
+ },
+ {
+  "id": "tc_056",
+  "layout": "prose",
+  "kind": "equivalent",
+  "target": "MATH101",
+  "gold_decision": "elective",
+  "split": "train"
+ },
+ {
+  "id": "tc_057",
+  "layout": "english",
+  "kind": "unrelated",
+  "target": null,
+  "gold_decision": "none",
+  "split": "train"
+ },
+ {
+  "id": "tc_058",
+  "layout": "russian",
+  "kind": "equivalent",
+  "target": "CS201",
+  "gold_decision": "full",
+  "split": "train"
+ },
+ {
+  "id": "tc_059",
+  "layout": "prose",
+  "kind": "equivalent",
+  "target": "CS202",
+  "gold_decision": "full",
+  "split": "dev"
+ },
+ {
+  "id": "tc_060",
+  "layout": "english",
+  "kind": "unrelated",
+  "target": null,
+  "gold_decision": "none",
+  "split": "test"
+ },
+ {
+  "id": "tc_061",
+  "layout": "russian",
+  "kind": "equivalent",
+  "target": "CS202",
+  "gold_decision": "full",
+  "split": "train"
+ },
+ {
+  "id": "tc_062",
+  "layout": "prose",
+  "kind": "partial",
+  "target": "CS302",
+  "gold_decision": "elective",
+  "split": "train"
+ },
+ {
+  "id": "tc_063",
+  "layout": "english",
+  "kind": "partial",
+  "target": "CS302",
+  "gold_decision": "elective",
+  "split": "train"
+ },
+ {
+  "id": "tc_064",
+  "layout": "russian",
+  "kind": "partial",
+  "target": "CS304",
+  "gold_decision": "elective",
+  "split": "dev"
+ },
+ {
+  "id": "tc_065",
+  "layout": "prose",
+  "kind": "equivalent",
+  "target": "CS302",
+  "gold_decision": "full",
+  "split": "test"
+ },
+ {
+  "id": "tc_066",
+  "layout": "english",
+  "kind": "equivalent",
+  "target": "CS402",
+  "gold_decision": "none",
+  "split": "train"
+ },
+ {
+  "id": "tc_067",
+  "layout": "russian",
+  "kind": "equivalent",
+  "target": "CS401",
+  "gold_decision": "elective",
+  "split": "train"
+ },
+ {
+  "id": "tc_068",
+  "layout": "prose",
+  "kind": "equivalent",
+  "target": "CS102",
+  "gold_decision": "full",
+  "split": "train"
+ },
+ {
+  "id": "tc_069",
+  "layout": "english",
+  "kind": "equivalent",
+  "target": "MATH101",
+  "gold_decision": "full",
+  "split": "dev"
+ },
+ {
+  "id": "tc_070",
+  "layout": "russian",
+  "kind": "unrelated",
+  "target": null,
+  "gold_decision": "none",
+  "split": "test"
+ },
+ {
+  "id": "tc_071",
+  "layout": "prose",
+  "kind": "partial",
+  "target": "CS101",
+  "gold_decision": "elective",
+  "split": "train"
+ },
+ {
+  "id": "tc_072",
+  "layout": "english",
+  "kind": "equivalent",
+  "target": "CS401",
+  "gold_decision": "elective",
+  "split": "train"
+ },
+ {
+  "id": "tc_073",
+  "layout": "russian",
+  "kind": "equivalent",
+  "target": "MATH101",
+  "gold_decision": "full",
+  "split": "train"
+ },
+ {
+  "id": "tc_074",
+  "layout": "prose",
+  "kind": "equivalent",
+  "target": "CS102",
+  "gold_decision": "full",
+  "split": "dev"
+ },
+ {
+  "id": "tc_075",
+  "layout": "english",
+  "kind": "equivalent",
+  "target": "MATH201",
+  "gold_decision": "elective",
+  "split": "test"
+ },
+ {
+  "id": "tc_076",
+  "layout": "russian",
+  "kind": "equivalent",
+  "target": "CS303",
+  "gold_decision": "full",
+  "split": "train"
+ },
+ {
+  "id": "tc_077",
+  "layout": "prose",
+  "kind": "unrelated",
+  "target": null,
+  "gold_decision": "none",
+  "split": "train"
+ },
+ {
+  "id": "tc_078",
+  "layout": "english",
+  "kind": "equivalent",
+  "target": "CS403",
+  "gold_decision": "none",
+  "split": "train"
+ },
+ {
+  "id": "tc_079",
+  "layout": "russian",
+  "kind": "unrelated",
+  "target": null,
+  "gold_decision": "none",
+  "split": "dev"
+ },
+ {
+  "id": "tc_080",
+  "layout": "prose",
+  "kind": "equivalent",
+  "target": "CS101",
+  "gold_decision": "none",
+  "split": "test"
+ },
+ {
+  "id": "tc_081",
+  "layout": "english",
+  "kind": "equivalent",
+  "target": "CS403",
+  "gold_decision": "none",
+  "split": "train"
+ },
+ {
+  "id": "tc_082",
+  "layout": "russian",
+  "kind": "equivalent",
+  "target": "MATH201",
+  "gold_decision": "full",
+  "split": "train"
+ },
+ {
+  "id": "tc_083",
+  "layout": "prose",
+  "kind": "equivalent",
+  "target": "CS304",
+  "gold_decision": "full",
+  "split": "train"
+ },
+ {
+  "id": "tc_084",
+  "layout": "english",
+  "kind": "equivalent",
+  "target": "MATH101",
+  "gold_decision": "full",
+  "split": "dev"
+ },
+ {
+  "id": "tc_085",
+  "layout": "russian",
+  "kind": "partial",
+  "target": "MATH201",
+  "gold_decision": "elective",
+  "split": "test"
+ },
+ {
+  "id": "tc_086",
+  "layout": "prose",
+  "kind": "partial",
+  "target": "CS403",
+  "gold_decision": "elective",
+  "split": "train"
+ },
+ {
+  "id": "tc_087",
+  "layout": "english",
+  "kind": "equivalent",
+  "target": "CS102",
+  "gold_decision": "elective",
+  "split": "train"
+ },
+ {
+  "id": "tc_088",
+  "layout": "russian",
+  "kind": "equivalent",
+  "target": "CS101",
+  "gold_decision": "full",
+  "split": "train"
+ },
+ {
+  "id": "tc_089",
+  "layout": "prose",
+  "kind": "unrelated",
+  "target": null,
+  "gold_decision": "none",
+  "split": "dev"
+ },
+ {
+  "id": "tc_090",
+  "layout": "english",
+  "kind": "partial",
+  "target": "CS401",
+  "gold_decision": "elective",
+  "split": "test"
+ },
+ {
+  "id": "tc_091",
+  "layout": "russian",
+  "kind": "partial",
+  "target": "CS201",
+  "gold_decision": "none",
+  "split": "train"
+ },
+ {
+  "id": "tc_092",
+  "layout": "prose",
+  "kind": "equivalent",
+  "target": "MATH201",
+  "gold_decision": "full",
+  "split": "train"
+ },
+ {
+  "id": "tc_093",
+  "layout": "english",
+  "kind": "equivalent",
+  "target": "CS102",
+  "gold_decision": "full",
+  "split": "train"
+ },
+ {
+  "id": "tc_094",
+  "layout": "russian",
+  "kind": "equivalent",
+  "target": "MATH202",
+  "gold_decision": "full",
+  "split": "dev"
+ },
+ {
+  "id": "tc_095",
+  "layout": "prose",
+  "kind": "equivalent",
+  "target": "CS201",
+  "gold_decision": "none",
+  "split": "test"
+ },
+ {
+  "id": "tc_096",
+  "layout": "english",
+  "kind": "unrelated",
+  "target": null,
+  "gold_decision": "none",
+  "split": "train"
+ },
+ {
+  "id": "tc_097",
+  "layout": "russian",
+  "kind": "partial",
+  "target": "CS102",
+  "gold_decision": "elective",
+  "split": "train"
+ },
+ {
+  "id": "tc_098",
+  "layout": "prose",
+  "kind": "partial",
+  "target": "CS102",
+  "gold_decision": "elective",
+  "split": "train"
+ },
+ {
+  "id": "tc_099",
+  "layout": "english",
+  "kind": "unrelated",
+  "target": null,
+  "gold_decision": "none",
+  "split": "dev"
+ },
+ {
+  "id": "tc_100",
+  "layout": "russian",
+  "kind": "partial",
+  "target": "CS403",
+  "gold_decision": "elective",
+  "split": "test"
+ },
+ {
+  "id": "tc_101",
+  "layout": "prose",
+  "kind": "equivalent",
+  "target": "CS301",
+  "gold_decision": "full",
+  "split": "train"
+ },
+ {
+  "id": "tc_102",
+  "layout": "english",
+  "kind": "equivalent",
+  "target": "CS402",
+  "gold_decision": "none",
+  "split": "train"
+ },
+ {
+  "id": "tc_103",
+  "layout": "russian",
+  "kind": "unrelated",
+  "target": null,
+  "gold_decision": "none",
+  "split": "train"
+ },
+ {
+  "id": "tc_104",
+  "layout": "prose",
+  "kind": "equivalent",
+  "target": "CS402",
+  "gold_decision": "none",
+  "split": "dev"
+ },
+ {
+  "id": "tc_105",
+  "layout": "english",
+  "kind": "equivalent",
+  "target": "CS301",
+  "gold_decision": "full",
+  "split": "test"
+ },
+ {
+  "id": "tc_106",
+  "layout": "russian",
+  "kind": "partial",
+  "target": "MATH201",
+  "gold_decision": "none",
+  "split": "train"
+ },
+ {
+  "id": "tc_107",
+  "layout": "prose",
+  "kind": "equivalent",
+  "target": "MATH201",
+  "gold_decision": "none",
+  "split": "train"
+ },
+ {
+  "id": "tc_108",
+  "layout": "english",
+  "kind": "partial",
+  "target": "MATH101",
+  "gold_decision": "none",
+  "split": "train"
+ },
+ {
+  "id": "tc_109",
+  "layout": "russian",
+  "kind": "equivalent",
+  "target": "CS101",
+  "gold_decision": "none",
+  "split": "dev"
+ },
+ {
+  "id": "tc_110",
+  "layout": "prose",
+  "kind": "unrelated",
+  "target": null,
+  "gold_decision": "none",
+  "split": "test"
+ },
+ {
+  "id": "tc_111",
+  "layout": "english",
+  "kind": "equivalent",
+  "target": "CS304",
+  "gold_decision": "elective",
+  "split": "train"
+ },
+ {
+  "id": "tc_112",
+  "layout": "russian",
+  "kind": "unrelated",
+  "target": null,
+  "gold_decision": "none",
+  "split": "train"
+ },
+ {
+  "id": "tc_113",
+  "layout": "prose",
+  "kind": "equivalent",
+  "target": "CS102",
+  "gold_decision": "full",
+  "split": "train"
+ },
+ {
+  "id": "tc_114",
+  "layout": "english",
+  "kind": "equivalent",
+  "target": "CS202",
+  "gold_decision": "none",
+  "split": "dev"
+ },
+ {
+  "id": "tc_115",
+  "layout": "russian",
+  "kind": "partial",
+  "target": "MATH202",
+  "gold_decision": "elective",
+  "split": "test"
+ },
+ {
+  "id": "tc_116",
+  "layout": "prose",
+  "kind": "equivalent",
+  "target": "CS202",
+  "gold_decision": "full",
+  "split": "train"
+ },
+ {
+  "id": "tc_117",
+  "layout": "english",
+  "kind": "equivalent",
+  "target": "CS402",
+  "gold_decision": "full",
+  "split": "train"
+ },
+ {
+  "id": "tc_118",
+  "layout": "russian",
+  "kind": "partial",
+  "target": "CS304",
+  "gold_decision": "none",
+  "split": "train"
+ },
+ {
+  "id": "tc_119",
+  "layout": "prose",
+  "kind": "partial",
+  "target": "MATH101",
+  "gold_decision": "none",
+  "split": "dev"
+ },
+ {
+  "id": "tc_120",
+  "layout": "english",
+  "kind": "unrelated",
+  "target": null,
+  "gold_decision": "none",
+  "split": "test"
+ },
+ {
+  "id": "tc_121",
+  "layout": "russian",
+  "kind": "equivalent",
+  "target": "CS301",
+  "gold_decision": "full",
+  "split": "train"
+ },
+ {
+  "id": "tc_122",
+  "layout": "prose",
+  "kind": "partial",
+  "target": "CS403",
+  "gold_decision": "none",
+  "split": "train"
+ },
+ {
+  "id": "tc_123",
+  "layout": "english",
+  "kind": "partial",
+  "target": "CS403",
+  "gold_decision": "none",
+  "split": "train"
+ },
+ {
+  "id": "tc_124",
+  "layout": "russian",
+  "kind": "partial",
+  "target": "CS401",
+  "gold_decision": "none",
+  "split": "dev"
+ },
+ {
+  "id": "tc_125",
+  "layout": "prose",
+  "kind": "equivalent",
+  "target": "CS101",
+  "gold_decision": "elective",
+  "split": "test"
+ },
+ {
+  "id": "tc_126",
+  "layout": "english",
+  "kind": "equivalent",
+  "target": "CS202",
+  "gold_decision": "none",
+  "split": "train"
+ },
+ {
+  "id": "tc_127",
+  "layout": "russian",
+  "kind": "equivalent",
+  "target": "CS402",
+  "gold_decision": "full",
+  "split": "train"
+ },
+ {
+  "id": "tc_128",
+  "layout": "prose",
+  "kind": "equivalent",
+  "target": "CS402",
+  "gold_decision": "full",
+  "split": "train"
+ },
+ {
+  "id": "tc_129",
+  "layout": "english",
+  "kind": "partial",
+  "target": "CS102",
+  "gold_decision": "elective",
+  "split": "dev"
+ },
+ {
+  "id": "tc_130",
+  "layout": "russian",
+  "kind": "equivalent",
+  "target": "CS401",
+  "gold_decision": "full",
+  "split": "test"
+ },
+ {
+  "id": "tc_131",
+  "layout": "prose",
+  "kind": "equivalent",
+  "target": "CS401",
+  "gold_decision": "full",
+  "split": "train"
+ },
+ {
+  "id": "tc_132",
+  "layout": "english",
+  "kind": "unrelated",
+  "target": null,
+  "gold_decision": "none",
+  "split": "train"
+ },
+ {
+  "id": "tc_133",
+  "layout": "russian",
+  "kind": "partial",
+  "target": "CS403",
+  "gold_decision": "none",
+  "split": "train"
+ },
+ {
+  "id": "tc_134",
+  "layout": "prose",
+  "kind": "partial",
+  "target": "CS301",
+  "gold_decision": "elective",
+  "split": "dev"
+ },
+ {
+  "id": "tc_135",
+  "layout": "english",
+  "kind": "equivalent",
+  "target": "CS101",
+  "gold_decision": "elective",
+  "split": "test"
+ },
+ {
+  "id": "tc_136",
+  "layout": "russian",
+  "kind": "unrelated",
+  "target": null,
+  "gold_decision": "none",
+  "split": "train"
+ },
+ {
+  "id": "tc_137",
+  "layout": "prose",
+  "kind": "unrelated",
+  "target": null,
+  "gold_decision": "none",
+  "split": "train"
+ },
+ {
+  "id": "tc_138",
+  "layout": "english",
+  "kind": "partial",
+  "target": "CS304",
+  "gold_decision": "elective",
+  "split": "train"
+ },
+ {
+  "id": "tc_139",
+  "layout": "russian",
+  "kind": "partial",
+  "target": "CS402",
+  "gold_decision": "none",
+  "split": "dev"
+ },
+ {
+  "id": "tc_140",
+  "layout": "prose",
+  "kind": "equivalent",
+  "target": "CS402",
+  "gold_decision": "full",
+  "split": "test"
+ },
+ {
+  "id": "tc_141",
+  "layout": "english",
+  "kind": "equivalent",
+  "target": "CS202",
+  "gold_decision": "full",
+  "split": "train"
+ },
+ {
+  "id": "tc_142",
+  "layout": "russian",
+  "kind": "unrelated",
+  "target": null,
+  "gold_decision": "none",
+  "split": "train"
+ },
+ {
+  "id": "tc_143",
+  "layout": "prose",
+  "kind": "equivalent",
+  "target": "CS401",
+  "gold_decision": "full",
+  "split": "train"
+ },
+ {
+  "id": "tc_144",
+  "layout": "english",
+  "kind": "unrelated",
+  "target": null,
+  "gold_decision": "none",
+  "split": "dev"
+ },
+ {
+  "id": "tc_145",
+  "layout": "russian",
+  "kind": "equivalent",
+  "target": "MATH202",
+  "gold_decision": "none",
+  "split": "test"
+ },
+ {
+  "id": "tc_146",
+  "layout": "prose",
+  "kind": "partial",
+  "target": "CS402",
+  "gold_decision": "none",
+  "split": "train"
+ },
+ {
+  "id": "tc_147",
+  "layout": "english",
+  "kind": "unrelated",
+  "target": null,
+  "gold_decision": "none",
+  "split": "train"
+ },
+ {
+  "id": "tc_148",
+  "layout": "russian",
+  "kind": "unrelated",
+  "target": null,
+  "gold_decision": "none",
+  "split": "train"
+ },
+ {
+  "id": "tc_149",
+  "layout": "prose",
+  "kind": "unrelated",
+  "target": null,
+  "gold_decision": "none",
+  "split": "dev"
+ },
+ {
+  "id": "tc_150",
+  "layout": "english",
+  "kind": "equivalent",
+  "target": "CS403",
+  "gold_decision": "full",
+  "split": "test"
+ },
+ {
+  "id": "tc_151",
+  "layout": "russian",
+  "kind": "equivalent",
+  "target": "CS101",
+  "gold_decision": "full",
+  "split": "train"
+ },
+ {
+  "id": "tc_152",
+  "layout": "prose",
+  "kind": "unrelated",
+  "target": null,
+  "gold_decision": "none",
+  "split": "train"
+ },
+ {
+  "id": "tc_153",
+  "layout": "english",
+  "kind": "equivalent",
+  "target": "CS101",
+  "gold_decision": "full",
+  "split": "train"
+ },
+ {
+  "id": "tc_154",
+  "layout": "russian",
+  "kind": "partial",
+  "target": "CS401",
+  "gold_decision": "elective",
+  "split": "dev"
+ },
+ {
+  "id": "tc_155",
+  "layout": "prose",
+  "kind": "unrelated",
+  "target": null,
+  "gold_decision": "none",
+  "split": "test"
+ },
+ {
+  "id": "tc_156",
+  "layout": "english",
+  "kind": "equivalent",
+  "target": "CS302",
+  "gold_decision": "elective",
+  "split": "train"
+ },
+ {
+  "id": "tc_157",
+  "layout": "russian",
+  "kind": "equivalent",
+  "target": "CS202",
+  "gold_decision": "none",
+  "split": "train"
+ },
+ {
+  "id": "tc_158",
+  "layout": "prose",
+  "kind": "equivalent",
+  "target": "CS403",
+  "gold_decision": "elective",
+  "split": "train"
+ },
+ {
+  "id": "tc_159",
+  "layout": "english",
+  "kind": "equivalent",
+  "target": "CS301",
+  "gold_decision": "elective",
+  "split": "dev"
+ },
+ {
+  "id": "tc_160",
+  "layout": "russian",
+  "kind": "equivalent",
+  "target": "CS201",
+  "gold_decision": "none",
+  "split": "test"
+ },
+ {
+  "id": "tc_161",
+  "layout": "prose",
+  "kind": "equivalent",
+  "target": "CS301",
+  "gold_decision": "none",
+  "split": "train"
+ },
+ {
+  "id": "tc_162",
+  "layout": "english",
+  "kind": "partial",
+  "target": "CS402",
+  "gold_decision": "none",
+  "split": "train"
+ },
+ {
+  "id": "tc_163",
+  "layout": "russian",
+  "kind": "partial",
+  "target": "CS401",
+  "gold_decision": "none",
+  "split": "train"
+ },
+ {
+  "id": "tc_164",
+  "layout": "prose",
+  "kind": "equivalent",
+  "target": "CS403",
+  "gold_decision": "none",
+  "split": "dev"
+ },
+ {
+  "id": "tc_165",
+  "layout": "english",
+  "kind": "equivalent",
+  "target": "CS102",
+  "gold_decision": "elective",
+  "split": "test"
+ },
+ {
+  "id": "tc_166",
+  "layout": "russian",
+  "kind": "equivalent",
+  "target": "MATH201",
+  "gold_decision": "full",
+  "split": "train"
+ },
+ {
+  "id": "tc_167",
+  "layout": "prose",
+  "kind": "equivalent",
+  "target": "CS402",
+  "gold_decision": "none",
+  "split": "train"
+ },
+ {
+  "id": "tc_168",
+  "layout": "english",
+  "kind": "equivalent",
+  "target": "MATH101",
+  "gold_decision": "full",
+  "split": "train"
+ },
+ {
+  "id": "tc_169",
+  "layout": "russian",
+  "kind": "equivalent",
+  "target": "CS401",
+  "gold_decision": "full",
+  "split": "dev"
+ },
+ {
+  "id": "tc_170",
+  "layout": "prose",
+  "kind": "unrelated",
+  "target": null,
+  "gold_decision": "none",
+  "split": "test"
+ },
+ {
+  "id": "tc_171",
+  "layout": "english",
+  "kind": "equivalent",
+  "target": "CS201",
+  "gold_decision": "full",
+  "split": "train"
+ },
+ {
+  "id": "tc_172",
+  "layout": "russian",
+  "kind": "equivalent",
+  "target": "MATH202",
+  "gold_decision": "elective",
+  "split": "train"
+ },
+ {
+  "id": "tc_173",
+  "layout": "prose",
+  "kind": "equivalent",
+  "target": "MATH101",
+  "gold_decision": "elective",
+  "split": "train"
+ },
+ {
+  "id": "tc_174",
+  "layout": "english",
+  "kind": "equivalent",
+  "target": "CS401",
+  "gold_decision": "full",
+  "split": "dev"
+ },
+ {
+  "id": "tc_175",
+  "layout": "russian",
+  "kind": "equivalent",
+  "target": "CS202",
+  "gold_decision": "full",
+  "split": "test"
+ },
+ {
+  "id": "tc_176",
+  "layout": "prose",
+  "kind": "partial",
+  "target": "MATH201",
+  "gold_decision": "none",
+  "split": "train"
+ },
+ {
+  "id": "tc_177",
+  "layout": "english",
+  "kind": "partial",
+  "target": "CS302",
+  "gold_decision": "none",
+  "split": "train"
+ },
+ {
+  "id": "tc_178",
+  "layout": "russian",
+  "kind": "partial",
+  "target": "MATH201",
+  "gold_decision": "elective",
+  "split": "train"
+ },
+ {
+  "id": "tc_179",
+  "layout": "prose",
+  "kind": "equivalent",
+  "target": "CS401",
+  "gold_decision": "none",
+  "split": "dev"
+ },
+ {
+  "id": "tc_180",
+  "layout": "english",
+  "kind": "equivalent",
+  "target": "CS304",
+  "gold_decision": "elective",
+  "split": "test"
+ },
+ {
+  "id": "tc_181",
+  "layout": "russian",
+  "kind": "unrelated",
+  "target": null,
+  "gold_decision": "none",
+  "split": "train"
+ },
+ {
+  "id": "tc_182",
+  "layout": "prose",
+  "kind": "equivalent",
+  "target": "CS402",
+  "gold_decision": "none",
+  "split": "train"
+ },
+ {
+  "id": "tc_183",
+  "layout": "english",
+  "kind": "equivalent",
+  "target": "MATH101",
+  "gold_decision": "full",
+  "split": "train"
+ },
+ {
+  "id": "tc_184",
+  "layout": "russian",
+  "kind": "equivalent",
+  "target": "CS302",
+  "gold_decision": "full",
+  "split": "dev"
+ },
+ {
+  "id": "tc_185",
+  "layout": "prose",
+  "kind": "unrelated",
+  "target": null,
+  "gold_decision": "none",
+  "split": "test"
+ },
+ {
+  "id": "tc_186",
+  "layout": "english",
+  "kind": "unrelated",
+  "target": null,
+  "gold_decision": "none",
+  "split": "train"
+ },
+ {
+  "id": "tc_187",
+  "layout": "russian",
+  "kind": "partial",
+  "target": "CS102",
+  "gold_decision": "elective",
+  "split": "train"
+ },
+ {
+  "id": "tc_188",
+  "layout": "prose",
+  "kind": "equivalent",
+  "target": "MATH202",
+  "gold_decision": "elective",
+  "split": "train"
+ },
+ {
+  "id": "tc_189",
+  "layout": "english",
+  "kind": "unrelated",
+  "target": null,
+  "gold_decision": "none",
+  "split": "dev"
+ },
+ {
+  "id": "tc_190",
+  "layout": "russian",
+  "kind": "equivalent",
+  "target": "CS301",
+  "gold_decision": "full",
+  "split": "test"
+ },
+ {
+  "id": "tc_191",
+  "layout": "prose",
+  "kind": "partial",
+  "target": "CS301",
+  "gold_decision": "none",
+  "split": "train"
+ },
+ {
+  "id": "tc_192",
+  "layout": "english",
+  "kind": "partial",
+  "target": "MATH101",
+  "gold_decision": "none",
+  "split": "train"
+ },
+ {
+  "id": "tc_193",
+  "layout": "russian",
+  "kind": "equivalent",
+  "target": "CS402",
+  "gold_decision": "full",
+  "split": "train"
+ },
+ {
+  "id": "tc_194",
+  "layout": "prose",
+  "kind": "partial",
+  "target": "CS303",
+  "gold_decision": "elective",
+  "split": "dev"
+ },
+ {
+  "id": "tc_195",
+  "layout": "english",
+  "kind": "partial",
+  "target": "CS402",
+  "gold_decision": "none",
+  "split": "test"
+ },
+ {
+  "id": "tc_196",
+  "layout": "russian",
+  "kind": "equivalent",
+  "target": "CS403",
+  "gold_decision": "full",
+  "split": "train"
+ },
+ {
+  "id": "tc_197",
+  "layout": "prose",
+  "kind": "unrelated",
+  "target": null,
+  "gold_decision": "none",
+  "split": "train"
+ },
+ {
+  "id": "tc_198",
+  "layout": "english",
+  "kind": "unrelated",
+  "target": null,
+  "gold_decision": "none",
+  "split": "train"
+ },
+ {
+  "id": "tc_199",
+  "layout": "russian",
+  "kind": "partial",
+  "target": "CS301",
+  "gold_decision": "none",
+  "split": "dev"
+ },
+ {
+  "id": "tc_200",
+  "layout": "prose",
+  "kind": "equivalent",
+  "target": "CS102",
+  "gold_decision": "full",
+  "split": "test"
+ },
+ {
+  "id": "tc_201",
+  "layout": "english",
+  "kind": "equivalent",
+  "target": "CS202",
+  "gold_decision": "elective",
+  "split": "train"
+ },
+ {
+  "id": "tc_202",
+  "layout": "russian",
+  "kind": "equivalent",
+  "target": "CS303",
+  "gold_decision": "none",
+  "split": "train"
+ },
+ {
+  "id": "tc_203",
+  "layout": "prose",
+  "kind": "equivalent",
+  "target": "MATH101",
+  "gold_decision": "none",
+  "split": "train"
+ },
+ {
+  "id": "tc_204",
+  "layout": "english",
+  "kind": "equivalent",
+  "target": "CS102",
+  "gold_decision": "full",
+  "split": "dev"
+ },
+ {
+  "id": "tc_205",
+  "layout": "russian",
+  "kind": "equivalent",
+  "target": "CS304",
+  "gold_decision": "none",
+  "split": "test"
+ },
+ {
+  "id": "tc_206",
+  "layout": "prose",
+  "kind": "equivalent",
+  "target": "CS303",
+  "gold_decision": "full",
+  "split": "train"
+ },
+ {
+  "id": "tc_207",
+  "layout": "english",
+  "kind": "unrelated",
+  "target": null,
+  "gold_decision": "none",
+  "split": "train"
+ },
+ {
+  "id": "tc_208",
+  "layout": "russian",
+  "kind": "equivalent",
+  "target": "CS302",
+  "gold_decision": "full",
+  "split": "train"
+ },
+ {
+  "id": "tc_209",
+  "layout": "prose",
+  "kind": "partial",
+  "target": "CS303",
+  "gold_decision": "elective",
+  "split": "dev"
+ },
+ {
+  "id": "tc_210",
+  "layout": "english",
+  "kind": "equivalent",
+  "target": "CS401",
+  "gold_decision": "full",
+  "split": "test"
+ },
+ {
+  "id": "tc_211",
+  "layout": "russian",
+  "kind": "partial",
+  "target": "CS302",
+  "gold_decision": "elective",
+  "split": "train"
+ },
+ {
+  "id": "tc_212",
+  "layout": "prose",
+  "kind": "unrelated",
+  "target": null,
+  "gold_decision": "none",
+  "split": "train"
+ },
+ {
+  "id": "tc_213",
+  "layout": "english",
+  "kind": "equivalent",
+  "target": "CS302",
+  "gold_decision": "none",
+  "split": "train"
+ },
+ {
+  "id": "tc_214",
+  "layout": "russian",
+  "kind": "equivalent",
+  "target": "CS302",
+  "gold_decision": "full",
+  "split": "dev"
+ },
+ {
+  "id": "tc_215",
+  "layout": "prose",
+  "kind": "unrelated",
+  "target": null,
+  "gold_decision": "none",
+  "split": "test"
+ },
+ {
+  "id": "tc_216",
+  "layout": "english",
+  "kind": "partial",
+  "target": "CS301",
+  "gold_decision": "elective",
+  "split": "train"
+ },
+ {
+  "id": "tc_217",
+  "layout": "russian",
+  "kind": "equivalent",
+  "target": "MATH201",
+  "gold_decision": "elective",
+  "split": "train"
+ },
+ {
+  "id": "tc_218",
+  "layout": "prose",
+  "kind": "equivalent",
+  "target": "CS401",
+  "gold_decision": "full",
+  "split": "train"
+ },
+ {
+  "id": "tc_219",
+  "layout": "english",
+  "kind": "unrelated",
+  "target": null,
+  "gold_decision": "none",
+  "split": "dev"
+ },
+ {
+  "id": "tc_220",
+  "layout": "russian",
+  "kind": "partial",
+  "target": "CS302",
+  "gold_decision": "none",
+  "split": "test"
+ },
+ {
+  "id": "tc_221",
+  "layout": "prose",
+  "kind": "partial",
+  "target": "CS302",
+  "gold_decision": "elective",
+  "split": "train"
+ },
+ {
+  "id": "tc_222",
+  "layout": "english",
+  "kind": "equivalent",
+  "target": "CS302",
+  "gold_decision": "full",
+  "split": "train"
+ },
+ {
+  "id": "tc_223",
+  "layout": "russian",
+  "kind": "partial",
+  "target": "CS304",
+  "gold_decision": "elective",
+  "split": "train"
+ },
+ {
+  "id": "tc_224",
+  "layout": "prose",
+  "kind": "equivalent",
+  "target": "MATH201",
+  "gold_decision": "full",
+  "split": "dev"
+ },
+ {
+  "id": "tc_225",
+  "layout": "english",
+  "kind": "partial",
+  "target": "CS303",
+  "gold_decision": "elective",
+  "split": "test"
+ },
+ {
+  "id": "tc_226",
+  "layout": "russian",
+  "kind": "unrelated",
+  "target": null,
+  "gold_decision": "none",
+  "split": "train"
+ },
+ {
+  "id": "tc_227",
+  "layout": "prose",
+  "kind": "partial",
+  "target": "MATH201",
+  "gold_decision": "elective",
+  "split": "train"
+ },
+ {
+  "id": "tc_228",
+  "layout": "english",
+  "kind": "unrelated",
+  "target": null,
+  "gold_decision": "none",
+  "split": "train"
+ },
+ {
+  "id": "tc_229",
+  "layout": "russian",
+  "kind": "equivalent",
+  "target": "CS302",
+  "gold_decision": "full",
+  "split": "dev"
+ },
+ {
+  "id": "tc_230",
+  "layout": "prose",
+  "kind": "equivalent",
+  "target": "CS303",
+  "gold_decision": "none",
+  "split": "test"
+ },
+ {
+  "id": "tc_231",
+  "layout": "english",
+  "kind": "equivalent",
+  "target": "MATH101",
+  "gold_decision": "full",
+  "split": "train"
+ },
+ {
+  "id": "tc_232",
+  "layout": "russian",
+  "kind": "equivalent",
+  "target": "MATH201",
+  "gold_decision": "none",
+  "split": "train"
+ },
+ {
+  "id": "tc_233",
+  "layout": "prose",
+  "kind": "equivalent",
+  "target": "CS303",
+  "gold_decision": "full",
+  "split": "train"
+ },
+ {
+  "id": "tc_234",
+  "layout": "english",
+  "kind": "equivalent",
+  "target": "CS201",
+  "gold_decision": "none",
+  "split": "dev"
+ },
+ {
+  "id": "tc_235",
+  "layout": "russian",
+  "kind": "equivalent",
+  "target": "CS102",
+  "gold_decision": "elective",
+  "split": "test"
+ },
+ {
+  "id": "tc_236",
+  "layout": "prose",
+  "kind": "unrelated",
+  "target": null,
+  "gold_decision": "none",
+  "split": "train"
+ },
+ {
+  "id": "tc_237",
+  "layout": "english",
+  "kind": "partial",
+  "target": "CS101",
+  "gold_decision": "elective",
+  "split": "train"
+ },
+ {
+  "id": "tc_238",
+  "layout": "russian",
+  "kind": "equivalent",
+  "target": "CS302",
+  "gold_decision": "full",
+  "split": "train"
+ },
+ {
+  "id": "tc_239",
+  "layout": "prose",
+  "kind": "equivalent",
+  "target": "MATH201",
+  "gold_decision": "elective",
+  "split": "dev"
+ }
+]

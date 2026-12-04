@@ -1,0 +1,1 @@
+Partner University B (synthetic) offers MAT220, "Operating Systems I", a year-3 course worth 5 ECTS (150 hours of work). The course covers advanced CPU scheduling in practice, deadlocks concepts, advanced input output systems, processes and threads, file systems and basics of synchronization concepts. The student completed it in 2017 with a final grade of 5.

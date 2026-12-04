@@ -1,0 +1,15 @@
+Университет: Partner University A (СИНТЕТИЧЕСКИЙ)
+Дисциплина: INF387 — Graphic Design
+Кредиты ECTS: 4
+Трудоёмкость, часов: 120
+Курс: 1
+Темы дисциплины:
+1. introduction to layout and composition
+2. portfolio and applications
+3. basics of vector graphics and applications
+4. basics of typography
+5. color theory and applications
+
+Выписка из зачётной книжки:
+Оценка: B+
+Год окончания: 2024

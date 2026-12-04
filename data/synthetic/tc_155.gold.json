@@ -1,0 +1,26 @@
+{
+ "kind": "unrelated",
+ "target": null,
+ "gold_decision": "none",
+ "record": {
+  "university": "Partner University C",
+  "code": "CMP262",
+  "title": "Academic Writing",
+  "ects": 4,
+  "hours": 120,
+  "year_level": 3,
+  "topics": [
+   "basics of argumentation in practice",
+   "research papers and applications",
+   "advanced paraphrasing",
+   "basics of essay structure and applications",
+   "peer review"
+  ],
+  "grade": "B",
+  "year_taken": 2025
+ },
+ "ru_title": null,
+ "ru_topics": null,
+ "id": "tc_155",
+ "layout": "prose"
+}

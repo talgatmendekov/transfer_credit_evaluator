@@ -1,0 +1,38 @@
+{
+ "kind": "partial",
+ "target": "CS402",
+ "gold_decision": "none",
+ "record": {
+  "university": "Partner University D",
+  "code": "MAT135",
+  "title": "Machine Learning",
+  "ects": 4,
+  "hours": 120,
+  "year_level": 4,
+  "topics": [
+   "introduction to logistic regression concepts",
+   "introduction to central limit theorem and applications",
+   "advanced expectation and variance",
+   "advanced neural networks",
+   "introduction to linear regression",
+   "basics of support vector machines",
+   "distributions",
+   "hypothesis testing concepts"
+  ],
+  "grade": "D",
+  "year_taken": 2026
+ },
+ "ru_title": "Машинное обучение",
+ "ru_topics": [
+  "логистическая регрессия",
+  "центральная предельная теорема",
+  "математическое ожидание и дисперсия",
+  "нейронные сети",
+  "линейная регрессия",
+  "метод опорных векторов",
+  "распределения",
+  "проверка гипотез"
+ ],
+ "id": "tc_195",
+ "layout": "english"
+}

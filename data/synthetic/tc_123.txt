@@ -1,0 +1,16 @@
+University: Partner University A (SYNTHETIC)
+Course: CMP107 — Computer Security
+ECTS: 3
+Total hours: 90
+Year of study: 4
+Topics:
+- introduction to cryptography basics
+- basics of memory management
+- web application security
+- file systems
+- input output systems
+- network attacks
+
+Transcript entry:
+Grade: D+
+Completed: 2024

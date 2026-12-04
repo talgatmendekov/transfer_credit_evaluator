@@ -1,0 +1,17 @@
+University: Partner University C (SYNTHETIC)
+Course: CSE442 — Data Structures I
+ECTS: 7
+Total hours: 210
+Year of study: 1
+Topics:
+- balanced trees
+- introduction to stacks and queues
+- introduction to linked lists and applications
+- heaps and priority queues
+- basics of complexity study in practice
+- binary search trees
+- graphs representation
+
+Transcript entry:
+Grade: A
+Completed: 2023

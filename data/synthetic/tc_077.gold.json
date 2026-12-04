@@ -1,0 +1,26 @@
+{
+ "kind": "unrelated",
+ "target": null,
+ "gold_decision": "none",
+ "record": {
+  "university": "Partner University B",
+  "code": "CMP123",
+  "title": "Academic Writing",
+  "ects": 4,
+  "hours": 120,
+  "year_level": 3,
+  "topics": [
+   "research papers",
+   "argumentation in practice",
+   "advanced essay structure",
+   "basics of peer review",
+   "introduction to paraphrasing concepts"
+  ],
+  "grade": "C+",
+  "year_taken": 2017
+ },
+ "ru_title": null,
+ "ru_topics": null,
+ "id": "tc_077",
+ "layout": "prose"
+}

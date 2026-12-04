@@ -1,0 +1,17 @@
+University: Partner University C (SYNTHETIC)
+Course: MAT214 — Fundamentals of Web Development
+ECTS: 4
+Total hours: 120
+Year of study: 3
+Topics:
+- HTML and CSS
+- singular value decomposition and applications
+- JavaScript
+- linear transformations concepts
+- eigenvalues and eigenvectors in practice
+- basics of determinants concepts
+- client server architecture in practice
+
+Transcript entry:
+Grade: 4
+Completed: 2025

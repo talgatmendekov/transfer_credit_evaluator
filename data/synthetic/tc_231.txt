@@ -1,0 +1,16 @@
+University: Partner University D (SYNTHETIC)
+Course: INF446 — Calculus I and Applications
+ECTS: 6
+Total hours: 180
+Year of study: 1
+Topics:
+- integrals
+- basics of derivatives
+- techniques of integration and applications
+- applications of integrals concepts
+- sequences and series and applications
+- applications of derivatives
+
+Transcript entry:
+Grade: B-
+Completed: 2022

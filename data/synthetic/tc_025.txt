@@ -1,0 +1,15 @@
+Университет: Partner University C (СИНТЕТИЧЕСКИЙ)
+Дисциплина: CSE402 — Microeconomics
+Кредиты ECTS: 5
+Трудоёмкость, часов: 150
+Курс: 2
+Темы дисциплины:
+1. supply and demand in practice
+2. introduction to consumer theory concepts
+3. basics of game theory basics concepts
+4. introduction to producer theory
+5. welfare economics and applications
+
+Выписка из зачётной книжки:
+Оценка: B-
+Год окончания: 2022

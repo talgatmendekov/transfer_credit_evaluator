@@ -1,0 +1,36 @@
+{
+ "kind": "equivalent",
+ "target": "CS403",
+ "gold_decision": "none",
+ "record": {
+  "university": "Partner University B",
+  "code": "INF202",
+  "title": "Computer Security",
+  "ects": 3,
+  "hours": 90,
+  "year_level": 4,
+  "topics": [
+   "basics of security policies in practice",
+   "access control concepts",
+   "advanced cryptography fundamentals",
+   "basics of network attacks",
+   "basics of secure coding concepts",
+   "basics of authentication",
+   "introduction to malware"
+  ],
+  "grade": "4",
+  "year_taken": 2017
+ },
+ "ru_title": "Компьютерная безопасность",
+ "ru_topics": [
+  "политики безопасности",
+  "управление доступом",
+  "основы криптографии",
+  "сетевые атаки",
+  "безопасное программирование",
+  "аутентификация",
+  "вредоносное ПО"
+ ],
+ "id": "tc_078",
+ "layout": "english"
+}

@@ -1,0 +1,38 @@
+{
+ "kind": "equivalent",
+ "target": "MATH201",
+ "gold_decision": "full",
+ "record": {
+  "university": "Partner University D",
+  "code": "CMP440",
+  "title": "Principles of Linear Algebra",
+  "ects": 6,
+  "hours": 180,
+  "year_level": 2,
+  "topics": [
+   "introduction to determinants and applications",
+   "orthogonality and applications",
+   "matrices in practice",
+   "systems of linear equations",
+   "vector spaces",
+   "linear transformations and applications",
+   "singular value decomposition and applications",
+   "eigenvalues and eigenvectors"
+  ],
+  "grade": "5",
+  "year_taken": 2026
+ },
+ "ru_title": "Линейная алгебра",
+ "ru_topics": [
+  "определители",
+  "ортогональность",
+  "матрицы",
+  "системы линейных уравнений",
+  "векторные пространства",
+  "линейные преобразования",
+  "сингулярное разложение",
+  "собственные значения и векторы"
+ ],
+ "id": "tc_082",
+ "layout": "russian"
+}

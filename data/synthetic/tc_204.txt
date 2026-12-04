@@ -1,0 +1,18 @@
+University: Partner University A (SYNTHETIC)
+Course: INF478 — Data Structures
+ECTS: 5
+Total hours: 150
+Year of study: 1
+Topics:
+- heaps and priority queues concepts
+- basics of linked lists in practice
+- introduction to complexity analysis
+- graphs representation and applications
+- basics of stacks and queues
+- introduction to binary search trees and applications
+- introduction to balanced trees in practice
+- hash tables
+
+Transcript entry:
+Grade: B-
+Completed: 2025

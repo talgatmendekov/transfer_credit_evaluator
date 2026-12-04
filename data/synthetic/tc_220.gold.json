@@ -1,0 +1,36 @@
+{
+ "kind": "partial",
+ "target": "CS302",
+ "gold_decision": "none",
+ "record": {
+  "university": "Partner University C",
+  "code": "MAT301",
+  "title": "Computer Networks and Applications",
+  "ects": 6,
+  "hours": 180,
+  "year_level": 2,
+  "topics": [
+   "introduction to socket programming",
+   "advanced web frameworks in practice",
+   "advanced DNS and applications",
+   "HTML and CSS",
+   "basics of responsive design in practice",
+   "client server architecture in practice",
+   "basics of IP addressing and routing in practice"
+  ],
+  "grade": "F",
+  "year_taken": 2026
+ },
+ "ru_title": "Компьютерные сети",
+ "ru_topics": [
+  "программирование сокетов",
+  "веб-фреймворки",
+  "DNS",
+  "HTML и CSS",
+  "адаптивный дизайн",
+  "клиент-серверная архитектура",
+  "IP-адресация и маршрутизация"
+ ],
+ "id": "tc_220",
+ "layout": "russian"
+}

@@ -1,0 +1,36 @@
+{
+ "kind": "partial",
+ "target": "CS202",
+ "gold_decision": "none",
+ "record": {
+  "university": "Partner University C",
+  "code": "INF259",
+  "title": "Fundamentals of Databases",
+  "ects": 5,
+  "hours": 150,
+  "year_level": 2,
+  "topics": [
+   "NoSQL databases",
+   "random variables",
+   "advanced conditional probability",
+   "advanced linear regression basics",
+   "distributions in practice",
+   "SQL querying and applications",
+   "query optimization"
+  ],
+  "grade": "B+",
+  "year_taken": 2017
+ },
+ "ru_title": "Базы данных",
+ "ru_topics": [
+  "NoSQL базы данных",
+  "случайные величины",
+  "условная вероятность",
+  "основы линейной регрессии",
+  "распределения",
+  "SQL-запросы",
+  "оптимизация запросов"
+ ],
+ "id": "tc_019",
+ "layout": "russian"
+}

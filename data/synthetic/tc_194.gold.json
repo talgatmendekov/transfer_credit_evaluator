@@ -1,0 +1,36 @@
+{
+ "kind": "partial",
+ "target": "CS303",
+ "gold_decision": "elective",
+ "record": {
+  "university": "Partner University D",
+  "code": "CMP425",
+  "title": "Web Development",
+  "ects": 3,
+  "hours": 90,
+  "year_level": 2,
+  "topics": [
+   "client server architecture in practice",
+   "advanced responsive design concepts",
+   "clustering",
+   "logistic regression",
+   "introduction to regularization",
+   "basics of neural networks",
+   "advanced JavaScript"
+  ],
+  "grade": "B+",
+  "year_taken": 2025
+ },
+ "ru_title": "Веб-разработка",
+ "ru_topics": [
+  "клиент-серверная архитектура",
+  "адаптивный дизайн",
+  "кластеризация",
+  "логистическая регрессия",
+  "регуляризация",
+  "нейронные сети",
+  "JavaScript"
+ ],
+ "id": "tc_194",
+ "layout": "prose"
+}

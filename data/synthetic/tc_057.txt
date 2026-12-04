@@ -1,0 +1,15 @@
+University: Partner University D (SYNTHETIC)
+Course: INF338 — Microeconomics
+ECTS: 4
+Total hours: 120
+Year of study: 2
+Topics:
+- market structures and applications
+- basics of producer theory concepts
+- basics of game theory basics and applications
+- supply and demand
+- consumer theory
+
+Transcript entry:
+Grade: A-
+Completed: 2023

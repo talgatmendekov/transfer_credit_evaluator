@@ -1,0 +1,16 @@
+University: Partner University B (SYNTHETIC)
+Course: CSE283 — Data Structures
+ECTS: 4
+Total hours: 120
+Year of study: 1
+Topics:
+- heaps and priority queues
+- introduction to linked lists and applications
+- introduction to stacks and queues
+- complexity analysis
+- introduction to graphs representation
+- introduction to binary search trees
+
+Transcript entry:
+Grade: C
+Completed: 2025

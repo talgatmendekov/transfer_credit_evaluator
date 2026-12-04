@@ -1,0 +1,72 @@
+{
+ "oracle": {
+  "n": 48,
+  "top1_match": 1.0,
+  "recall_at_3": 1.0,
+  "equiv_P": 1.0,
+  "equiv_R": 1.0,
+  "equiv_F1": 1.0,
+  "decision_acc": 1.0,
+  "review_rate": 0.0,
+  "decision_acc_by_layout": {
+   "english": "16/16",
+   "prose": "16/16",
+   "russian": "16/16"
+  },
+  "confusion(gold->pred)": {
+   "elective->elective": 14,
+   "full->full": 14,
+   "none->none": 20
+  }
+ },
+ "simple": {
+  "n": 48,
+  "top1_match": 0.459,
+  "recall_at_3": 0.568,
+  "equiv_P": 1.0,
+  "equiv_R": 0.286,
+  "equiv_F1": 0.444,
+  "decision_acc": 0.333,
+  "review_rate": 0.667,
+  "decision_acc_by_layout": {
+   "english": "16/16",
+   "prose": "0/16",
+   "russian": "0/16"
+  },
+  "confusion(gold->pred)": {
+   "elective->elective": 9,
+   "elective->review": 5,
+   "full->full": 4,
+   "full->review": 10,
+   "none->none": 3,
+   "none->review": 17
+  }
+ },
+ "tfidf": {
+  "n": 48,
+  "top1_match": 0.649,
+  "recall_at_3": null,
+  "equiv_P": 0.5,
+  "equiv_R": 0.286,
+  "equiv_F1": 0.364,
+  "decision_acc": 0.292,
+  "review_rate": 0.479,
+  "decision_acc_by_layout": {
+   "english": "12/16",
+   "prose": "0/16",
+   "russian": "2/16"
+  },
+  "confusion(gold->pred)": {
+   "elective->elective": 6,
+   "elective->full": 3,
+   "elective->none": 3,
+   "elective->review": 2,
+   "full->full": 4,
+   "full->none": 4,
+   "full->review": 6,
+   "none->full": 1,
+   "none->none": 4,
+   "none->review": 15
+  }
+ }
+}

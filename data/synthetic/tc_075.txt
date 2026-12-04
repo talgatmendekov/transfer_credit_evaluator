@@ -1,0 +1,16 @@
+University: Partner University C (SYNTHETIC)
+Course: CSE180 — Linear Algebra and Applications
+ECTS: 3
+Total hours: 90
+Year of study: 1
+Topics:
+- matrices in practice
+- advanced linear transformations
+- advanced vector spaces
+- advanced orthogonality
+- determinants concepts
+- introduction to singular value decomposition in practice
+
+Transcript entry:
+Grade: A
+Completed: 2024

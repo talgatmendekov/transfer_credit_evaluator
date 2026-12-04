@@ -1,0 +1,17 @@
+University: Partner University C (SYNTHETIC)
+Course: CMP382 — Databases I
+ECTS: 6
+Total hours: 180
+Year of study: 2
+Topics:
+- advanced indexing concepts
+- introduction to authentication on the web
+- client server architecture concepts
+- deployment
+- basics of normalization
+- REST APIs
+- transactions and applications
+
+Transcript entry:
+Grade: A
+Completed: 2017

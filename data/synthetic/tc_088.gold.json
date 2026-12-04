@@ -1,0 +1,34 @@
+{
+ "kind": "equivalent",
+ "target": "CS101",
+ "gold_decision": "full",
+ "record": {
+  "university": "Partner University D",
+  "code": "MAT158",
+  "title": "Fundamentals of Introduction to Programming",
+  "ects": 6,
+  "hours": 180,
+  "year_level": 1,
+  "topics": [
+   "functions and applications",
+   "debugging",
+   "advanced variables and data types in practice",
+   "conditionals",
+   "basics of file input and output",
+   "arrays and lists"
+  ],
+  "grade": "C+",
+  "year_taken": 2022
+ },
+ "ru_title": "Основы программирования",
+ "ru_topics": [
+  "функции",
+  "отладка программ",
+  "переменные и типы данных",
+  "условные операторы",
+  "работа с файлами",
+  "массивы и списки"
+ ],
+ "id": "tc_088",
+ "layout": "russian"
+}

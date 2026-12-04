@@ -1,0 +1,38 @@
+{
+ "kind": "equivalent",
+ "target": "MATH202",
+ "gold_decision": "full",
+ "record": {
+  "university": "Partner University B",
+  "code": "MAT276",
+  "title": "Introduction to Probability and Statistics",
+  "ects": 6,
+  "hours": 180,
+  "year_level": 1,
+  "topics": [
+   "probability axioms",
+   "distributions",
+   "introduction to random variables",
+   "central limit theorem concepts",
+   "introduction to linear regression basics in practice",
+   "conditional probability",
+   "expectation and variance",
+   "hypothesis testing and applications"
+  ],
+  "grade": "3",
+  "year_taken": 2026
+ },
+ "ru_title": "Теория вероятностей и статистика",
+ "ru_topics": [
+  "аксиомы вероятности",
+  "распределения",
+  "случайные величины",
+  "центральная предельная теорема",
+  "основы линейной регрессии",
+  "условная вероятность",
+  "математическое ожидание и дисперсия",
+  "проверка гипотез"
+ ],
+ "id": "tc_094",
+ "layout": "russian"
+}

@@ -1,0 +1,34 @@
+{
+ "kind": "equivalent",
+ "target": "CS202",
+ "gold_decision": "full",
+ "record": {
+  "university": "Partner University B",
+  "code": "MAT159",
+  "title": "Databases",
+  "ects": 5,
+  "hours": 150,
+  "year_level": 1,
+  "topics": [
+   "introduction to entity relationship modelling and applications",
+   "advanced normalization and applications",
+   "advanced NoSQL databases and applications",
+   "indexing and applications",
+   "basics of query optimization concepts",
+   "relational model"
+  ],
+  "grade": "B+",
+  "year_taken": 2023
+ },
+ "ru_title": "Базы данных",
+ "ru_topics": [
+  "ER-моделирование",
+  "нормализация",
+  "NoSQL базы данных",
+  "индексирование",
+  "оптимизация запросов",
+  "реляционная модель"
+ ],
+ "id": "tc_141",
+ "layout": "english"
+}

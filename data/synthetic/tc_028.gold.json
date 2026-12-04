@@ -1,0 +1,32 @@
+{
+ "kind": "partial",
+ "target": "CS303",
+ "gold_decision": "elective",
+ "record": {
+  "university": "Partner University B",
+  "code": "MAT301",
+  "title": "Fundamentals of Web Development",
+  "ects": 6,
+  "hours": 180,
+  "year_level": 2,
+  "topics": [
+   "basics of network layers model",
+   "basics of TCP and UDP",
+   "authentication on the web",
+   "basics of client server architecture concepts",
+   "HTTP and web protocols"
+  ],
+  "grade": "A",
+  "year_taken": 2023
+ },
+ "ru_title": "Веб-разработка",
+ "ru_topics": [
+  "модель сетевых уровней",
+  "TCP и UDP",
+  "аутентификация в вебе",
+  "клиент-серверная архитектура",
+  "HTTP и веб-протоколы"
+ ],
+ "id": "tc_028",
+ "layout": "russian"
+}

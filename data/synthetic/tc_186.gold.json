@@ -1,0 +1,26 @@
+{
+ "kind": "unrelated",
+ "target": null,
+ "gold_decision": "none",
+ "record": {
+  "university": "Partner University D",
+  "code": "CSE410",
+  "title": "World History",
+  "ects": 5,
+  "hours": 150,
+  "year_level": 1,
+  "topics": [
+   "cold war in practice",
+   "decolonization",
+   "world wars",
+   "the middle ages concepts",
+   "advanced ancient civilizations"
+  ],
+  "grade": "C+",
+  "year_taken": 2023
+ },
+ "ru_title": null,
+ "ru_topics": null,
+ "id": "tc_186",
+ "layout": "english"
+}

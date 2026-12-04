@@ -1,0 +1,38 @@
+{
+ "kind": "equivalent",
+ "target": "CS301",
+ "gold_decision": "full",
+ "record": {
+  "university": "Partner University C",
+  "code": "CSE495",
+  "title": "Operating Systems",
+  "ects": 5,
+  "hours": 150,
+  "year_level": 4,
+  "topics": [
+   "input output systems",
+   "basics of processes and threads",
+   "synchronization concepts",
+   "file systems concepts",
+   "basics of memory handling",
+   "virtual memory in practice",
+   "deadlocks",
+   "CPU scheduling and applications"
+  ],
+  "grade": "B+",
+  "year_taken": 2026
+ },
+ "ru_title": "Операционные системы",
+ "ru_topics": [
+  "системы ввода-вывода",
+  "процессы и потоки",
+  "синхронизация",
+  "файловые системы",
+  "управление памятью",
+  "виртуальная память",
+  "взаимоблокировки",
+  "планирование процессора"
+ ],
+ "id": "tc_001",
+ "layout": "russian"
+}

@@ -1,0 +1,18 @@
+University: Partner University C (SYNTHETIC)
+Course: CMP267 — Computer Networks I
+ECTS: 3
+Total hours: 90
+Year of study: 3
+Topics:
+- IP addressing and routing in practice
+- socket programming concepts
+- introduction to TCP and UDP
+- advanced HTTP and web protocols in practice
+- basics of network security fundamentals
+- wireless networks
+- DNS
+- advanced network layers model in practice
+
+Transcript entry:
+Grade: A
+Completed: 2023

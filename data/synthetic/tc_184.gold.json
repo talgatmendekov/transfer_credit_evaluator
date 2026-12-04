@@ -1,0 +1,36 @@
+{
+ "kind": "equivalent",
+ "target": "CS302",
+ "gold_decision": "full",
+ "record": {
+  "university": "Partner University B",
+  "code": "INF232",
+  "title": "Principles of Computer Networks",
+  "ects": 6,
+  "hours": 180,
+  "year_level": 2,
+  "topics": [
+   "network security basics",
+   "HTTP and web protocols",
+   "network layers model and applications",
+   "socket programming and applications",
+   "advanced TCP and UDP and applications",
+   "wireless networks in practice",
+   "introduction to IP addressing and routing and applications"
+  ],
+  "grade": "B-",
+  "year_taken": 2025
+ },
+ "ru_title": "Компьютерные сети",
+ "ru_topics": [
+  "основы сетевой безопасности",
+  "HTTP и веб-протоколы",
+  "модель сетевых уровней",
+  "программирование сокетов",
+  "TCP и UDP",
+  "беспроводные сети",
+  "IP-адресация и маршрутизация"
+ ],
+ "id": "tc_184",
+ "layout": "russian"
+}

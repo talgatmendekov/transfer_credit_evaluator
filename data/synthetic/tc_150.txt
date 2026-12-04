@@ -1,0 +1,16 @@
+University: Partner University B (SYNTHETIC)
+Course: MAT222 — Principles of Computer Security
+ECTS: 6
+Total hours: 180
+Year of study: 4
+Topics:
+- advanced malware in practice
+- advanced access control
+- security policies and applications
+- advanced web application security
+- network attacks and applications
+- basics of cryptography basics
+
+Transcript entry:
+Grade: 3
+Completed: 2025

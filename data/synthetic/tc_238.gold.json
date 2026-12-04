@@ -1,0 +1,36 @@
+{
+ "kind": "equivalent",
+ "target": "CS302",
+ "gold_decision": "full",
+ "record": {
+  "university": "Partner University A",
+  "code": "CMP106",
+  "title": "Fundamentals of Computer Networks",
+  "ects": 6,
+  "hours": 180,
+  "year_level": 3,
+  "topics": [
+   "advanced network layers model",
+   "TCP and UDP concepts",
+   "wireless networks concepts",
+   "basics of DNS",
+   "introduction to HTTP and web protocols",
+   "socket programming concepts",
+   "network security basics and applications"
+  ],
+  "grade": "B-",
+  "year_taken": 2023
+ },
+ "ru_title": "Компьютерные сети",
+ "ru_topics": [
+  "модель сетевых уровней",
+  "TCP и UDP",
+  "беспроводные сети",
+  "DNS",
+  "HTTP и веб-протоколы",
+  "программирование сокетов",
+  "основы сетевой безопасности"
+ ],
+ "id": "tc_238",
+ "layout": "russian"
+}

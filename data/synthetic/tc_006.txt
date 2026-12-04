@@ -1,0 +1,18 @@
+University: Partner University D (SYNTHETIC)
+Course: CMP330 — Principles of Calculus I
+ECTS: 3
+Total hours: 90
+Year of study: 1
+Topics:
+- derivatives
+- techniques of integration and applications
+- integrals and applications
+- applications of integrals and applications
+- advanced sequences and series
+- continuity and applications
+- limits in practice
+- applications of derivatives
+
+Transcript entry:
+Grade: B
+Completed: 2026

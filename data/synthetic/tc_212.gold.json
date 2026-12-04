@@ -1,0 +1,26 @@
+{
+ "kind": "unrelated",
+ "target": null,
+ "gold_decision": "none",
+ "record": {
+  "university": "Partner University D",
+  "code": "MAT480",
+  "title": "World History",
+  "ects": 6,
+  "hours": 180,
+  "year_level": 2,
+  "topics": [
+   "basics of decolonization",
+   "introduction to industrial revolution",
+   "ancient civilizations in practice",
+   "cold war",
+   "world wars in practice"
+  ],
+  "grade": "C",
+  "year_taken": 2025
+ },
+ "ru_title": null,
+ "ru_topics": null,
+ "id": "tc_212",
+ "layout": "prose"
+}

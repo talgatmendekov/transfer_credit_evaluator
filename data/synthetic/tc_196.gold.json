@@ -1,0 +1,34 @@
+{
+ "kind": "equivalent",
+ "target": "CS403",
+ "gold_decision": "full",
+ "record": {
+  "university": "Partner University A",
+  "code": "CMP392",
+  "title": "Fundamentals of Computer Security",
+  "ects": 6,
+  "hours": 180,
+  "year_level": 4,
+  "topics": [
+   "cryptography basics",
+   "advanced secure coding and applications",
+   "introduction to security policies in practice",
+   "basics of web application security",
+   "basics of access control",
+   "basics of network attacks"
+  ],
+  "grade": "B-",
+  "year_taken": 2023
+ },
+ "ru_title": "Компьютерная безопасность",
+ "ru_topics": [
+  "основы криптографии",
+  "безопасное программирование",
+  "политики безопасности",
+  "безопасность веб-приложений",
+  "управление доступом",
+  "сетевые атаки"
+ ],
+ "id": "tc_196",
+ "layout": "russian"
+}

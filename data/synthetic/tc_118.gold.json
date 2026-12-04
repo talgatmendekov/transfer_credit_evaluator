@@ -1,0 +1,34 @@
+{
+ "kind": "partial",
+ "target": "CS304",
+ "gold_decision": "none",
+ "record": {
+  "university": "Partner University B",
+  "code": "INF438",
+  "title": "Software Engineering",
+  "ects": 6,
+  "hours": 180,
+  "year_level": 3,
+  "topics": [
+   "NP-completeness",
+   "introduction to asymptotic analysis concepts",
+   "graph search",
+   "software development life cycle and applications",
+   "basics of UML modelling",
+   "advanced divide and conquer"
+  ],
+  "grade": "D",
+  "year_taken": 2026
+ },
+ "ru_title": "Программная инженерия",
+ "ru_topics": [
+  "NP-полнота",
+  "асимптотический анализ",
+  "поиск в графах",
+  "жизненный цикл разработки ПО",
+  "моделирование на UML",
+  "разделяй и властвуй"
+ ],
+ "id": "tc_118",
+ "layout": "russian"
+}

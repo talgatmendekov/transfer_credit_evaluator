@@ -1,0 +1,25 @@
+{
+ "kind": "unrelated",
+ "target": null,
+ "gold_decision": "none",
+ "record": {
+  "university": "Partner University D",
+  "code": "INF218",
+  "title": "World History",
+  "ects": 4,
+  "hours": 120,
+  "year_level": 2,
+  "topics": [
+   "decolonization and applications",
+   "ancient civilizations",
+   "introduction to world wars in practice",
+   "basics of the middle ages"
+  ],
+  "grade": "5",
+  "year_taken": 2023
+ },
+ "ru_title": null,
+ "ru_topics": null,
+ "id": "tc_096",
+ "layout": "english"
+}

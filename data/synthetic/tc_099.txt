@@ -1,0 +1,14 @@
+University: Partner University D (SYNTHETIC)
+Course: MAT313 — Organic Chemistry
+ECTS: 5
+Total hours: 150
+Year of study: 3
+Topics:
+- basics of polymers
+- reaction mechanisms
+- functional groups
+- hydrocarbons
+
+Transcript entry:
+Grade: B
+Completed: 2025

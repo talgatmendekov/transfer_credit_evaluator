@@ -1,0 +1,36 @@
+{
+ "kind": "equivalent",
+ "target": "CS303",
+ "gold_decision": "full",
+ "record": {
+  "university": "Partner University D",
+  "code": "CMP343",
+  "title": "Web Development and Applications",
+  "ects": 5,
+  "hours": 150,
+  "year_level": 4,
+  "topics": [
+   "deployment in practice",
+   "basics of web frameworks",
+   "basics of JavaScript",
+   "advanced client server architecture and applications",
+   "basics of REST APIs in practice",
+   "introduction to HTML and CSS",
+   "authentication on the web"
+  ],
+  "grade": "B",
+  "year_taken": 2022
+ },
+ "ru_title": "Веб-разработка",
+ "ru_topics": [
+  "развёртывание приложений",
+  "веб-фреймворки",
+  "JavaScript",
+  "клиент-серверная архитектура",
+  "REST API",
+  "HTML и CSS",
+  "аутентификация в вебе"
+ ],
+ "id": "tc_076",
+ "layout": "russian"
+}

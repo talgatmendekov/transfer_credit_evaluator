@@ -1,0 +1,34 @@
+{
+ "kind": "partial",
+ "target": "CS303",
+ "gold_decision": "elective",
+ "record": {
+  "university": "Partner University D",
+  "code": "CSE220",
+  "title": "Web Development and Applications",
+  "ects": 6,
+  "hours": 180,
+  "year_level": 3,
+  "topics": [
+   "REST APIs",
+   "decision trees",
+   "advanced client server architecture",
+   "regularization",
+   "advanced HTML and CSS in practice",
+   "clustering"
+  ],
+  "grade": "4",
+  "year_taken": 2025
+ },
+ "ru_title": "Веб-разработка",
+ "ru_topics": [
+  "REST API",
+  "деревья решений",
+  "клиент-серверная архитектура",
+  "регуляризация",
+  "HTML и CSS",
+  "кластеризация"
+ ],
+ "id": "tc_209",
+ "layout": "prose"
+}

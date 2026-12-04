@@ -1,0 +1,36 @@
+{
+ "kind": "equivalent",
+ "target": "CS301",
+ "gold_decision": "full",
+ "record": {
+  "university": "Partner University D",
+  "code": "INF265",
+  "title": "Operating Systems and Applications",
+  "ects": 6,
+  "hours": 180,
+  "year_level": 3,
+  "topics": [
+   "basics of deadlocks concepts",
+   "introduction to virtual memory and applications",
+   "introduction to memory management concepts",
+   "synchronization in practice",
+   "introduction to CPU scheduling concepts",
+   "introduction to processes and threads",
+   "advanced input output systems in practice"
+  ],
+  "grade": "C",
+  "year_taken": 2025
+ },
+ "ru_title": "Операционные системы",
+ "ru_topics": [
+  "взаимоблокировки",
+  "виртуальная память",
+  "управление памятью",
+  "синхронизация",
+  "планирование процессора",
+  "процессы и потоки",
+  "системы ввода-вывода"
+ ],
+ "id": "tc_190",
+ "layout": "russian"
+}

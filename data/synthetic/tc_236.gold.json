@@ -1,0 +1,25 @@
+{
+ "kind": "unrelated",
+ "target": null,
+ "gold_decision": "none",
+ "record": {
+  "university": "Partner University D",
+  "code": "CSE402",
+  "title": "Microeconomics",
+  "ects": 4,
+  "hours": 120,
+  "year_level": 1,
+  "topics": [
+   "game theory basics",
+   "consumer theory",
+   "introduction to welfare economics and applications",
+   "supply and demand in practice"
+  ],
+  "grade": "C+",
+  "year_taken": 2017
+ },
+ "ru_title": null,
+ "ru_topics": null,
+ "id": "tc_236",
+ "layout": "prose"
+}

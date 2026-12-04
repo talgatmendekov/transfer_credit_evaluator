@@ -1,0 +1,17 @@
+University: Partner University D (SYNTHETIC)
+Course: MAT132 — Computer Networks I
+ECTS: 6
+Total hours: 180
+Year of study: 3
+Topics:
+- advanced probability axioms in practice
+- HTTP and web protocols and applications
+- introduction to expectation and variance
+- wireless networks concepts
+- advanced socket coding and applications
+- random variables and applications
+- distributions
+
+Transcript entry:
+Grade: C+
+Completed: 2023

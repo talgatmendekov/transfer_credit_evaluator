@@ -1,0 +1,36 @@
+{
+ "kind": "partial",
+ "target": "CS202",
+ "gold_decision": "none",
+ "record": {
+  "university": "Partner University C",
+  "code": "CMP382",
+  "title": "Databases I",
+  "ects": 6,
+  "hours": 180,
+  "year_level": 2,
+  "topics": [
+   "advanced indexing concepts",
+   "introduction to authentication on the web",
+   "client server architecture concepts",
+   "deployment",
+   "basics of normalization",
+   "REST APIs",
+   "transactions and applications"
+  ],
+  "grade": "A",
+  "year_taken": 2017
+ },
+ "ru_title": "Базы данных",
+ "ru_topics": [
+  "индексирование",
+  "аутентификация в вебе",
+  "клиент-серверная архитектура",
+  "развёртывание приложений",
+  "нормализация",
+  "REST API",
+  "транзакции"
+ ],
+ "id": "tc_048",
+ "layout": "english"
+}

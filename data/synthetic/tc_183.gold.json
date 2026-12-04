@@ -1,0 +1,36 @@
+{
+ "kind": "equivalent",
+ "target": "MATH101",
+ "gold_decision": "full",
+ "record": {
+  "university": "Partner University A",
+  "code": "CSE141",
+  "title": "Calculus I",
+  "ects": 6,
+  "hours": 180,
+  "year_level": 1,
+  "topics": [
+   "derivatives concepts",
+   "basics of integrals",
+   "basics of sequences and series",
+   "introduction to applications of integrals",
+   "continuity",
+   "limits",
+   "applications of derivatives concepts"
+  ],
+  "grade": "B-",
+  "year_taken": 2023
+ },
+ "ru_title": "Математический анализ I",
+ "ru_topics": [
+  "производные",
+  "интегралы",
+  "последовательности и ряды",
+  "приложения интеграла",
+  "непрерывность",
+  "пределы",
+  "приложения производной"
+ ],
+ "id": "tc_183",
+ "layout": "english"
+}

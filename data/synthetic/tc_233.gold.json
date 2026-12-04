@@ -1,0 +1,36 @@
+{
+ "kind": "equivalent",
+ "target": "CS303",
+ "gold_decision": "full",
+ "record": {
+  "university": "Partner University D",
+  "code": "MAT113",
+  "title": "Introduction to Web Development",
+  "ects": 6,
+  "hours": 180,
+  "year_level": 3,
+  "topics": [
+   "advanced deployment in practice",
+   "advanced HTML and CSS",
+   "web frameworks",
+   "authentication on the web concepts",
+   "basics of client server architecture",
+   "JavaScript and applications",
+   "REST APIs"
+  ],
+  "grade": "B",
+  "year_taken": 2025
+ },
+ "ru_title": "Веб-разработка",
+ "ru_topics": [
+  "развёртывание приложений",
+  "HTML и CSS",
+  "веб-фреймворки",
+  "аутентификация в вебе",
+  "клиент-серверная архитектура",
+  "JavaScript",
+  "REST API"
+ ],
+ "id": "tc_233",
+ "layout": "prose"
+}

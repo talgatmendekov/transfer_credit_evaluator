@@ -1,0 +1,18 @@
+University: Partner University C (SYNTHETIC)
+Course: INF383 — Introduction to Introduction to Programming
+ECTS: 6
+Total hours: 180
+Year of study: 2
+Topics:
+- neural networks
+- conditionals
+- clustering in practice
+- advanced variables and data types in practice
+- introduction to support vector machines
+- model evaluation
+- introduction to file input and output concepts
+- arrays and lists and applications
+
+Transcript entry:
+Grade: B+
+Completed: 2025

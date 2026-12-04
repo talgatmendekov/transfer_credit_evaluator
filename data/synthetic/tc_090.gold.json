@@ -1,0 +1,32 @@
+{
+ "kind": "partial",
+ "target": "CS401",
+ "gold_decision": "elective",
+ "record": {
+  "university": "Partner University A",
+  "code": "CSE327",
+  "title": "Introduction to Artificial Intelligence",
+  "ects": 5,
+  "hours": 150,
+  "year_level": 4,
+  "topics": [
+   "machine learning basics concepts",
+   "synchronization and applications",
+   "memory management concepts",
+   "Markov decision processes concepts",
+   "input output systems"
+  ],
+  "grade": "A-",
+  "year_taken": 2026
+ },
+ "ru_title": "Искусственный интеллект",
+ "ru_topics": [
+  "основы машинного обучения",
+  "синхронизация",
+  "управление памятью",
+  "марковские процессы принятия решений",
+  "системы ввода-вывода"
+ ],
+ "id": "tc_090",
+ "layout": "english"
+}

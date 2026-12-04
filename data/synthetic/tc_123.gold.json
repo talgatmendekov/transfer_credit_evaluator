@@ -1,0 +1,34 @@
+{
+ "kind": "partial",
+ "target": "CS403",
+ "gold_decision": "none",
+ "record": {
+  "university": "Partner University A",
+  "code": "CMP107",
+  "title": "Computer Security",
+  "ects": 3,
+  "hours": 90,
+  "year_level": 4,
+  "topics": [
+   "introduction to cryptography basics",
+   "basics of memory management",
+   "web application security",
+   "file systems",
+   "input output systems",
+   "network attacks"
+  ],
+  "grade": "D+",
+  "year_taken": 2024
+ },
+ "ru_title": "Компьютерная безопасность",
+ "ru_topics": [
+  "основы криптографии",
+  "управление памятью",
+  "безопасность веб-приложений",
+  "файловые системы",
+  "системы ввода-вывода",
+  "сетевые атаки"
+ ],
+ "id": "tc_123",
+ "layout": "english"
+}

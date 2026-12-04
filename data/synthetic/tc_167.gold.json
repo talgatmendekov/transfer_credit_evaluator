@@ -1,0 +1,38 @@
+{
+ "kind": "equivalent",
+ "target": "CS402",
+ "gold_decision": "none",
+ "record": {
+  "university": "Partner University A",
+  "code": "CSE187",
+  "title": "Principles of Machine Learning",
+  "ects": 5,
+  "hours": 150,
+  "year_level": 4,
+  "topics": [
+   "advanced clustering and applications",
+   "support vector machines",
+   "linear regression concepts",
+   "logistic regression",
+   "advanced neural networks in practice",
+   "advanced model evaluation",
+   "decision trees",
+   "regularization and applications"
+  ],
+  "grade": "2",
+  "year_taken": 2026
+ },
+ "ru_title": "Машинное обучение",
+ "ru_topics": [
+  "кластеризация",
+  "метод опорных векторов",
+  "линейная регрессия",
+  "логистическая регрессия",
+  "нейронные сети",
+  "оценка моделей",
+  "деревья решений",
+  "регуляризация"
+ ],
+ "id": "tc_167",
+ "layout": "prose"
+}

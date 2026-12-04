@@ -1,0 +1,18 @@
+University: Partner University D (SYNTHETIC)
+Course: INF201 — Introduction to Programming
+ECTS: 6
+Total hours: 180
+Year of study: 2
+Topics:
+- advanced debugging in practice
+- advanced arrays and lists
+- basics of conditionals
+- recursion basics concepts
+- basics of variables and data types
+- introduction to file input and output
+- basics of functions
+- loops concepts
+
+Transcript entry:
+Grade: A
+Completed: 2023

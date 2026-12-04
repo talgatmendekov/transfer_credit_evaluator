@@ -1,0 +1,36 @@
+{
+ "kind": "equivalent",
+ "target": "MATH202",
+ "gold_decision": "elective",
+ "record": {
+  "university": "Partner University D",
+  "code": "INF449",
+  "title": "Principles of Probability and Statistics",
+  "ects": 3,
+  "hours": 90,
+  "year_level": 2,
+  "topics": [
+   "linear regression basics in practice",
+   "advanced central limit theorem",
+   "basics of conditional probability",
+   "basics of distributions and applications",
+   "advanced probability axioms",
+   "basics of hypothesis testing and applications",
+   "expectation and variance concepts"
+  ],
+  "grade": "B",
+  "year_taken": 2024
+ },
+ "ru_title": "Теория вероятностей и статистика",
+ "ru_topics": [
+  "основы линейной регрессии",
+  "центральная предельная теорема",
+  "условная вероятность",
+  "распределения",
+  "аксиомы вероятности",
+  "проверка гипотез",
+  "математическое ожидание и дисперсия"
+ ],
+ "id": "tc_188",
+ "layout": "prose"
+}

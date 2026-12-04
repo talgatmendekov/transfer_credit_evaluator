@@ -1,0 +1,34 @@
+{
+ "kind": "partial",
+ "target": "MATH101",
+ "gold_decision": "elective",
+ "record": {
+  "university": "Partner University A",
+  "code": "INF233",
+  "title": "Principles of Calculus I",
+  "ects": 6,
+  "hours": 180,
+  "year_level": 2,
+  "topics": [
+   "conditional probability",
+   "introduction to techniques of integration",
+   "applications of derivatives concepts",
+   "central limit theorem and applications",
+   "distributions concepts",
+   "basics of probability axioms"
+  ],
+  "grade": "B+",
+  "year_taken": 2022
+ },
+ "ru_title": "Математический анализ I",
+ "ru_topics": [
+  "условная вероятность",
+  "методы интегрирования",
+  "приложения производной",
+  "центральная предельная теорема",
+  "распределения",
+  "аксиомы вероятности"
+ ],
+ "id": "tc_039",
+ "layout": "english"
+}

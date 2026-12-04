@@ -1,0 +1,15 @@
+Университет: Partner University C (СИНТЕТИЧЕСКИЙ)
+Дисциплина: CMP357 — Microeconomics
+Кредиты ECTS: 6
+Трудоёмкость, часов: 180
+Курс: 2
+Темы дисциплины:
+1. basics of supply and demand
+2. welfare economics concepts
+3. advanced producer theory
+4. game theory basics
+5. consumer theory in practice
+
+Выписка из зачётной книжки:
+Оценка: D
+Год окончания: 2026

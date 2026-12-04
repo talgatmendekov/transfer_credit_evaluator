@@ -1,0 +1,16 @@
+University: Partner University A (SYNTHETIC)
+Course: INF242 — Organic Chemistry
+ECTS: 5
+Total hours: 150
+Year of study: 2
+Topics:
+- spectroscopy
+- introduction to hydrocarbons
+- introduction to reaction mechanisms and applications
+- advanced polymers
+- stereochemistry
+- functional groups
+
+Transcript entry:
+Grade: 3
+Completed: 2026

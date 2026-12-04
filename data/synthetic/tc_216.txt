@@ -1,0 +1,17 @@
+University: Partner University C (SYNTHETIC)
+Course: INF261 — Introduction to Operating Systems
+ECTS: 6
+Total hours: 180
+Year of study: 2
+Topics:
+- basics of CPU scheduling and applications
+- advanced uninformed search
+- basics of file systems in practice
+- advanced constraint satisfaction
+- basics of heuristic search
+- synchronization
+- intelligent agents in practice
+
+Transcript entry:
+Grade: A
+Completed: 2024

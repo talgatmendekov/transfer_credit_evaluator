@@ -1,0 +1,36 @@
+{
+ "kind": "partial",
+ "target": "CS301",
+ "gold_decision": "elective",
+ "record": {
+  "university": "Partner University C",
+  "code": "MAT372",
+  "title": "Fundamentals of Operating Systems",
+  "ects": 5,
+  "hours": 150,
+  "year_level": 2,
+  "topics": [
+   "basics of web frameworks",
+   "HTML and CSS in practice",
+   "synchronization",
+   "input output systems in practice",
+   "introduction to JavaScript",
+   "advanced responsive design concepts",
+   "introduction to file systems in practice"
+  ],
+  "grade": "B-",
+  "year_taken": 2023
+ },
+ "ru_title": "Операционные системы",
+ "ru_topics": [
+  "веб-фреймворки",
+  "HTML и CSS",
+  "синхронизация",
+  "системы ввода-вывода",
+  "JavaScript",
+  "адаптивный дизайн",
+  "файловые системы"
+ ],
+ "id": "tc_134",
+ "layout": "prose"
+}

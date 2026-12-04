@@ -1,0 +1,38 @@
+{
+ "kind": "equivalent",
+ "target": "CS202",
+ "gold_decision": "none",
+ "record": {
+  "university": "Partner University D",
+  "code": "INF385",
+  "title": "Databases I",
+  "ects": 6,
+  "hours": 180,
+  "year_level": 2,
+  "topics": [
+   "entity relationship modelling",
+   "advanced indexing",
+   "introduction to query optimization and applications",
+   "basics of normalization",
+   "introduction to transactions in practice",
+   "basics of NoSQL databases",
+   "introduction to relational model",
+   "basics of SQL querying concepts"
+  ],
+  "grade": "2",
+  "year_taken": 2026
+ },
+ "ru_title": "Базы данных",
+ "ru_topics": [
+  "ER-моделирование",
+  "индексирование",
+  "оптимизация запросов",
+  "нормализация",
+  "транзакции",
+  "NoSQL базы данных",
+  "реляционная модель",
+  "SQL-запросы"
+ ],
+ "id": "tc_157",
+ "layout": "russian"
+}

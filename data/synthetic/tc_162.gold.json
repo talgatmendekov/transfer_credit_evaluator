@@ -1,0 +1,32 @@
+{
+ "kind": "partial",
+ "target": "CS402",
+ "gold_decision": "none",
+ "record": {
+  "university": "Partner University A",
+  "code": "CMP188",
+  "title": "Machine Learning",
+  "ects": 7,
+  "hours": 210,
+  "year_level": 3,
+  "topics": [
+   "advanced neural networks",
+   "advanced CPU scheduling and applications",
+   "virtual memory in practice",
+   "introduction to processes and threads and applications",
+   "support vector machines"
+  ],
+  "grade": "A-",
+  "year_taken": 2019
+ },
+ "ru_title": "Машинное обучение",
+ "ru_topics": [
+  "нейронные сети",
+  "планирование процессора",
+  "виртуальная память",
+  "процессы и потоки",
+  "метод опорных векторов"
+ ],
+ "id": "tc_162",
+ "layout": "english"
+}

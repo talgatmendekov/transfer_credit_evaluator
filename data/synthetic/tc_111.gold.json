@@ -1,0 +1,36 @@
+{
+ "kind": "equivalent",
+ "target": "CS304",
+ "gold_decision": "elective",
+ "record": {
+  "university": "Partner University A",
+  "code": "CSE429",
+  "title": "Software Engineering I",
+  "ects": 4,
+  "hours": 120,
+  "year_level": 4,
+  "topics": [
+   "advanced project estimation in practice",
+   "advanced software development life cycle in practice",
+   "basics of requirements engineering",
+   "advanced software testing",
+   "basics of agile methods",
+   "basics of design patterns",
+   "version control concepts"
+  ],
+  "grade": "B+",
+  "year_taken": 2025
+ },
+ "ru_title": "Программная инженерия",
+ "ru_topics": [
+  "оценка проектов",
+  "жизненный цикл разработки ПО",
+  "инженерия требований",
+  "тестирование ПО",
+  "гибкие методологии",
+  "паттерны проектирования",
+  "системы контроля версий"
+ ],
+ "id": "tc_111",
+ "layout": "english"
+}

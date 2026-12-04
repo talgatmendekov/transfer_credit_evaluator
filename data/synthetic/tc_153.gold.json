@@ -1,0 +1,38 @@
+{
+ "kind": "equivalent",
+ "target": "CS101",
+ "gold_decision": "full",
+ "record": {
+  "university": "Partner University D",
+  "code": "INF201",
+  "title": "Introduction to Programming",
+  "ects": 6,
+  "hours": 180,
+  "year_level": 2,
+  "topics": [
+   "advanced debugging in practice",
+   "advanced arrays and lists",
+   "basics of conditionals",
+   "recursion basics concepts",
+   "basics of variables and data types",
+   "introduction to file input and output",
+   "basics of functions",
+   "loops concepts"
+  ],
+  "grade": "A",
+  "year_taken": 2023
+ },
+ "ru_title": "Основы программирования",
+ "ru_topics": [
+  "отладка программ",
+  "массивы и списки",
+  "условные операторы",
+  "основы рекурсии",
+  "переменные и типы данных",
+  "работа с файлами",
+  "функции",
+  "циклы"
+ ],
+ "id": "tc_153",
+ "layout": "english"
+}

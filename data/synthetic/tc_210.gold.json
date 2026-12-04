@@ -1,0 +1,38 @@
+{
+ "kind": "equivalent",
+ "target": "CS401",
+ "gold_decision": "full",
+ "record": {
+  "university": "Partner University B",
+  "code": "CSE344",
+  "title": "Artificial Intelligence I",
+  "ects": 6,
+  "hours": 180,
+  "year_level": 4,
+  "topics": [
+   "advanced probabilistic reasoning in practice",
+   "advanced heuristic search",
+   "advanced propositional logic and applications",
+   "introduction to constraint satisfaction concepts",
+   "introduction to machine learning basics",
+   "introduction to uninformed search",
+   "basics of Markov decision processes",
+   "basics of intelligent agents"
+  ],
+  "grade": "5",
+  "year_taken": 2026
+ },
+ "ru_title": "Искусственный интеллект",
+ "ru_topics": [
+  "вероятностный вывод",
+  "эвристический поиск",
+  "логика высказываний",
+  "удовлетворение ограничений",
+  "основы машинного обучения",
+  "неинформированный поиск",
+  "марковские процессы принятия решений",
+  "интеллектуальные агенты"
+ ],
+ "id": "tc_210",
+ "layout": "english"
+}

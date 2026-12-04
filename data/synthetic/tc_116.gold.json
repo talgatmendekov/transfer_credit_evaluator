@@ -1,0 +1,36 @@
+{
+ "kind": "equivalent",
+ "target": "CS202",
+ "gold_decision": "full",
+ "record": {
+  "university": "Partner University A",
+  "code": "MAT165",
+  "title": "Databases I",
+  "ects": 6,
+  "hours": 180,
+  "year_level": 1,
+  "topics": [
+   "normalization",
+   "entity relationship modelling",
+   "NoSQL databases",
+   "transactions and applications",
+   "SQL queries",
+   "introduction to query optimization and applications",
+   "relational model"
+  ],
+  "grade": "A",
+  "year_taken": 2026
+ },
+ "ru_title": "Базы данных",
+ "ru_topics": [
+  "нормализация",
+  "ER-моделирование",
+  "NoSQL базы данных",
+  "транзакции",
+  "SQL-запросы",
+  "оптимизация запросов",
+  "реляционная модель"
+ ],
+ "id": "tc_116",
+ "layout": "prose"
+}

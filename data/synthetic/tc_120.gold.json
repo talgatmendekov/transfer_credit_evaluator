@@ -1,0 +1,27 @@
+{
+ "kind": "unrelated",
+ "target": null,
+ "gold_decision": "none",
+ "record": {
+  "university": "Partner University D",
+  "code": "CMP171",
+  "title": "Organic Chemistry",
+  "ects": 5,
+  "hours": 150,
+  "year_level": 2,
+  "topics": [
+   "spectroscopy",
+   "polymers and applications",
+   "reaction mechanisms in practice",
+   "advanced stereochemistry in practice",
+   "functional groups",
+   "advanced hydrocarbons concepts"
+  ],
+  "grade": "C+",
+  "year_taken": 2023
+ },
+ "ru_title": null,
+ "ru_topics": null,
+ "id": "tc_120",
+ "layout": "english"
+}

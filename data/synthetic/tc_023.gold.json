@@ -1,0 +1,36 @@
+{
+ "kind": "equivalent",
+ "target": "CS304",
+ "gold_decision": "none",
+ "record": {
+  "university": "Partner University B",
+  "code": "CSE328",
+  "title": "Software Engineering and Applications",
+  "ects": 7,
+  "hours": 210,
+  "year_level": 3,
+  "topics": [
+   "basics of project estimation",
+   "basics of requirements engineering in practice",
+   "advanced UML modelling concepts",
+   "software testing",
+   "basics of design patterns",
+   "advanced agile methods",
+   "version control in practice"
+  ],
+  "grade": "3",
+  "year_taken": 2019
+ },
+ "ru_title": "Программная инженерия",
+ "ru_topics": [
+  "оценка проектов",
+  "инженерия требований",
+  "моделирование на UML",
+  "тестирование ПО",
+  "паттерны проектирования",
+  "гибкие методологии",
+  "системы контроля версий"
+ ],
+ "id": "tc_023",
+ "layout": "prose"
+}

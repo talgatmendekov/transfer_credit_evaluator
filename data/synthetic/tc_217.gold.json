@@ -1,0 +1,34 @@
+{
+ "kind": "equivalent",
+ "target": "MATH201",
+ "gold_decision": "elective",
+ "record": {
+  "university": "Partner University B",
+  "code": "CSE105",
+  "title": "Introduction to Linear Algebra",
+  "ects": 4,
+  "hours": 120,
+  "year_level": 3,
+  "topics": [
+   "systems of linear equations",
+   "vector spaces",
+   "linear transformations",
+   "determinants in practice",
+   "basics of eigenvalues and eigenvectors concepts",
+   "orthogonality"
+  ],
+  "grade": "4",
+  "year_taken": 2026
+ },
+ "ru_title": "Линейная алгебра",
+ "ru_topics": [
+  "системы линейных уравнений",
+  "векторные пространства",
+  "линейные преобразования",
+  "определители",
+  "собственные значения и векторы",
+  "ортогональность"
+ ],
+ "id": "tc_217",
+ "layout": "russian"
+}

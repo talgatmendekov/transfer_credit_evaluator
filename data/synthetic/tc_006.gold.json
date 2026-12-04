@@ -1,0 +1,38 @@
+{
+ "kind": "equivalent",
+ "target": "MATH101",
+ "gold_decision": "elective",
+ "record": {
+  "university": "Partner University D",
+  "code": "CMP330",
+  "title": "Principles of Calculus I",
+  "ects": 3,
+  "hours": 90,
+  "year_level": 1,
+  "topics": [
+   "derivatives",
+   "techniques of integration and applications",
+   "integrals and applications",
+   "applications of integrals and applications",
+   "advanced sequences and series",
+   "continuity and applications",
+   "limits in practice",
+   "applications of derivatives"
+  ],
+  "grade": "B",
+  "year_taken": 2026
+ },
+ "ru_title": "Математический анализ I",
+ "ru_topics": [
+  "производные",
+  "методы интегрирования",
+  "интегралы",
+  "приложения интеграла",
+  "последовательности и ряды",
+  "непрерывность",
+  "пределы",
+  "приложения производной"
+ ],
+ "id": "tc_006",
+ "layout": "english"
+}

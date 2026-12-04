@@ -1,0 +1,38 @@
+{
+ "kind": "equivalent",
+ "target": "CS301",
+ "gold_decision": "full",
+ "record": {
+  "university": "Partner University D",
+  "code": "CMP338",
+  "title": "Operating Systems and Applications",
+  "ects": 6,
+  "hours": 180,
+  "year_level": 4,
+  "topics": [
+   "advanced input output systems in practice",
+   "synchronization concepts",
+   "deadlocks",
+   "basics of processes and threads concepts",
+   "CPU scheduling",
+   "memory management in practice",
+   "introduction to file systems concepts",
+   "virtual memory and applications"
+  ],
+  "grade": "B-",
+  "year_taken": 2025
+ },
+ "ru_title": "Операционные системы",
+ "ru_topics": [
+  "системы ввода-вывода",
+  "синхронизация",
+  "взаимоблокировки",
+  "процессы и потоки",
+  "планирование процессора",
+  "управление памятью",
+  "файловые системы",
+  "виртуальная память"
+ ],
+ "id": "tc_101",
+ "layout": "prose"
+}

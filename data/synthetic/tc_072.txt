@@ -1,0 +1,17 @@
+University: Partner University A (SYNTHETIC)
+Course: CSE383 — Artificial Intelligence and Applications
+ECTS: 3
+Total hours: 90
+Year of study: 3
+Topics:
+- heuristic search concepts
+- constraint satisfaction
+- introduction to Markov decision processes concepts
+- machine learning fundamentals concepts
+- propositional logic and applications
+- probabilistic reasoning
+- uninformed search in practice
+
+Transcript entry:
+Grade: B+
+Completed: 2025

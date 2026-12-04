@@ -1,0 +1,38 @@
+{
+ "kind": "equivalent",
+ "target": "MATH202",
+ "gold_decision": "full",
+ "record": {
+  "university": "Partner University C",
+  "code": "CMP377",
+  "title": "Principles of Probability and Statistics",
+  "ects": 6,
+  "hours": 180,
+  "year_level": 2,
+  "topics": [
+   "probability axioms",
+   "introduction to random variables",
+   "hypothesis testing",
+   "advanced conditional probability",
+   "expectation and variance",
+   "distributions concepts",
+   "linear regression fundamentals concepts",
+   "central limit theorem"
+  ],
+  "grade": "C+",
+  "year_taken": 2026
+ },
+ "ru_title": "Теория вероятностей и статистика",
+ "ru_topics": [
+  "аксиомы вероятности",
+  "случайные величины",
+  "проверка гипотез",
+  "условная вероятность",
+  "математическое ожидание и дисперсия",
+  "распределения",
+  "основы линейной регрессии",
+  "центральная предельная теорема"
+ ],
+ "id": "tc_050",
+ "layout": "prose"
+}

@@ -1,0 +1,36 @@
+{
+ "kind": "equivalent",
+ "target": "CS402",
+ "gold_decision": "full",
+ "record": {
+  "university": "Partner University D",
+  "code": "CSE152",
+  "title": "Fundamentals of Machine Learning",
+  "ects": 5,
+  "hours": 150,
+  "year_level": 4,
+  "topics": [
+   "introduction to linear regression",
+   "advanced decision trees",
+   "clustering in practice",
+   "advanced neural networks in practice",
+   "logistic regression and applications",
+   "regularization",
+   "introduction to model evaluation in practice"
+  ],
+  "grade": "C+",
+  "year_taken": 2025
+ },
+ "ru_title": "Машинное обучение",
+ "ru_topics": [
+  "линейная регрессия",
+  "деревья решений",
+  "кластеризация",
+  "нейронные сети",
+  "логистическая регрессия",
+  "регуляризация",
+  "оценка моделей"
+ ],
+ "id": "tc_020",
+ "layout": "prose"
+}

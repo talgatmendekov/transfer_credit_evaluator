@@ -1,0 +1,36 @@
+{
+ "kind": "equivalent",
+ "target": "CS202",
+ "gold_decision": "full",
+ "record": {
+  "university": "Partner University A",
+  "code": "CMP225",
+  "title": "Databases",
+  "ects": 6,
+  "hours": 180,
+  "year_level": 2,
+  "topics": [
+   "introduction to NoSQL databases",
+   "indexing in practice",
+   "transactions concepts",
+   "basics of relational model",
+   "advanced query optimization",
+   "advanced entity relationship design",
+   "basics of SQL querying concepts"
+  ],
+  "grade": "C",
+  "year_taken": 2023
+ },
+ "ru_title": "Базы данных",
+ "ru_topics": [
+  "NoSQL базы данных",
+  "индексирование",
+  "транзакции",
+  "реляционная модель",
+  "оптимизация запросов",
+  "ER-моделирование",
+  "SQL-запросы"
+ ],
+ "id": "tc_059",
+ "layout": "prose"
+}

@@ -1,0 +1,36 @@
+{
+ "kind": "equivalent",
+ "target": "MATH101",
+ "gold_decision": "elective",
+ "record": {
+  "university": "Partner University D",
+  "code": "MAT429",
+  "title": "Calculus I",
+  "ects": 3,
+  "hours": 90,
+  "year_level": 1,
+  "topics": [
+   "derivatives",
+   "introduction to applications of derivatives in practice",
+   "techniques of integration and applications",
+   "basics of limits in practice",
+   "advanced sequences and series and applications",
+   "applications of integrals concepts",
+   "continuity"
+  ],
+  "grade": "4",
+  "year_taken": 2023
+ },
+ "ru_title": "Математический анализ I",
+ "ru_topics": [
+  "производные",
+  "приложения производной",
+  "методы интегрирования",
+  "пределы",
+  "последовательности и ряды",
+  "приложения интеграла",
+  "непрерывность"
+ ],
+ "id": "tc_056",
+ "layout": "prose"
+}

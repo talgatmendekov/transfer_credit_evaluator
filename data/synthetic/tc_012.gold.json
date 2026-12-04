@@ -1,0 +1,36 @@
+{
+ "kind": "partial",
+ "target": "MATH201",
+ "gold_decision": "elective",
+ "record": {
+  "university": "Partner University B",
+  "code": "MAT486",
+  "title": "Linear Algebra I",
+  "ects": 7,
+  "hours": 210,
+  "year_level": 2,
+  "topics": [
+   "advanced orthogonality",
+   "systems of linear equations concepts",
+   "derivatives concepts",
+   "limits",
+   "basics of applications of integrals",
+   "introduction to techniques of integration",
+   "advanced matrices and applications"
+  ],
+  "grade": "B",
+  "year_taken": 2024
+ },
+ "ru_title": "Линейная алгебра",
+ "ru_topics": [
+  "ортогональность",
+  "системы линейных уравнений",
+  "производные",
+  "пределы",
+  "приложения интеграла",
+  "методы интегрирования",
+  "матрицы"
+ ],
+ "id": "tc_012",
+ "layout": "english"
+}

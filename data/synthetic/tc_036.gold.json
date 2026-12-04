@@ -1,0 +1,25 @@
+{
+ "kind": "unrelated",
+ "target": null,
+ "gold_decision": "none",
+ "record": {
+  "university": "Partner University D",
+  "code": "CSE190",
+  "title": "Organic Chemistry",
+  "ects": 6,
+  "hours": 180,
+  "year_level": 1,
+  "topics": [
+   "basics of functional groups concepts",
+   "introduction to stereochemistry",
+   "reaction mechanisms",
+   "hydrocarbons in practice"
+  ],
+  "grade": "B-",
+  "year_taken": 2019
+ },
+ "ru_title": null,
+ "ru_topics": null,
+ "id": "tc_036",
+ "layout": "english"
+}

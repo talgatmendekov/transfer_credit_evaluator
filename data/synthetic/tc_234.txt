@@ -1,0 +1,18 @@
+University: Partner University C (SYNTHETIC)
+Course: CMP285 — Fundamentals of Algorithms
+ECTS: 3
+Total hours: 90
+Year of study: 3
+Topics:
+- dynamic coding
+- introduction to sorting algorithms concepts
+- graph search
+- NP-completeness concepts
+- introduction to greedy methods and applications
+- shortest paths in practice
+- divide and conquer and applications
+- asymptotic analysis concepts
+
+Transcript entry:
+Grade: C
+Completed: 2017

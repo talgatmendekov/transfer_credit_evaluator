@@ -1,0 +1,18 @@
+University: Partner University D (SYNTHETIC)
+Course: CMP318 — Principles of Databases
+ECTS: 4
+Total hours: 120
+Year of study: 2
+Topics:
+- normalization
+- introduction to indexing
+- introduction to SQL queries in practice
+- relational model
+- NoSQL databases
+- advanced transactions concepts
+- introduction to query optimization
+- basics of entity relationship modelling and applications
+
+Transcript entry:
+Grade: 3
+Completed: 2026

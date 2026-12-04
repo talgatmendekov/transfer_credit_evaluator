@@ -1,0 +1,34 @@
+{
+ "kind": "partial",
+ "target": "MATH101",
+ "gold_decision": "none",
+ "record": {
+  "university": "Partner University B",
+  "code": "MAT442",
+  "title": "Calculus I I",
+  "ects": 5,
+  "hours": 150,
+  "year_level": 1,
+  "topics": [
+   "advanced logistic regression concepts",
+   "introduction to applications of integrals in practice",
+   "model evaluation",
+   "neural networks in practice",
+   "basics of limits concepts",
+   "applications of derivatives in practice"
+  ],
+  "grade": "3",
+  "year_taken": 2019
+ },
+ "ru_title": "Математический анализ I",
+ "ru_topics": [
+  "логистическая регрессия",
+  "приложения интеграла",
+  "оценка моделей",
+  "нейронные сети",
+  "пределы",
+  "приложения производной"
+ ],
+ "id": "tc_119",
+ "layout": "prose"
+}

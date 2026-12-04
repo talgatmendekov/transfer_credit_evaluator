@@ -1,0 +1,16 @@
+University: Partner University D (SYNTHETIC)
+Course: INF129 — World History
+ECTS: 5
+Total hours: 150
+Year of study: 1
+Topics:
+- world wars and applications
+- basics of ancient civilizations
+- introduction to industrial revolution and applications
+- basics of cold war in practice
+- basics of decolonization in practice
+- the middle ages concepts
+
+Transcript entry:
+Grade: B+
+Completed: 2022

@@ -1,0 +1,34 @@
+{
+ "kind": "equivalent",
+ "target": "CS301",
+ "gold_decision": "full",
+ "record": {
+  "university": "Partner University D",
+  "code": "CSE364",
+  "title": "Principles of Operating Systems",
+  "ects": 6,
+  "hours": 180,
+  "year_level": 3,
+  "topics": [
+   "virtual memory in practice",
+   "memory management in practice",
+   "file systems in practice",
+   "synchronization",
+   "deadlocks",
+   "processes and threads concepts"
+  ],
+  "grade": "C+",
+  "year_taken": 2025
+ },
+ "ru_title": "Операционные системы",
+ "ru_topics": [
+  "виртуальная память",
+  "управление памятью",
+  "файловые системы",
+  "синхронизация",
+  "взаимоблокировки",
+  "процессы и потоки"
+ ],
+ "id": "tc_026",
+ "layout": "prose"
+}

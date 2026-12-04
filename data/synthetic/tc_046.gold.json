@@ -1,0 +1,36 @@
+{
+ "kind": "partial",
+ "target": "MATH201",
+ "gold_decision": "elective",
+ "record": {
+  "university": "Partner University A",
+  "code": "MAT124",
+  "title": "Linear Algebra",
+  "ects": 6,
+  "hours": 180,
+  "year_level": 2,
+  "topics": [
+   "introduction to probability axioms",
+   "matrices",
+   "basics of distributions",
+   "linear transformations",
+   "basics of random variables and applications",
+   "advanced expectation and variance",
+   "introduction to singular value decomposition"
+  ],
+  "grade": "B-",
+  "year_taken": 2023
+ },
+ "ru_title": "Линейная алгебра",
+ "ru_topics": [
+  "аксиомы вероятности",
+  "матрицы",
+  "распределения",
+  "линейные преобразования",
+  "случайные величины",
+  "математическое ожидание и дисперсия",
+  "сингулярное разложение"
+ ],
+ "id": "tc_046",
+ "layout": "russian"
+}

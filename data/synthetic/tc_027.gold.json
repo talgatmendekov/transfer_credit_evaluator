@@ -1,0 +1,38 @@
+{
+ "kind": "equivalent",
+ "target": "CS303",
+ "gold_decision": "full",
+ "record": {
+  "university": "Partner University B",
+  "code": "CMP354",
+  "title": "Principles of Web Development",
+  "ects": 6,
+  "hours": 180,
+  "year_level": 2,
+  "topics": [
+   "advanced responsive design",
+   "authentication on the web",
+   "basics of web frameworks and applications",
+   "REST APIs",
+   "advanced client server architecture",
+   "deployment in practice",
+   "advanced JavaScript in practice",
+   "HTML and CSS concepts"
+  ],
+  "grade": "B+",
+  "year_taken": 2025
+ },
+ "ru_title": "Веб-разработка",
+ "ru_topics": [
+  "адаптивный дизайн",
+  "аутентификация в вебе",
+  "веб-фреймворки",
+  "REST API",
+  "клиент-серверная архитектура",
+  "развёртывание приложений",
+  "JavaScript",
+  "HTML и CSS"
+ ],
+ "id": "tc_027",
+ "layout": "english"
+}

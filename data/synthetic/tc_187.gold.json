@@ -1,0 +1,36 @@
+{
+ "kind": "partial",
+ "target": "CS102",
+ "gold_decision": "elective",
+ "record": {
+  "university": "Partner University D",
+  "code": "CMP225",
+  "title": "Principles of Data Structures",
+  "ects": 3,
+  "hours": 90,
+  "year_level": 1,
+  "topics": [
+   "advanced systems of linear equations concepts",
+   "basics of eigenvalues and eigenvectors in practice",
+   "complexity analysis",
+   "introduction to singular value decomposition concepts",
+   "basics of linked lists",
+   "basics of matrices",
+   "hash tables"
+  ],
+  "grade": "A-",
+  "year_taken": 2025
+ },
+ "ru_title": "Структуры данных",
+ "ru_topics": [
+  "системы линейных уравнений",
+  "собственные значения и векторы",
+  "анализ сложности",
+  "сингулярное разложение",
+  "связные списки",
+  "матрицы",
+  "хеш-таблицы"
+ ],
+ "id": "tc_187",
+ "layout": "russian"
+}

@@ -1,0 +1,26 @@
+{
+ "kind": "unrelated",
+ "target": null,
+ "gold_decision": "none",
+ "record": {
+  "university": "Partner University B",
+  "code": "MAT416",
+  "title": "World History",
+  "ects": 4,
+  "hours": 120,
+  "year_level": 2,
+  "topics": [
+   "cold war",
+   "advanced decolonization",
+   "introduction to ancient civilizations",
+   "world wars",
+   "the middle ages"
+  ],
+  "grade": "4",
+  "year_taken": 2026
+ },
+ "ru_title": null,
+ "ru_topics": null,
+ "id": "tc_044",
+ "layout": "prose"
+}

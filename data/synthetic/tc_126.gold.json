@@ -1,0 +1,34 @@
+{
+ "kind": "equivalent",
+ "target": "CS202",
+ "gold_decision": "none",
+ "record": {
+  "university": "Partner University D",
+  "code": "CMP390",
+  "title": "Introduction to Databases",
+  "ects": 4,
+  "hours": 120,
+  "year_level": 2,
+  "topics": [
+   "entity relationship modelling concepts",
+   "introduction to NoSQL databases",
+   "query optimization concepts",
+   "advanced indexing concepts",
+   "normalization",
+   "basics of relational model"
+  ],
+  "grade": "F",
+  "year_taken": 2026
+ },
+ "ru_title": "Базы данных",
+ "ru_topics": [
+  "ER-моделирование",
+  "NoSQL базы данных",
+  "оптимизация запросов",
+  "индексирование",
+  "нормализация",
+  "реляционная модель"
+ ],
+ "id": "tc_126",
+ "layout": "english"
+}

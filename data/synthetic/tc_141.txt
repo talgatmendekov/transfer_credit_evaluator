@@ -1,0 +1,16 @@
+University: Partner University B (SYNTHETIC)
+Course: MAT159 — Databases
+ECTS: 5
+Total hours: 150
+Year of study: 1
+Topics:
+- introduction to entity relationship modelling and applications
+- advanced normalization and applications
+- advanced NoSQL databases and applications
+- indexing and applications
+- basics of query optimization concepts
+- relational model
+
+Transcript entry:
+Grade: B+
+Completed: 2023

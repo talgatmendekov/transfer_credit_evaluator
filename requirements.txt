@@ -1,0 +1,8 @@
+streamlit>=1.40
+pandas
+pypdf
+pyyaml
+anthropic
+pytest
+scikit-learn
+numpy

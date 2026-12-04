@@ -1,0 +1,16 @@
+University: Partner University D (SYNTHETIC)
+Course: CMP202 — Introduction to Computer Networks
+ECTS: 5
+Total hours: 150
+Year of study: 3
+Topics:
+- network security basics
+- HTTP and web protocols
+- advanced TCP and UDP in practice
+- introduction to integrals
+- techniques of integration
+- continuity
+
+Transcript entry:
+Grade: A-
+Completed: 2025

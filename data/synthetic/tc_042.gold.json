@@ -1,0 +1,36 @@
+{
+ "kind": "equivalent",
+ "target": "CS102",
+ "gold_decision": "full",
+ "record": {
+  "university": "Partner University C",
+  "code": "CSE442",
+  "title": "Data Structures I",
+  "ects": 7,
+  "hours": 210,
+  "year_level": 1,
+  "topics": [
+   "balanced trees",
+   "introduction to stacks and queues",
+   "introduction to linked lists and applications",
+   "heaps and priority queues",
+   "basics of complexity study in practice",
+   "binary search trees",
+   "graphs representation"
+  ],
+  "grade": "A",
+  "year_taken": 2023
+ },
+ "ru_title": "Структуры данных",
+ "ru_topics": [
+  "сбалансированные деревья",
+  "стеки и очереди",
+  "связные списки",
+  "кучи и очереди с приоритетом",
+  "анализ сложности",
+  "двоичные деревья поиска",
+  "представление графов"
+ ],
+ "id": "tc_042",
+ "layout": "english"
+}

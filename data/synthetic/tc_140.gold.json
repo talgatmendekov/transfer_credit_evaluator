@@ -1,0 +1,36 @@
+{
+ "kind": "equivalent",
+ "target": "CS402",
+ "gold_decision": "full",
+ "record": {
+  "university": "Partner University B",
+  "code": "INF417",
+  "title": "Introduction to Machine Learning",
+  "ects": 7,
+  "hours": 210,
+  "year_level": 4,
+  "topics": [
+   "introduction to clustering",
+   "advanced logistic regression and applications",
+   "basics of model evaluation",
+   "advanced support vector machines and applications",
+   "decision trees concepts",
+   "basics of regularization",
+   "introduction to linear regression"
+  ],
+  "grade": "A",
+  "year_taken": 2026
+ },
+ "ru_title": "Машинное обучение",
+ "ru_topics": [
+  "кластеризация",
+  "логистическая регрессия",
+  "оценка моделей",
+  "метод опорных векторов",
+  "деревья решений",
+  "регуляризация",
+  "линейная регрессия"
+ ],
+ "id": "tc_140",
+ "layout": "prose"
+}

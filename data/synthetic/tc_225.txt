@@ -1,0 +1,16 @@
+University: Partner University A (SYNTHETIC)
+Course: INF305 — Web Development I
+ECTS: 6
+Total hours: 180
+Year of study: 3
+Topics:
+- input output systems in practice
+- responsive design
+- advanced JavaScript concepts
+- virtual memory and applications
+- advanced client server architecture
+- introduction to CPU scheduling and applications
+
+Transcript entry:
+Grade: A
+Completed: 2025

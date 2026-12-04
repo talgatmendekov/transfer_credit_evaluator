@@ -1,0 +1,25 @@
+{
+ "kind": "unrelated",
+ "target": null,
+ "gold_decision": "none",
+ "record": {
+  "university": "Partner University C",
+  "code": "CSE479",
+  "title": "Microeconomics",
+  "ects": 6,
+  "hours": 180,
+  "year_level": 3,
+  "topics": [
+   "supply and demand",
+   "consumer theory",
+   "welfare economics",
+   "market structures"
+  ],
+  "grade": "4",
+  "year_taken": 2025
+ },
+ "ru_title": null,
+ "ru_topics": null,
+ "id": "tc_181",
+ "layout": "russian"
+}

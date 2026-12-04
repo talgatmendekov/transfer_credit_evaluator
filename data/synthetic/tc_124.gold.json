@@ -1,0 +1,36 @@
+{
+ "kind": "partial",
+ "target": "CS401",
+ "gold_decision": "none",
+ "record": {
+  "university": "Partner University D",
+  "code": "CSE274",
+  "title": "Artificial Intelligence and Applications",
+  "ects": 5,
+  "hours": 150,
+  "year_level": 4,
+  "topics": [
+   "advanced intelligent agents in practice",
+   "machine learning basics and applications",
+   "web application security concepts",
+   "probabilistic reasoning in practice",
+   "advanced security policies and applications",
+   "advanced malware",
+   "introduction to cryptography fundamentals concepts"
+  ],
+  "grade": "C",
+  "year_taken": 2017
+ },
+ "ru_title": "Искусственный интеллект",
+ "ru_topics": [
+  "интеллектуальные агенты",
+  "основы машинного обучения",
+  "безопасность веб-приложений",
+  "вероятностный вывод",
+  "политики безопасности",
+  "вредоносное ПО",
+  "основы криптографии"
+ ],
+ "id": "tc_124",
+ "layout": "russian"
+}

@@ -1,0 +1,32 @@
+{
+ "kind": "partial",
+ "target": "CS403",
+ "gold_decision": "none",
+ "record": {
+  "university": "Partner University B",
+  "code": "INF221",
+  "title": "Principles of Computer Security",
+  "ects": 3,
+  "hours": 90,
+  "year_level": 4,
+  "topics": [
+   "web application security and applications",
+   "SQL queries in practice",
+   "advanced secure coding in practice",
+   "relational model",
+   "introduction to query optimization"
+  ],
+  "grade": "B+",
+  "year_taken": 2019
+ },
+ "ru_title": "Компьютерная безопасность",
+ "ru_topics": [
+  "безопасность веб-приложений",
+  "SQL-запросы",
+  "безопасное программирование",
+  "реляционная модель",
+  "оптимизация запросов"
+ ],
+ "id": "tc_122",
+ "layout": "prose"
+}

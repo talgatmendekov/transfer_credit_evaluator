@@ -1,0 +1,17 @@
+University: Partner University B (SYNTHETIC)
+Course: INF454 — Web Development
+ECTS: 5
+Total hours: 150
+Year of study: 4
+Topics:
+- web frameworks
+- client server architecture
+- introduction to responsive design
+- basics of authentication on the web
+- introduction to deployment and applications
+- JavaScript in practice
+- introduction to REST APIs in practice
+
+Transcript entry:
+Grade: 2
+Completed: 2019

@@ -1,0 +1,34 @@
+{
+ "kind": "partial",
+ "target": "MATH201",
+ "gold_decision": "elective",
+ "record": {
+  "university": "Partner University B",
+  "code": "CMP467",
+  "title": "Introduction to Linear Algebra",
+  "ects": 6,
+  "hours": 180,
+  "year_level": 1,
+  "topics": [
+   "introduction to sorting methods",
+   "basics of greedy methods concepts",
+   "advanced determinants and applications",
+   "orthogonality",
+   "systems of linear equations",
+   "introduction to shortest paths in practice"
+  ],
+  "grade": "A-",
+  "year_taken": 2024
+ },
+ "ru_title": "Линейная алгебра",
+ "ru_topics": [
+  "алгоритмы сортировки",
+  "жадные алгоритмы",
+  "определители",
+  "ортогональность",
+  "системы линейных уравнений",
+  "кратчайшие пути"
+ ],
+ "id": "tc_085",
+ "layout": "russian"
+}

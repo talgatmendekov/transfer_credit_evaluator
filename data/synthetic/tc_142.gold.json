@@ -1,0 +1,26 @@
+{
+ "kind": "unrelated",
+ "target": null,
+ "gold_decision": "none",
+ "record": {
+  "university": "Partner University A",
+  "code": "INF387",
+  "title": "Graphic Design",
+  "ects": 4,
+  "hours": 120,
+  "year_level": 1,
+  "topics": [
+   "introduction to layout and composition",
+   "portfolio and applications",
+   "basics of vector graphics and applications",
+   "basics of typography",
+   "color theory and applications"
+  ],
+  "grade": "B+",
+  "year_taken": 2024
+ },
+ "ru_title": null,
+ "ru_topics": null,
+ "id": "tc_142",
+ "layout": "russian"
+}

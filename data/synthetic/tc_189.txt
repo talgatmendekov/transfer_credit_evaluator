@@ -1,0 +1,16 @@
+University: Partner University C (SYNTHETIC)
+Course: CMP401 — World History
+ECTS: 4
+Total hours: 120
+Year of study: 3
+Topics:
+- decolonization in practice
+- cold war
+- the middle ages
+- introduction to ancient civilizations and applications
+- basics of industrial revolution concepts
+- introduction to world wars concepts
+
+Transcript entry:
+Grade: A-
+Completed: 2025

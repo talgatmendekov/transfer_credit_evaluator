@@ -1,0 +1,18 @@
+University: Partner University D (SYNTHETIC)
+Course: CMP130 — Software Engineering and Applications
+ECTS: 3
+Total hours: 90
+Year of study: 2
+Topics:
+- requirements engineering concepts
+- UML modelling
+- version control
+- introduction to project estimation
+- software development life cycle in practice
+- agile methods
+- software testing
+- design patterns
+
+Transcript entry:
+Grade: 4
+Completed: 2023

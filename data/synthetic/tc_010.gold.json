@@ -1,0 +1,34 @@
+{
+ "kind": "equivalent",
+ "target": "MATH101",
+ "gold_decision": "full",
+ "record": {
+  "university": "Partner University C",
+  "code": "MAT199",
+  "title": "Calculus I",
+  "ects": 6,
+  "hours": 180,
+  "year_level": 1,
+  "topics": [
+   "derivatives",
+   "limits concepts",
+   "applications of integrals in practice",
+   "advanced techniques of integration concepts",
+   "basics of sequences and series",
+   "advanced applications of derivatives and applications"
+  ],
+  "grade": "C",
+  "year_taken": 2025
+ },
+ "ru_title": "Математический анализ I",
+ "ru_topics": [
+  "производные",
+  "пределы",
+  "приложения интеграла",
+  "методы интегрирования",
+  "последовательности и ряды",
+  "приложения производной"
+ ],
+ "id": "tc_010",
+ "layout": "russian"
+}

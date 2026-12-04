@@ -1,0 +1,87 @@
+# Ala-Too courses a transfer course can be matched to.
+# !!! PLACEHOLDER: replace with the official Ala-Too catalogue (codes, ECTS, topics from syllabi).
+courses:
+  - code: CS101
+    title: Introduction to Programming
+    ects: 6
+    hours: 180
+    year: 1
+    topics: [variables and data types, conditionals, loops, functions, arrays and lists, recursion basics, file input and output, debugging]
+  - code: CS102
+    title: Data Structures
+    ects: 6
+    hours: 180
+    year: 1
+    topics: [linked lists, stacks and queues, hash tables, binary search trees, heaps and priority queues, graphs representation, complexity analysis, balanced trees]
+  - code: CS201
+    title: Algorithms
+    ects: 6
+    hours: 180
+    year: 2
+    topics: [asymptotic analysis, sorting algorithms, divide and conquer, dynamic programming, greedy algorithms, graph search, shortest paths, NP-completeness]
+  - code: CS202
+    title: Databases
+    ects: 6
+    hours: 180
+    year: 2
+    topics: [relational model, SQL queries, entity relationship modelling, normalization, transactions, indexing, query optimization, NoSQL databases]
+  - code: CS301
+    title: Operating Systems
+    ects: 6
+    hours: 180
+    year: 3
+    topics: [processes and threads, CPU scheduling, synchronization, deadlocks, memory management, virtual memory, file systems, input output systems]
+  - code: CS302
+    title: Computer Networks
+    ects: 6
+    hours: 180
+    year: 3
+    topics: [network layers model, TCP and UDP, IP addressing and routing, HTTP and web protocols, DNS, network security basics, wireless networks, socket programming]
+  - code: CS304
+    title: Software Engineering
+    ects: 6
+    hours: 180
+    year: 3
+    topics: [software development life cycle, requirements engineering, UML modelling, design patterns, software testing, version control, agile methods, project estimation]
+  - code: CS401
+    title: Artificial Intelligence
+    ects: 6
+    hours: 180
+    year: 4
+    topics: [intelligent agents, uninformed search, heuristic search, constraint satisfaction, propositional logic, probabilistic reasoning, Markov decision processes, machine learning basics]
+  - code: CS402
+    title: Machine Learning
+    ects: 6
+    hours: 180
+    year: 4
+    topics: [linear regression, logistic regression, decision trees, support vector machines, neural networks, clustering, model evaluation, regularization]
+  - code: CS403
+    title: Computer Security
+    ects: 6
+    hours: 180
+    year: 4
+    topics: [cryptography basics, authentication, access control, network attacks, web application security, malware, secure coding, security policies]
+  - code: MATH101
+    title: Calculus I
+    ects: 6
+    hours: 180
+    year: 1
+    topics: [limits, continuity, derivatives, applications of derivatives, integrals, techniques of integration, sequences and series, applications of integrals]
+  - code: MATH201
+    title: Linear Algebra
+    ects: 6
+    hours: 180
+    year: 2
+    topics: [systems of linear equations, matrices, determinants, vector spaces, linear transformations, eigenvalues and eigenvectors, orthogonality, singular value decomposition]
+  - code: MATH202
+    title: Probability and Statistics
+    ects: 6
+    hours: 180
+    year: 2
+    topics: [probability axioms, conditional probability, random variables, distributions, expectation and variance, central limit theorem, hypothesis testing, linear regression basics]
+  - code: CS303
+    title: Web Development
+    ects: 6
+    hours: 180
+    year: 3
+    topics: [HTML and CSS, JavaScript, responsive design, client server architecture, REST APIs, web frameworks, authentication on the web, deployment]

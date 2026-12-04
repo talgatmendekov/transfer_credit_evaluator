@@ -1,0 +1,34 @@
+{
+ "kind": "partial",
+ "target": "MATH101",
+ "gold_decision": "none",
+ "record": {
+  "university": "Partner University B",
+  "code": "CSE283",
+  "title": "Fundamentals of Calculus I",
+  "ects": 5,
+  "hours": 150,
+  "year_level": 1,
+  "topics": [
+   "introduction to limits",
+   "advanced propositional logic",
+   "constraint satisfaction",
+   "probabilistic reasoning in practice",
+   "sequences and series in practice",
+   "applications of derivatives"
+  ],
+  "grade": "D",
+  "year_taken": 2025
+ },
+ "ru_title": "Математический анализ I",
+ "ru_topics": [
+  "пределы",
+  "логика высказываний",
+  "удовлетворение ограничений",
+  "вероятностный вывод",
+  "последовательности и ряды",
+  "приложения производной"
+ ],
+ "id": "tc_108",
+ "layout": "english"
+}

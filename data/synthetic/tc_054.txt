@@ -1,0 +1,15 @@
+University: Partner University C (SYNTHETIC)
+Course: CSE185 — Graphic Design
+ECTS: 4
+Total hours: 120
+Year of study: 2
+Topics:
+- basics of vector graphics and applications
+- branding concepts
+- basics of layout and composition and applications
+- portfolio
+- basics of typography
+
+Transcript entry:
+Grade: 5
+Completed: 2026

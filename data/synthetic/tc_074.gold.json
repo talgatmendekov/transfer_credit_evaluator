@@ -1,0 +1,38 @@
+{
+ "kind": "equivalent",
+ "target": "CS102",
+ "gold_decision": "full",
+ "record": {
+  "university": "Partner University A",
+  "code": "MAT139",
+  "title": "Introduction to Data Structures",
+  "ects": 5,
+  "hours": 150,
+  "year_level": 1,
+  "topics": [
+   "advanced balanced trees and applications",
+   "basics of heaps and priority queues in practice",
+   "introduction to stacks and queues",
+   "complexity study and applications",
+   "basics of binary search trees",
+   "advanced linked lists concepts",
+   "basics of hash tables in practice",
+   "graphs representation and applications"
+  ],
+  "grade": "5",
+  "year_taken": 2026
+ },
+ "ru_title": "Структуры данных",
+ "ru_topics": [
+  "сбалансированные деревья",
+  "кучи и очереди с приоритетом",
+  "стеки и очереди",
+  "анализ сложности",
+  "двоичные деревья поиска",
+  "связные списки",
+  "хеш-таблицы",
+  "представление графов"
+ ],
+ "id": "tc_074",
+ "layout": "prose"
+}

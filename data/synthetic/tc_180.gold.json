@@ -1,0 +1,38 @@
+{
+ "kind": "equivalent",
+ "target": "CS304",
+ "gold_decision": "elective",
+ "record": {
+  "university": "Partner University D",
+  "code": "CMP130",
+  "title": "Software Engineering and Applications",
+  "ects": 3,
+  "hours": 90,
+  "year_level": 2,
+  "topics": [
+   "requirements engineering concepts",
+   "UML modelling",
+   "version control",
+   "introduction to project estimation",
+   "software development life cycle in practice",
+   "agile methods",
+   "software testing",
+   "design patterns"
+  ],
+  "grade": "4",
+  "year_taken": 2023
+ },
+ "ru_title": "Программная инженерия",
+ "ru_topics": [
+  "инженерия требований",
+  "моделирование на UML",
+  "системы контроля версий",
+  "оценка проектов",
+  "жизненный цикл разработки ПО",
+  "гибкие методологии",
+  "тестирование ПО",
+  "паттерны проектирования"
+ ],
+ "id": "tc_180",
+ "layout": "english"
+}

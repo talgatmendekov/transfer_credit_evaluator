@@ -1,0 +1,38 @@
+{
+ "kind": "equivalent",
+ "target": "CS102",
+ "gold_decision": "full",
+ "record": {
+  "university": "Partner University A",
+  "code": "CMP495",
+  "title": "Introduction to Data Structures",
+  "ects": 6,
+  "hours": 180,
+  "year_level": 1,
+  "topics": [
+   "basics of graphs representation and applications",
+   "advanced stacks and queues and applications",
+   "introduction to balanced trees and applications",
+   "advanced heaps and priority queues and applications",
+   "linked lists",
+   "complexity analysis",
+   "basics of binary search trees concepts",
+   "basics of hash tables concepts"
+  ],
+  "grade": "4",
+  "year_taken": 2022
+ },
+ "ru_title": "Структуры данных",
+ "ru_topics": [
+  "представление графов",
+  "стеки и очереди",
+  "сбалансированные деревья",
+  "кучи и очереди с приоритетом",
+  "связные списки",
+  "анализ сложности",
+  "двоичные деревья поиска",
+  "хеш-таблицы"
+ ],
+ "id": "tc_047",
+ "layout": "prose"
+}

@@ -1,0 +1,38 @@
+{
+ "kind": "equivalent",
+ "target": "CS402",
+ "gold_decision": "full",
+ "record": {
+  "university": "Partner University D",
+  "code": "CSE235",
+  "title": "Introduction to Machine Learning",
+  "ects": 6,
+  "hours": 180,
+  "year_level": 3,
+  "topics": [
+   "basics of linear regression concepts",
+   "logistic regression",
+   "advanced clustering and applications",
+   "basics of support vector machines",
+   "decision trees",
+   "introduction to regularization",
+   "model evaluation and applications",
+   "neural networks"
+  ],
+  "grade": "B",
+  "year_taken": 2023
+ },
+ "ru_title": "Машинное обучение",
+ "ru_topics": [
+  "линейная регрессия",
+  "логистическая регрессия",
+  "кластеризация",
+  "метод опорных векторов",
+  "деревья решений",
+  "регуляризация",
+  "оценка моделей",
+  "нейронные сети"
+ ],
+ "id": "tc_127",
+ "layout": "russian"
+}

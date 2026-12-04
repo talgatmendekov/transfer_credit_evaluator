@@ -1,0 +1,34 @@
+{
+ "kind": "equivalent",
+ "target": "MATH201",
+ "gold_decision": "full",
+ "record": {
+  "university": "Partner University A",
+  "code": "INF213",
+  "title": "Linear Algebra and Applications",
+  "ects": 6,
+  "hours": 180,
+  "year_level": 1,
+  "topics": [
+   "orthogonality",
+   "introduction to matrices",
+   "systems of linear equations",
+   "advanced determinants and applications",
+   "introduction to singular value decomposition",
+   "introduction to eigenvalues and eigenvectors in practice"
+  ],
+  "grade": "5",
+  "year_taken": 2024
+ },
+ "ru_title": "Линейная алгебра",
+ "ru_topics": [
+  "ортогональность",
+  "матрицы",
+  "системы линейных уравнений",
+  "определители",
+  "сингулярное разложение",
+  "собственные значения и векторы"
+ ],
+ "id": "tc_224",
+ "layout": "prose"
+}

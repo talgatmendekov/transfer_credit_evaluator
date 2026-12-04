@@ -1,0 +1,17 @@
+University: Partner University A (SYNTHETIC)
+Course: CSE108 — Data Structures
+ECTS: 5
+Total hours: 150
+Year of study: 1
+Topics:
+- linked lists and applications
+- basics of complexity analysis concepts
+- heaps and priority queues in practice
+- introduction to balanced trees
+- introduction to binary search trees in practice
+- stacks and queues
+- hash tables concepts
+
+Transcript entry:
+Grade: B+
+Completed: 2025

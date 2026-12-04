@@ -1,0 +1,14 @@
+Университет: Partner University C (СИНТЕТИЧЕСКИЙ)
+Дисциплина: CMP304 — Microeconomics
+Кредиты ECTS: 6
+Трудоёмкость, часов: 180
+Курс: 2
+Темы дисциплины:
+1. welfare economics in practice
+2. market structures
+3. consumer theory
+4. advanced producer theory
+
+Выписка из зачётной книжки:
+Оценка: 3
+Год окончания: 2024

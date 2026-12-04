@@ -1,0 +1,34 @@
+{
+ "kind": "equivalent",
+ "target": "CS102",
+ "gold_decision": "full",
+ "record": {
+  "university": "Partner University A",
+  "code": "INF179",
+  "title": "Fundamentals of Data Structures",
+  "ects": 6,
+  "hours": 180,
+  "year_level": 1,
+  "topics": [
+   "complexity analysis",
+   "advanced graphs representation and applications",
+   "stacks and queues",
+   "linked lists concepts",
+   "advanced hash tables in practice",
+   "binary search trees and applications"
+  ],
+  "grade": "B",
+  "year_taken": 2025
+ },
+ "ru_title": "Структуры данных",
+ "ru_topics": [
+  "анализ сложности",
+  "представление графов",
+  "стеки и очереди",
+  "связные списки",
+  "хеш-таблицы",
+  "двоичные деревья поиска"
+ ],
+ "id": "tc_200",
+ "layout": "prose"
+}

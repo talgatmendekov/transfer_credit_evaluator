@@ -1,0 +1,1 @@
+Partner University B (synthetic) offers MAT153, "Introduction to Algorithms", a year-3 course worth 5 ECTS (150 hours of work). The course covers basics of divide and conquer and applications, sorting algorithms in practice, basics of dynamic programming concepts, NP-completeness, greedy algorithms and graph search. The student completed it in 2017 with a final grade of F.

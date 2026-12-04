@@ -1,0 +1,15 @@
+Университет: Partner University C (СИНТЕТИЧЕСКИЙ)
+Дисциплина: INF108 — Microeconomics
+Кредиты ECTS: 4
+Трудоёмкость, часов: 120
+Курс: 2
+Темы дисциплины:
+1. market structures
+2. basics of supply and demand concepts
+3. basics of producer theory
+4. basics of game theory basics
+5. introduction to welfare economics concepts
+
+Выписка из зачётной книжки:
+Оценка: B-
+Год окончания: 2025

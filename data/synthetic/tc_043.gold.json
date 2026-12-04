@@ -1,0 +1,32 @@
+{
+ "kind": "partial",
+ "target": "CS401",
+ "gold_decision": "none",
+ "record": {
+  "university": "Partner University A",
+  "code": "INF287",
+  "title": "Artificial Intelligence I",
+  "ects": 5,
+  "hours": 150,
+  "year_level": 4,
+  "topics": [
+   "basics of singular value decomposition and applications",
+   "probabilistic reasoning",
+   "vector spaces concepts",
+   "constraint satisfaction",
+   "advanced systems of linear equations and applications"
+  ],
+  "grade": "2",
+  "year_taken": 2024
+ },
+ "ru_title": "Искусственный интеллект",
+ "ru_topics": [
+  "сингулярное разложение",
+  "вероятностный вывод",
+  "векторные пространства",
+  "удовлетворение ограничений",
+  "системы линейных уравнений"
+ ],
+ "id": "tc_043",
+ "layout": "russian"
+}

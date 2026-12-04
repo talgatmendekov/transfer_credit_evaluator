@@ -1,0 +1,38 @@
+{
+ "kind": "equivalent",
+ "target": "CS403",
+ "gold_decision": "elective",
+ "record": {
+  "university": "Partner University A",
+  "code": "CSE143",
+  "title": "Fundamentals of Computer Security",
+  "ects": 4,
+  "hours": 120,
+  "year_level": 4,
+  "topics": [
+   "access control",
+   "advanced malware and applications",
+   "advanced web application security",
+   "advanced cryptography basics concepts",
+   "basics of network attacks and applications",
+   "introduction to security policies",
+   "basics of secure coding in practice",
+   "advanced authentication and applications"
+  ],
+  "grade": "B",
+  "year_taken": 2023
+ },
+ "ru_title": "Компьютерная безопасность",
+ "ru_topics": [
+  "управление доступом",
+  "вредоносное ПО",
+  "безопасность веб-приложений",
+  "основы криптографии",
+  "сетевые атаки",
+  "политики безопасности",
+  "безопасное программирование",
+  "аутентификация"
+ ],
+ "id": "tc_158",
+ "layout": "prose"
+}

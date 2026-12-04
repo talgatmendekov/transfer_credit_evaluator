@@ -1,0 +1,32 @@
+{
+ "kind": "partial",
+ "target": "MATH101",
+ "gold_decision": "none",
+ "record": {
+  "university": "Partner University B",
+  "code": "CMP383",
+  "title": "Introduction to Calculus I",
+  "ects": 4,
+  "hours": 120,
+  "year_level": 1,
+  "topics": [
+   "advanced wireless networks in practice",
+   "basics of TCP and UDP",
+   "integrals in practice",
+   "network security fundamentals",
+   "applications of derivatives and applications"
+  ],
+  "grade": "B",
+  "year_taken": 2017
+ },
+ "ru_title": "Математический анализ I",
+ "ru_topics": [
+  "беспроводные сети",
+  "TCP и UDP",
+  "интегралы",
+  "основы сетевой безопасности",
+  "приложения производной"
+ ],
+ "id": "tc_192",
+ "layout": "english"
+}

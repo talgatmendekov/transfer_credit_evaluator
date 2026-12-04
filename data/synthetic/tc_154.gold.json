@@ -1,0 +1,34 @@
+{
+ "kind": "partial",
+ "target": "CS401",
+ "gold_decision": "elective",
+ "record": {
+  "university": "Partner University A",
+  "code": "MAT154",
+  "title": "Artificial Intelligence I",
+  "ects": 6,
+  "hours": 180,
+  "year_level": 4,
+  "topics": [
+   "introduction to heuristic search",
+   "introduction to deployment",
+   "Markov decision processes",
+   "basics of HTML and CSS in practice",
+   "web frameworks",
+   "JavaScript and applications"
+  ],
+  "grade": "C+",
+  "year_taken": 2022
+ },
+ "ru_title": "Искусственный интеллект",
+ "ru_topics": [
+  "эвристический поиск",
+  "развёртывание приложений",
+  "марковские процессы принятия решений",
+  "HTML и CSS",
+  "веб-фреймворки",
+  "JavaScript"
+ ],
+ "id": "tc_154",
+ "layout": "russian"
+}

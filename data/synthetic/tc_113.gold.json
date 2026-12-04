@@ -1,0 +1,36 @@
+{
+ "kind": "equivalent",
+ "target": "CS102",
+ "gold_decision": "full",
+ "record": {
+  "university": "Partner University D",
+  "code": "INF370",
+  "title": "Data Structures",
+  "ects": 5,
+  "hours": 150,
+  "year_level": 1,
+  "topics": [
+   "stacks and queues concepts",
+   "basics of graphs representation in practice",
+   "linked lists concepts",
+   "introduction to balanced trees",
+   "introduction to complexity analysis",
+   "basics of heaps and priority queues concepts",
+   "hash tables"
+  ],
+  "grade": "A",
+  "year_taken": 2023
+ },
+ "ru_title": "Структуры данных",
+ "ru_topics": [
+  "стеки и очереди",
+  "представление графов",
+  "связные списки",
+  "сбалансированные деревья",
+  "анализ сложности",
+  "кучи и очереди с приоритетом",
+  "хеш-таблицы"
+ ],
+ "id": "tc_113",
+ "layout": "prose"
+}

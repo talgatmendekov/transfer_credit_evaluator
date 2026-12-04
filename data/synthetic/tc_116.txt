@@ -1,0 +1,1 @@
+Partner University A (synthetic) offers MAT165, "Databases I", a year-1 course worth 6 ECTS (180 hours of work). The course covers normalization, entity relationship modelling, NoSQL databases, transactions and applications, SQL queries, introduction to query optimization and applications and relational model. The student completed it in 2026 with a final grade of A.

@@ -1,0 +1,27 @@
+{
+ "kind": "unrelated",
+ "target": null,
+ "gold_decision": "none",
+ "record": {
+  "university": "Partner University D",
+  "code": "INF333",
+  "title": "Organic Chemistry",
+  "ects": 6,
+  "hours": 180,
+  "year_level": 2,
+  "topics": [
+   "basics of spectroscopy",
+   "introduction to functional groups",
+   "introduction to polymers",
+   "hydrocarbons and applications",
+   "advanced stereochemistry in practice",
+   "reaction mechanisms"
+  ],
+  "grade": "B-",
+  "year_taken": 2025
+ },
+ "ru_title": null,
+ "ru_topics": null,
+ "id": "tc_041",
+ "layout": "prose"
+}

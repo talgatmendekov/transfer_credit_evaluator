@@ -1,0 +1,14 @@
+University: Partner University C (SYNTHETIC)
+Course: CMP176 — Graphic Design
+ECTS: 6
+Total hours: 180
+Year of study: 1
+Topics:
+- typography and applications
+- portfolio in practice
+- introduction to layout and composition
+- color theory in practice
+
+Transcript entry:
+Grade: 4
+Completed: 2026

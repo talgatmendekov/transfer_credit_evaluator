@@ -1,0 +1,36 @@
+{
+ "kind": "equivalent",
+ "target": "CS403",
+ "gold_decision": "none",
+ "record": {
+  "university": "Partner University B",
+  "code": "MAT429",
+  "title": "Computer Security and Applications",
+  "ects": 5,
+  "hours": 150,
+  "year_level": 4,
+  "topics": [
+   "network attacks",
+   "authentication",
+   "introduction to security policies",
+   "basics of malware concepts",
+   "introduction to access control",
+   "introduction to secure coding concepts",
+   "basics of cryptography basics"
+  ],
+  "grade": "D+",
+  "year_taken": 2023
+ },
+ "ru_title": "Компьютерная безопасность",
+ "ru_topics": [
+  "сетевые атаки",
+  "аутентификация",
+  "политики безопасности",
+  "вредоносное ПО",
+  "управление доступом",
+  "безопасное программирование",
+  "основы криптографии"
+ ],
+ "id": "tc_081",
+ "layout": "english"
+}

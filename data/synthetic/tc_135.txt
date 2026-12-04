@@ -1,0 +1,16 @@
+University: Partner University B (SYNTHETIC)
+Course: CSE306 — Principles of Introduction to Programming
+ECTS: 3
+Total hours: 90
+Year of study: 1
+Topics:
+- functions
+- variables and data types concepts
+- recursion basics
+- basics of arrays and lists
+- advanced file input and output
+- advanced loops and applications
+
+Transcript entry:
+Grade: A-
+Completed: 2023

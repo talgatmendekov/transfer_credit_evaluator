@@ -1,0 +1,27 @@
+{
+ "kind": "unrelated",
+ "target": null,
+ "gold_decision": "none",
+ "record": {
+  "university": "Partner University D",
+  "code": "CSE489",
+  "title": "Microeconomics",
+  "ects": 6,
+  "hours": 180,
+  "year_level": 1,
+  "topics": [
+   "advanced producer theory concepts",
+   "consumer theory and applications",
+   "game theory basics",
+   "market structures and applications",
+   "welfare economics and applications",
+   "supply and demand"
+  ],
+  "grade": "C+",
+  "year_taken": 2026
+ },
+ "ru_title": null,
+ "ru_topics": null,
+ "id": "tc_219",
+ "layout": "english"
+}

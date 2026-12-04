@@ -1,0 +1,18 @@
+University: Partner University B (SYNTHETIC)
+Course: CMP276 — Data Structures
+ECTS: 3
+Total hours: 90
+Year of study: 1
+Topics:
+- stacks and queues concepts
+- linked lists
+- balanced trees in practice
+- complexity analysis
+- basics of binary search trees concepts
+- heaps and priority queues
+- hash tables
+- basics of graphs representation in practice
+
+Transcript entry:
+Grade: A
+Completed: 2025

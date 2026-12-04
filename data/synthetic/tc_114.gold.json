@@ -1,0 +1,36 @@
+{
+ "kind": "equivalent",
+ "target": "CS202",
+ "gold_decision": "none",
+ "record": {
+  "university": "Partner University A",
+  "code": "INF166",
+  "title": "Databases and Applications",
+  "ects": 6,
+  "hours": 180,
+  "year_level": 2,
+  "topics": [
+   "advanced normalization concepts",
+   "transactions",
+   "entity relationship modelling and applications",
+   "basics of SQL queries in practice",
+   "NoSQL databases",
+   "relational model",
+   "indexing and applications"
+  ],
+  "grade": "D",
+  "year_taken": 2026
+ },
+ "ru_title": "Базы данных",
+ "ru_topics": [
+  "нормализация",
+  "транзакции",
+  "ER-моделирование",
+  "SQL-запросы",
+  "NoSQL базы данных",
+  "реляционная модель",
+  "индексирование"
+ ],
+ "id": "tc_114",
+ "layout": "english"
+}

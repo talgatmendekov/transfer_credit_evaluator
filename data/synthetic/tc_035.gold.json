@@ -1,0 +1,27 @@
+{
+ "kind": "unrelated",
+ "target": null,
+ "gold_decision": "none",
+ "record": {
+  "university": "Partner University B",
+  "code": "CSE103",
+  "title": "Organic Chemistry",
+  "ects": 4,
+  "hours": 120,
+  "year_level": 2,
+  "topics": [
+   "spectroscopy concepts",
+   "introduction to reaction mechanisms concepts",
+   "functional groups in practice",
+   "stereochemistry in practice",
+   "introduction to polymers in practice",
+   "basics of hydrocarbons"
+  ],
+  "grade": "B-",
+  "year_taken": 2024
+ },
+ "ru_title": null,
+ "ru_topics": null,
+ "id": "tc_035",
+ "layout": "prose"
+}

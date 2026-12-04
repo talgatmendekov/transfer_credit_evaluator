@@ -1,0 +1,1 @@
+Partner University C (synthetic) offers MAT372, "Machine Learning", a year-4 course worth 5 ECTS (150 hours of work). The course covers clustering, linear regression concepts, systems of linear equations in practice, vector spaces concepts, advanced support vector machines and singular value decomposition. The student completed it in 2019 with a final grade of B+.

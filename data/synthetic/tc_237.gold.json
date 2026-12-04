@@ -1,0 +1,38 @@
+{
+ "kind": "partial",
+ "target": "CS101",
+ "gold_decision": "elective",
+ "record": {
+  "university": "Partner University C",
+  "code": "INF383",
+  "title": "Introduction to Introduction to Programming",
+  "ects": 6,
+  "hours": 180,
+  "year_level": 2,
+  "topics": [
+   "neural networks",
+   "conditionals",
+   "clustering in practice",
+   "advanced variables and data types in practice",
+   "introduction to support vector machines",
+   "model evaluation",
+   "introduction to file input and output concepts",
+   "arrays and lists and applications"
+  ],
+  "grade": "B+",
+  "year_taken": 2025
+ },
+ "ru_title": "Основы программирования",
+ "ru_topics": [
+  "нейронные сети",
+  "условные операторы",
+  "кластеризация",
+  "переменные и типы данных",
+  "метод опорных векторов",
+  "оценка моделей",
+  "работа с файлами",
+  "массивы и списки"
+ ],
+ "id": "tc_237",
+ "layout": "english"
+}

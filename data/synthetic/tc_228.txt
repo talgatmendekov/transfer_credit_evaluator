@@ -1,0 +1,15 @@
+University: Partner University C (SYNTHETIC)
+Course: CSE415 — World History
+ECTS: 4
+Total hours: 120
+Year of study: 2
+Topics:
+- introduction to world wars
+- advanced ancient civilizations concepts
+- the middle ages and applications
+- basics of industrial revolution concepts
+- advanced cold war in practice
+
+Transcript entry:
+Grade: B
+Completed: 2025

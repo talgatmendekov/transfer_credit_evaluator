@@ -1,0 +1,17 @@
+University: Partner University C (SYNTHETIC)
+Course: INF466 — Web Development
+ECTS: 5
+Total hours: 150
+Year of study: 2
+Topics:
+- introduction to client server architecture in practice
+- advanced authentication on the web
+- web frameworks and applications
+- REST APIs
+- basics of responsive design
+- basics of HTML and CSS concepts
+- introduction to JavaScript concepts
+
+Transcript entry:
+Grade: C
+Completed: 2025

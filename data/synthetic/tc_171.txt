@@ -1,0 +1,17 @@
+University: Partner University C (SYNTHETIC)
+Course: INF320 — Principles of Algorithms
+ECTS: 6
+Total hours: 180
+Year of study: 1
+Topics:
+- basics of greedy methods
+- sorting algorithms and applications
+- asymptotic analysis in practice
+- divide and conquer concepts
+- introduction to NP-completeness concepts
+- introduction to dynamic programming
+- graph search concepts
+
+Transcript entry:
+Grade: A
+Completed: 2026

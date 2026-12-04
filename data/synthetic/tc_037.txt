@@ -1,0 +1,16 @@
+Университет: Partner University C (СИНТЕТИЧЕСКИЙ)
+Дисциплина: MAT281 — Microeconomics
+Кредиты ECTS: 6
+Трудоёмкость, часов: 180
+Курс: 1
+Темы дисциплины:
+1. introduction to supply and demand
+2. producer theory and applications
+3. advanced game theory basics
+4. advanced welfare economics concepts
+5. consumer theory
+6. basics of market structures and applications
+
+Выписка из зачётной книжки:
+Оценка: B-
+Год окончания: 2022

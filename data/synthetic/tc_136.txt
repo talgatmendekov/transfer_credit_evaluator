@@ -1,0 +1,16 @@
+Университет: Partner University B (СИНТЕТИЧЕСКИЙ)
+Дисциплина: INF262 — Microeconomics
+Кредиты ECTS: 6
+Трудоёмкость, часов: 180
+Курс: 1
+Темы дисциплины:
+1. basics of welfare economics
+2. advanced market structures
+3. supply and demand in practice
+4. producer theory
+5. game theory basics concepts
+6. consumer theory
+
+Выписка из зачётной книжки:
+Оценка: C+
+Год окончания: 2024

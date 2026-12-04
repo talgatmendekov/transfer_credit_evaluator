@@ -1,0 +1,17 @@
+University: Partner University B (SYNTHETIC)
+Course: MAT308 — Fundamentals of Software Engineering
+ECTS: 5
+Total hours: 150
+Year of study: 3
+Topics:
+- advanced stacks and queues
+- introduction to software development life cycle concepts
+- design patterns concepts
+- introduction to hash tables
+- project estimation and applications
+- basics of graphs representation
+- advanced version control in practice
+
+Transcript entry:
+Grade: A
+Completed: 2022

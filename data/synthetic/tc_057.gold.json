@@ -1,0 +1,26 @@
+{
+ "kind": "unrelated",
+ "target": null,
+ "gold_decision": "none",
+ "record": {
+  "university": "Partner University D",
+  "code": "INF338",
+  "title": "Microeconomics",
+  "ects": 4,
+  "hours": 120,
+  "year_level": 2,
+  "topics": [
+   "market structures and applications",
+   "basics of producer theory concepts",
+   "basics of game theory basics and applications",
+   "supply and demand",
+   "consumer theory"
+  ],
+  "grade": "A-",
+  "year_taken": 2023
+ },
+ "ru_title": null,
+ "ru_topics": null,
+ "id": "tc_057",
+ "layout": "english"
+}

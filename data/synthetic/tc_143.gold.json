@@ -1,0 +1,34 @@
+{
+ "kind": "equivalent",
+ "target": "CS401",
+ "gold_decision": "full",
+ "record": {
+  "university": "Partner University B",
+  "code": "MAT425",
+  "title": "Principles of Artificial Intelligence",
+  "ects": 6,
+  "hours": 180,
+  "year_level": 4,
+  "topics": [
+   "advanced probabilistic reasoning",
+   "heuristic search",
+   "constraint satisfaction",
+   "basics of machine learning fundamentals in practice",
+   "Markov decision processes",
+   "intelligent agents concepts"
+  ],
+  "grade": "4",
+  "year_taken": 2023
+ },
+ "ru_title": "Искусственный интеллект",
+ "ru_topics": [
+  "вероятностный вывод",
+  "эвристический поиск",
+  "удовлетворение ограничений",
+  "основы машинного обучения",
+  "марковские процессы принятия решений",
+  "интеллектуальные агенты"
+ ],
+ "id": "tc_143",
+ "layout": "prose"
+}

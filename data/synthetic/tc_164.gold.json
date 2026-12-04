@@ -1,0 +1,36 @@
+{
+ "kind": "equivalent",
+ "target": "CS403",
+ "gold_decision": "none",
+ "record": {
+  "university": "Partner University D",
+  "code": "MAT364",
+  "title": "Computer Security and Applications",
+  "ects": 5,
+  "hours": 150,
+  "year_level": 4,
+  "topics": [
+   "advanced cryptography basics concepts",
+   "web application security",
+   "network attacks and applications",
+   "secure coding",
+   "access control concepts",
+   "malware in practice",
+   "advanced security policies in practice"
+  ],
+  "grade": "F",
+  "year_taken": 2023
+ },
+ "ru_title": "Компьютерная безопасность",
+ "ru_topics": [
+  "основы криптографии",
+  "безопасность веб-приложений",
+  "сетевые атаки",
+  "безопасное программирование",
+  "управление доступом",
+  "вредоносное ПО",
+  "политики безопасности"
+ ],
+ "id": "tc_164",
+ "layout": "prose"
+}

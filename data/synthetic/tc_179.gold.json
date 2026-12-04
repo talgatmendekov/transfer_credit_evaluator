@@ -1,0 +1,36 @@
+{
+ "kind": "equivalent",
+ "target": "CS401",
+ "gold_decision": "none",
+ "record": {
+  "university": "Partner University B",
+  "code": "MAT124",
+  "title": "Artificial Intelligence and Applications",
+  "ects": 4,
+  "hours": 120,
+  "year_level": 4,
+  "topics": [
+   "advanced probabilistic reasoning",
+   "basics of constraint satisfaction concepts",
+   "basics of heuristic search",
+   "propositional logic",
+   "intelligent agents and applications",
+   "basics of uninformed search concepts",
+   "advanced Markov decision processes and applications"
+  ],
+  "grade": "F",
+  "year_taken": 2023
+ },
+ "ru_title": "Искусственный интеллект",
+ "ru_topics": [
+  "вероятностный вывод",
+  "удовлетворение ограничений",
+  "эвристический поиск",
+  "логика высказываний",
+  "интеллектуальные агенты",
+  "неинформированный поиск",
+  "марковские процессы принятия решений"
+ ],
+ "id": "tc_179",
+ "layout": "prose"
+}

@@ -1,0 +1,38 @@
+{
+ "kind": "equivalent",
+ "target": "MATH201",
+ "gold_decision": "elective",
+ "record": {
+  "university": "Partner University D",
+  "code": "CSE150",
+  "title": "Principles of Linear Algebra",
+  "ects": 4,
+  "hours": 120,
+  "year_level": 2,
+  "topics": [
+   "orthogonality concepts",
+   "singular value decomposition",
+   "determinants",
+   "linear transformations concepts",
+   "basics of vector spaces concepts",
+   "introduction to systems of linear equations in practice",
+   "advanced matrices",
+   "advanced eigenvalues and eigenvectors"
+  ],
+  "grade": "A",
+  "year_taken": 2026
+ },
+ "ru_title": "Линейная алгебра",
+ "ru_topics": [
+  "ортогональность",
+  "сингулярное разложение",
+  "определители",
+  "линейные преобразования",
+  "векторные пространства",
+  "системы линейных уравнений",
+  "матрицы",
+  "собственные значения и векторы"
+ ],
+ "id": "tc_239",
+ "layout": "prose"
+}

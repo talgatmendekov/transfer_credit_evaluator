@@ -1,0 +1,36 @@
+{
+ "kind": "equivalent",
+ "target": "MATH101",
+ "gold_decision": "full",
+ "record": {
+  "university": "Partner University C",
+  "code": "INF497",
+  "title": "Calculus I and Applications",
+  "ects": 5,
+  "hours": 150,
+  "year_level": 1,
+  "topics": [
+   "basics of limits in practice",
+   "advanced derivatives",
+   "advanced integrals concepts",
+   "continuity",
+   "techniques of integration and applications",
+   "applications of integrals",
+   "basics of applications of derivatives"
+  ],
+  "grade": "C+",
+  "year_taken": 2026
+ },
+ "ru_title": "Математический анализ I",
+ "ru_topics": [
+  "пределы",
+  "производные",
+  "интегралы",
+  "непрерывность",
+  "методы интегрирования",
+  "приложения интеграла",
+  "приложения производной"
+ ],
+ "id": "tc_084",
+ "layout": "english"
+}

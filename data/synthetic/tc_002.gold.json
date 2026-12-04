@@ -1,0 +1,32 @@
+{
+ "kind": "partial",
+ "target": "CS303",
+ "gold_decision": "elective",
+ "record": {
+  "university": "Partner University C",
+  "code": "CMP478",
+  "title": "Fundamentals of Web Development",
+  "ects": 6,
+  "hours": 180,
+  "year_level": 3,
+  "topics": [
+   "basics of access control",
+   "introduction to deployment",
+   "JavaScript and applications",
+   "web application security and applications",
+   "cryptography basics"
+  ],
+  "grade": "A",
+  "year_taken": 2024
+ },
+ "ru_title": "Веб-разработка",
+ "ru_topics": [
+  "управление доступом",
+  "развёртывание приложений",
+  "JavaScript",
+  "безопасность веб-приложений",
+  "основы криптографии"
+ ],
+ "id": "tc_002",
+ "layout": "prose"
+}

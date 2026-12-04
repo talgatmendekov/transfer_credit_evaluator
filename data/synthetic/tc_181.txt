@@ -1,0 +1,14 @@
+Университет: Partner University C (СИНТЕТИЧЕСКИЙ)
+Дисциплина: CSE479 — Microeconomics
+Кредиты ECTS: 6
+Трудоёмкость, часов: 180
+Курс: 3
+Темы дисциплины:
+1. supply and demand
+2. consumer theory
+3. welfare economics
+4. market structures
+
+Выписка из зачётной книжки:
+Оценка: 4
+Год окончания: 2025

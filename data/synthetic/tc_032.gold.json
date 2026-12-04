@@ -1,0 +1,36 @@
+{
+ "kind": "equivalent",
+ "target": "CS401",
+ "gold_decision": "none",
+ "record": {
+  "university": "Partner University D",
+  "code": "CSE222",
+  "title": "Artificial Intelligence I",
+  "ects": 5,
+  "hours": 150,
+  "year_level": 3,
+  "topics": [
+   "introduction to heuristic search in practice",
+   "probabilistic reasoning",
+   "basics of machine learning basics",
+   "basics of uninformed search concepts",
+   "advanced Markov decision processes",
+   "basics of propositional logic",
+   "intelligent agents in practice"
+  ],
+  "grade": "A",
+  "year_taken": 2017
+ },
+ "ru_title": "Искусственный интеллект",
+ "ru_topics": [
+  "эвристический поиск",
+  "вероятностный вывод",
+  "основы машинного обучения",
+  "неинформированный поиск",
+  "марковские процессы принятия решений",
+  "логика высказываний",
+  "интеллектуальные агенты"
+ ],
+ "id": "tc_032",
+ "layout": "prose"
+}

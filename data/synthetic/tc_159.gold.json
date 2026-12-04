@@ -1,0 +1,36 @@
+{
+ "kind": "equivalent",
+ "target": "CS301",
+ "gold_decision": "elective",
+ "record": {
+  "university": "Partner University B",
+  "code": "MAT127",
+  "title": "Fundamentals of Operating Systems",
+  "ects": 4,
+  "hours": 120,
+  "year_level": 3,
+  "topics": [
+   "introduction to memory management",
+   "basics of synchronization",
+   "basics of virtual memory and applications",
+   "advanced deadlocks",
+   "advanced input output systems concepts",
+   "introduction to file systems and applications",
+   "CPU scheduling concepts"
+  ],
+  "grade": "B+",
+  "year_taken": 2026
+ },
+ "ru_title": "Операционные системы",
+ "ru_topics": [
+  "управление памятью",
+  "синхронизация",
+  "виртуальная память",
+  "взаимоблокировки",
+  "системы ввода-вывода",
+  "файловые системы",
+  "планирование процессора"
+ ],
+ "id": "tc_159",
+ "layout": "english"
+}

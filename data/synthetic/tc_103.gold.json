@@ -1,0 +1,26 @@
+{
+ "kind": "unrelated",
+ "target": null,
+ "gold_decision": "none",
+ "record": {
+  "university": "Partner University C",
+  "code": "INF265",
+  "title": "Academic Writing",
+  "ects": 4,
+  "hours": 120,
+  "year_level": 3,
+  "topics": [
+   "basics of essay structure",
+   "advanced peer review",
+   "advanced citation styles in practice",
+   "paraphrasing",
+   "advanced argumentation concepts"
+  ],
+  "grade": "4",
+  "year_taken": 2025
+ },
+ "ru_title": null,
+ "ru_topics": null,
+ "id": "tc_103",
+ "layout": "russian"
+}

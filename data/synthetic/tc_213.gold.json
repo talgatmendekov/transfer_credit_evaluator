@@ -1,0 +1,36 @@
+{
+ "kind": "equivalent",
+ "target": "CS302",
+ "gold_decision": "none",
+ "record": {
+  "university": "Partner University D",
+  "code": "INF390",
+  "title": "Introduction to Computer Networks",
+  "ects": 6,
+  "hours": 180,
+  "year_level": 4,
+  "topics": [
+   "network security basics in practice",
+   "IP addressing and routing",
+   "introduction to DNS in practice",
+   "HTTP and web protocols concepts",
+   "advanced wireless networks and applications",
+   "advanced TCP and UDP",
+   "socket programming"
+  ],
+  "grade": "D",
+  "year_taken": 2026
+ },
+ "ru_title": "Компьютерные сети",
+ "ru_topics": [
+  "основы сетевой безопасности",
+  "IP-адресация и маршрутизация",
+  "DNS",
+  "HTTP и веб-протоколы",
+  "беспроводные сети",
+  "TCP и UDP",
+  "программирование сокетов"
+ ],
+ "id": "tc_213",
+ "layout": "english"
+}

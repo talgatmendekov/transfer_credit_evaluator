@@ -1,0 +1,36 @@
+{
+ "kind": "partial",
+ "target": "CS304",
+ "gold_decision": "elective",
+ "record": {
+  "university": "Partner University A",
+  "code": "MAT246",
+  "title": "Principles of Software Engineering",
+  "ects": 6,
+  "hours": 180,
+  "year_level": 3,
+  "topics": [
+   "introduction to sorting methods",
+   "introduction to divide and conquer",
+   "basics of asymptotic analysis and applications",
+   "software development life cycle and applications",
+   "version control concepts",
+   "introduction to software testing concepts",
+   "dynamic programming in practice"
+  ],
+  "grade": "A",
+  "year_taken": 2023
+ },
+ "ru_title": "Программная инженерия",
+ "ru_topics": [
+  "алгоритмы сортировки",
+  "разделяй и властвуй",
+  "асимптотический анализ",
+  "жизненный цикл разработки ПО",
+  "системы контроля версий",
+  "тестирование ПО",
+  "динамическое программирование"
+ ],
+ "id": "tc_064",
+ "layout": "russian"
+}

@@ -1,0 +1,34 @@
+{
+ "kind": "equivalent",
+ "target": "CS401",
+ "gold_decision": "full",
+ "record": {
+  "university": "Partner University C",
+  "code": "MAT340",
+  "title": "Artificial Intelligence",
+  "ects": 6,
+  "hours": 180,
+  "year_level": 4,
+  "topics": [
+   "intelligent agents",
+   "introduction to Markov decision processes",
+   "introduction to probabilistic reasoning concepts",
+   "heuristic search",
+   "advanced uninformed search",
+   "propositional logic in practice"
+  ],
+  "grade": "A",
+  "year_taken": 2024
+ },
+ "ru_title": "Искусственный интеллект",
+ "ru_topics": [
+  "интеллектуальные агенты",
+  "марковские процессы принятия решений",
+  "вероятностный вывод",
+  "эвристический поиск",
+  "неинформированный поиск",
+  "логика высказываний"
+ ],
+ "id": "tc_218",
+ "layout": "prose"
+}

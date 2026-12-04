@@ -1,0 +1,27 @@
+{
+ "kind": "unrelated",
+ "target": null,
+ "gold_decision": "none",
+ "record": {
+  "university": "Partner University A",
+  "code": "INF242",
+  "title": "Organic Chemistry",
+  "ects": 5,
+  "hours": 150,
+  "year_level": 2,
+  "topics": [
+   "spectroscopy",
+   "introduction to hydrocarbons",
+   "introduction to reaction mechanisms and applications",
+   "advanced polymers",
+   "stereochemistry",
+   "functional groups"
+  ],
+  "grade": "3",
+  "year_taken": 2026
+ },
+ "ru_title": null,
+ "ru_topics": null,
+ "id": "tc_147",
+ "layout": "english"
+}

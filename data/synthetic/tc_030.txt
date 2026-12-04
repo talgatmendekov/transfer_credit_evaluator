@@ -1,0 +1,17 @@
+University: Partner University D (SYNTHETIC)
+Course: CMP297 — Fundamentals of Operating Systems
+ECTS: 4
+Total hours: 120
+Year of study: 2
+Topics:
+- basics of file systems in practice
+- introduction to processes and threads concepts
+- input output systems
+- basics of virtual memory concepts
+- advanced deadlocks
+- introduction to CPU scheduling and applications
+- basics of synchronization
+
+Transcript entry:
+Grade: 4
+Completed: 2023

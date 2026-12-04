@@ -1,0 +1,16 @@
+University: Partner University D (SYNTHETIC)
+Course: CSE479 — Academic Writing
+ECTS: 6
+Total hours: 180
+Year of study: 2
+Topics:
+- essay structure in practice
+- introduction to citation styles concepts
+- research papers concepts
+- peer review concepts
+- paraphrasing
+- basics of argumentation and applications
+
+Transcript entry:
+Grade: 2
+Completed: 2023

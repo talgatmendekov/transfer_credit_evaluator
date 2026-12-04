@@ -1,0 +1,34 @@
+{
+ "kind": "partial",
+ "target": "CS403",
+ "gold_decision": "elective",
+ "record": {
+  "university": "Partner University C",
+  "code": "MAT251",
+  "title": "Introduction to Computer Security",
+  "ects": 6,
+  "hours": 180,
+  "year_level": 4,
+  "topics": [
+   "basics of intelligent agents in practice",
+   "constraint satisfaction concepts",
+   "introduction to secure coding and applications",
+   "basics of heuristic search in practice",
+   "probabilistic reasoning",
+   "security policies concepts"
+  ],
+  "grade": "A",
+  "year_taken": 2023
+ },
+ "ru_title": "Компьютерная безопасность",
+ "ru_topics": [
+  "интеллектуальные агенты",
+  "удовлетворение ограничений",
+  "безопасное программирование",
+  "эвристический поиск",
+  "вероятностный вывод",
+  "политики безопасности"
+ ],
+ "id": "tc_086",
+ "layout": "prose"
+}

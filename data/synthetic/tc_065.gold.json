@@ -1,0 +1,36 @@
+{
+ "kind": "equivalent",
+ "target": "CS302",
+ "gold_decision": "full",
+ "record": {
+  "university": "Partner University B",
+  "code": "INF270",
+  "title": "Principles of Computer Networks",
+  "ects": 5,
+  "hours": 150,
+  "year_level": 2,
+  "topics": [
+   "introduction to DNS",
+   "introduction to HTTP and web protocols",
+   "basics of network layers model and applications",
+   "basics of network security basics",
+   "socket programming and applications",
+   "IP addressing and routing concepts",
+   "wireless networks and applications"
+  ],
+  "grade": "B",
+  "year_taken": 2024
+ },
+ "ru_title": "Компьютерные сети",
+ "ru_topics": [
+  "DNS",
+  "HTTP и веб-протоколы",
+  "модель сетевых уровней",
+  "основы сетевой безопасности",
+  "программирование сокетов",
+  "IP-адресация и маршрутизация",
+  "беспроводные сети"
+ ],
+ "id": "tc_065",
+ "layout": "prose"
+}

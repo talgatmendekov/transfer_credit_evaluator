@@ -1,0 +1,36 @@
+{
+ "kind": "equivalent",
+ "target": "CS401",
+ "gold_decision": "full",
+ "record": {
+  "university": "Partner University A",
+  "code": "INF397",
+  "title": "Principles of Artificial Intelligence",
+  "ects": 6,
+  "hours": 180,
+  "year_level": 4,
+  "topics": [
+   "basics of probabilistic reasoning",
+   "advanced Markov decision processes in practice",
+   "basics of uninformed search",
+   "intelligent agents concepts",
+   "introduction to machine learning fundamentals in practice",
+   "introduction to heuristic search and applications",
+   "constraint satisfaction in practice"
+  ],
+  "grade": "C",
+  "year_taken": 2024
+ },
+ "ru_title": "Искусственный интеллект",
+ "ru_topics": [
+  "вероятностный вывод",
+  "марковские процессы принятия решений",
+  "неинформированный поиск",
+  "интеллектуальные агенты",
+  "основы машинного обучения",
+  "эвристический поиск",
+  "удовлетворение ограничений"
+ ],
+ "id": "tc_169",
+ "layout": "russian"
+}

@@ -1,0 +1,36 @@
+{
+ "kind": "equivalent",
+ "target": "CS302",
+ "gold_decision": "elective",
+ "record": {
+  "university": "Partner University C",
+  "code": "CMP497",
+  "title": "Computer Networks",
+  "ects": 3,
+  "hours": 90,
+  "year_level": 3,
+  "topics": [
+   "IP addressing and routing and applications",
+   "socket programming concepts",
+   "network layers model concepts",
+   "wireless networks and applications",
+   "network security fundamentals concepts",
+   "TCP and UDP and applications",
+   "introduction to HTTP and web protocols in practice"
+  ],
+  "grade": "B-",
+  "year_taken": 2023
+ },
+ "ru_title": "Компьютерные сети",
+ "ru_topics": [
+  "IP-адресация и маршрутизация",
+  "программирование сокетов",
+  "модель сетевых уровней",
+  "беспроводные сети",
+  "основы сетевой безопасности",
+  "TCP и UDP",
+  "HTTP и веб-протоколы"
+ ],
+ "id": "tc_017",
+ "layout": "prose"
+}

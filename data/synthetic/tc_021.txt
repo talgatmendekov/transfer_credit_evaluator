@@ -1,0 +1,17 @@
+University: Partner University C (SYNTHETIC)
+Course: CMP393 — Principles of Data Structures
+ECTS: 6
+Total hours: 180
+Year of study: 1
+Topics:
+- basics of complexity study
+- advanced binary search trees concepts
+- linked lists
+- introduction to graphs representation
+- introduction to heaps and priority queues in practice
+- stacks and queues in practice
+- hash tables and applications
+
+Transcript entry:
+Grade: B-
+Completed: 2024

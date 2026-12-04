@@ -1,0 +1,38 @@
+{
+ "kind": "equivalent",
+ "target": "CS102",
+ "gold_decision": "elective",
+ "record": {
+  "university": "Partner University B",
+  "code": "CMP276",
+  "title": "Data Structures",
+  "ects": 3,
+  "hours": 90,
+  "year_level": 1,
+  "topics": [
+   "stacks and queues concepts",
+   "linked lists",
+   "balanced trees in practice",
+   "complexity analysis",
+   "basics of binary search trees concepts",
+   "heaps and priority queues",
+   "hash tables",
+   "basics of graphs representation in practice"
+  ],
+  "grade": "A",
+  "year_taken": 2025
+ },
+ "ru_title": "Структуры данных",
+ "ru_topics": [
+  "стеки и очереди",
+  "связные списки",
+  "сбалансированные деревья",
+  "анализ сложности",
+  "двоичные деревья поиска",
+  "кучи и очереди с приоритетом",
+  "хеш-таблицы",
+  "представление графов"
+ ],
+ "id": "tc_165",
+ "layout": "english"
+}

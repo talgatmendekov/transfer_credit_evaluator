@@ -1,0 +1,16 @@
+University: Partner University A (SYNTHETIC)
+Course: INF233 — Principles of Calculus I
+ECTS: 6
+Total hours: 180
+Year of study: 2
+Topics:
+- conditional probability
+- introduction to techniques of integration
+- applications of derivatives concepts
+- central limit theorem and applications
+- distributions concepts
+- basics of probability axioms
+
+Transcript entry:
+Grade: B+
+Completed: 2022

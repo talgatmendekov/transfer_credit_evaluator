@@ -1,0 +1,1 @@
+Partner University C (synthetic) offers CSE336, "Introduction to Introduction to Programming", a year-1 course worth 4 ECTS (120 hours of work). The course covers advanced debugging, basics of recursion basics and applications, loops, functions, file input and output in practice and advanced conditionals concepts. The student completed it in 2024 with a final grade of 5.

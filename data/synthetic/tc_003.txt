@@ -1,0 +1,16 @@
+University: Partner University A (SYNTHETIC)
+Course: CSE346 — Operating Systems and Applications
+ECTS: 5
+Total hours: 150
+Year of study: 4
+Topics:
+- introduction to processes and threads concepts
+- NP-completeness
+- virtual memory
+- synchronization concepts
+- advanced graph search
+- greedy methods
+
+Transcript entry:
+Grade: B-
+Completed: 2017

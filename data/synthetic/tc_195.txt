@@ -1,0 +1,18 @@
+University: Partner University D (SYNTHETIC)
+Course: MAT135 — Machine Learning
+ECTS: 4
+Total hours: 120
+Year of study: 4
+Topics:
+- introduction to logistic regression concepts
+- introduction to central limit theorem and applications
+- advanced expectation and variance
+- advanced neural networks
+- introduction to linear regression
+- basics of support vector machines
+- distributions
+- hypothesis testing concepts
+
+Transcript entry:
+Grade: D
+Completed: 2026

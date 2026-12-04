@@ -1,0 +1,36 @@
+{
+ "kind": "equivalent",
+ "target": "CS302",
+ "gold_decision": "none",
+ "record": {
+  "university": "Partner University A",
+  "code": "MAT239",
+  "title": "Computer Networks",
+  "ects": 3,
+  "hours": 90,
+  "year_level": 3,
+  "topics": [
+   "introduction to wireless networks",
+   "introduction to DNS",
+   "basics of socket coding",
+   "HTTP and web protocols",
+   "introduction to TCP and UDP and applications",
+   "basics of network security basics",
+   "introduction to network layers model and applications"
+  ],
+  "grade": "D",
+  "year_taken": 2025
+ },
+ "ru_title": "Компьютерные сети",
+ "ru_topics": [
+  "беспроводные сети",
+  "DNS",
+  "программирование сокетов",
+  "HTTP и веб-протоколы",
+  "TCP и UDP",
+  "основы сетевой безопасности",
+  "модель сетевых уровней"
+ ],
+ "id": "tc_031",
+ "layout": "russian"
+}

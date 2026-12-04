@@ -1,0 +1,27 @@
+{
+ "kind": "unrelated",
+ "target": null,
+ "gold_decision": "none",
+ "record": {
+  "university": "Partner University C",
+  "code": "CSE129",
+  "title": "Academic Writing",
+  "ects": 5,
+  "hours": 150,
+  "year_level": 2,
+  "topics": [
+   "advanced paraphrasing",
+   "argumentation",
+   "citation styles",
+   "advanced peer review in practice",
+   "research papers",
+   "introduction to essay structure and applications"
+  ],
+  "grade": "5",
+  "year_taken": 2019
+ },
+ "ru_title": null,
+ "ru_topics": null,
+ "id": "tc_070",
+ "layout": "russian"
+}

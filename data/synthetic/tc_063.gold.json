@@ -1,0 +1,36 @@
+{
+ "kind": "partial",
+ "target": "CS302",
+ "gold_decision": "elective",
+ "record": {
+  "university": "Partner University D",
+  "code": "MAT132",
+  "title": "Computer Networks I",
+  "ects": 6,
+  "hours": 180,
+  "year_level": 3,
+  "topics": [
+   "advanced probability axioms in practice",
+   "HTTP and web protocols and applications",
+   "introduction to expectation and variance",
+   "wireless networks concepts",
+   "advanced socket coding and applications",
+   "random variables and applications",
+   "distributions"
+  ],
+  "grade": "C+",
+  "year_taken": 2023
+ },
+ "ru_title": "Компьютерные сети",
+ "ru_topics": [
+  "аксиомы вероятности",
+  "HTTP и веб-протоколы",
+  "математическое ожидание и дисперсия",
+  "беспроводные сети",
+  "программирование сокетов",
+  "случайные величины",
+  "распределения"
+ ],
+ "id": "tc_063",
+ "layout": "english"
+}

@@ -1,0 +1,1 @@
+Partner University D (synthetic) offers CSE220, "Web Development and Applications", a year-3 course worth 6 ECTS (180 hours of work). The course covers REST APIs, decision trees, advanced client server architecture, regularization, advanced HTML and CSS in practice and clustering. The student completed it in 2025 with a final grade of 4.

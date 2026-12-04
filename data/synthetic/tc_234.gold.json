@@ -1,0 +1,38 @@
+{
+ "kind": "equivalent",
+ "target": "CS201",
+ "gold_decision": "none",
+ "record": {
+  "university": "Partner University C",
+  "code": "CMP285",
+  "title": "Fundamentals of Algorithms",
+  "ects": 3,
+  "hours": 90,
+  "year_level": 3,
+  "topics": [
+   "dynamic coding",
+   "introduction to sorting algorithms concepts",
+   "graph search",
+   "NP-completeness concepts",
+   "introduction to greedy methods and applications",
+   "shortest paths in practice",
+   "divide and conquer and applications",
+   "asymptotic analysis concepts"
+  ],
+  "grade": "C",
+  "year_taken": 2017
+ },
+ "ru_title": "Алгоритмы",
+ "ru_topics": [
+  "динамическое программирование",
+  "алгоритмы сортировки",
+  "поиск в графах",
+  "NP-полнота",
+  "жадные алгоритмы",
+  "кратчайшие пути",
+  "разделяй и властвуй",
+  "асимптотический анализ"
+ ],
+ "id": "tc_234",
+ "layout": "english"
+}

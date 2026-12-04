@@ -1,0 +1,34 @@
+{
+ "kind": "equivalent",
+ "target": "MATH101",
+ "gold_decision": "full",
+ "record": {
+  "university": "Partner University D",
+  "code": "INF446",
+  "title": "Calculus I and Applications",
+  "ects": 6,
+  "hours": 180,
+  "year_level": 1,
+  "topics": [
+   "integrals",
+   "basics of derivatives",
+   "techniques of integration and applications",
+   "applications of integrals concepts",
+   "sequences and series and applications",
+   "applications of derivatives"
+  ],
+  "grade": "B-",
+  "year_taken": 2022
+ },
+ "ru_title": "Математический анализ I",
+ "ru_topics": [
+  "интегралы",
+  "производные",
+  "методы интегрирования",
+  "приложения интеграла",
+  "последовательности и ряды",
+  "приложения производной"
+ ],
+ "id": "tc_231",
+ "layout": "english"
+}

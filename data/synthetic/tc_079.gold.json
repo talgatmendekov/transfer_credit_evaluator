@@ -1,0 +1,26 @@
+{
+ "kind": "unrelated",
+ "target": null,
+ "gold_decision": "none",
+ "record": {
+  "university": "Partner University C",
+  "code": "INF108",
+  "title": "Microeconomics",
+  "ects": 4,
+  "hours": 120,
+  "year_level": 2,
+  "topics": [
+   "market structures",
+   "basics of supply and demand concepts",
+   "basics of producer theory",
+   "basics of game theory basics",
+   "introduction to welfare economics concepts"
+  ],
+  "grade": "B-",
+  "year_taken": 2025
+ },
+ "ru_title": null,
+ "ru_topics": null,
+ "id": "tc_079",
+ "layout": "russian"
+}

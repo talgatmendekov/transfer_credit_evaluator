@@ -1,0 +1,17 @@
+University: Partner University A (SYNTHETIC)
+Course: CSE484 — Artificial Intelligence I
+ECTS: 7
+Total hours: 210
+Year of study: 4
+Topics:
+- introduction to uninformed search
+- propositional logic
+- constraint satisfaction
+- basics of Markov decision processes and applications
+- introduction to machine learning basics in practice
+- probabilistic reasoning
+- heuristic search
+
+Transcript entry:
+Grade: B+
+Completed: 2025

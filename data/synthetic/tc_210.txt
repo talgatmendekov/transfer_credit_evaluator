@@ -1,0 +1,18 @@
+University: Partner University B (SYNTHETIC)
+Course: CSE344 — Artificial Intelligence I
+ECTS: 6
+Total hours: 180
+Year of study: 4
+Topics:
+- advanced probabilistic reasoning in practice
+- advanced heuristic search
+- advanced propositional logic and applications
+- introduction to constraint satisfaction concepts
+- introduction to machine learning basics
+- introduction to uninformed search
+- basics of Markov decision processes
+- basics of intelligent agents
+
+Transcript entry:
+Grade: 5
+Completed: 2026

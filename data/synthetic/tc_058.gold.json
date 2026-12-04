@@ -1,0 +1,36 @@
+{
+ "kind": "equivalent",
+ "target": "CS201",
+ "gold_decision": "full",
+ "record": {
+  "university": "Partner University C",
+  "code": "MAT106",
+  "title": "Principles of Algorithms",
+  "ects": 6,
+  "hours": 180,
+  "year_level": 2,
+  "topics": [
+   "greedy algorithms",
+   "basics of graph search and applications",
+   "introduction to divide and conquer",
+   "basics of NP-completeness",
+   "introduction to shortest paths",
+   "sorting algorithms concepts",
+   "basics of asymptotic analysis"
+  ],
+  "grade": "C",
+  "year_taken": 2023
+ },
+ "ru_title": "Алгоритмы",
+ "ru_topics": [
+  "жадные алгоритмы",
+  "поиск в графах",
+  "разделяй и властвуй",
+  "NP-полнота",
+  "кратчайшие пути",
+  "алгоритмы сортировки",
+  "асимптотический анализ"
+ ],
+ "id": "tc_058",
+ "layout": "russian"
+}

@@ -1,0 +1,36 @@
+{
+ "kind": "partial",
+ "target": "CS302",
+ "gold_decision": "elective",
+ "record": {
+  "university": "Partner University C",
+  "code": "INF208",
+  "title": "Fundamentals of Computer Networks",
+  "ects": 6,
+  "hours": 180,
+  "year_level": 2,
+  "topics": [
+   "network security basics",
+   "advanced socket programming in practice",
+   "HTTP and web protocols",
+   "advanced memory management concepts",
+   "processes and threads",
+   "file systems and applications",
+   "advanced synchronization"
+  ],
+  "grade": "3",
+  "year_taken": 2026
+ },
+ "ru_title": "Компьютерные сети",
+ "ru_topics": [
+  "основы сетевой безопасности",
+  "программирование сокетов",
+  "HTTP и веб-протоколы",
+  "управление памятью",
+  "процессы и потоки",
+  "файловые системы",
+  "синхронизация"
+ ],
+ "id": "tc_062",
+ "layout": "prose"
+}

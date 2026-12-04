@@ -1,0 +1,38 @@
+{
+ "kind": "equivalent",
+ "target": "CS303",
+ "gold_decision": "none",
+ "record": {
+  "university": "Partner University A",
+  "code": "CSE106",
+  "title": "Web Development",
+  "ects": 4,
+  "hours": 120,
+  "year_level": 3,
+  "topics": [
+   "deployment",
+   "basics of authentication on the web",
+   "HTML and CSS concepts",
+   "basics of JavaScript concepts",
+   "introduction to web frameworks",
+   "client server architecture",
+   "introduction to REST APIs",
+   "introduction to responsive design concepts"
+  ],
+  "grade": "2",
+  "year_taken": 2025
+ },
+ "ru_title": "Веб-разработка",
+ "ru_topics": [
+  "развёртывание приложений",
+  "аутентификация в вебе",
+  "HTML и CSS",
+  "JavaScript",
+  "веб-фреймворки",
+  "клиент-серверная архитектура",
+  "REST API",
+  "адаптивный дизайн"
+ ],
+ "id": "tc_202",
+ "layout": "russian"
+}

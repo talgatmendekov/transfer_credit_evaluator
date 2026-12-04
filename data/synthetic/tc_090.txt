@@ -1,0 +1,15 @@
+University: Partner University A (SYNTHETIC)
+Course: CSE327 — Introduction to Artificial Intelligence
+ECTS: 5
+Total hours: 150
+Year of study: 4
+Topics:
+- machine learning basics concepts
+- synchronization and applications
+- memory management concepts
+- Markov decision processes concepts
+- input output systems
+
+Transcript entry:
+Grade: A-
+Completed: 2026

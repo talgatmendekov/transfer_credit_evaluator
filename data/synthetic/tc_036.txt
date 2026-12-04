@@ -1,0 +1,14 @@
+University: Partner University D (SYNTHETIC)
+Course: CSE190 — Organic Chemistry
+ECTS: 6
+Total hours: 180
+Year of study: 1
+Topics:
+- basics of functional groups concepts
+- introduction to stereochemistry
+- reaction mechanisms
+- hydrocarbons in practice
+
+Transcript entry:
+Grade: B-
+Completed: 2019

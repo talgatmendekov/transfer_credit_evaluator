@@ -1,0 +1,36 @@
+{
+ "kind": "equivalent",
+ "target": "CS102",
+ "gold_decision": "full",
+ "record": {
+  "university": "Partner University C",
+  "code": "CMP393",
+  "title": "Principles of Data Structures",
+  "ects": 6,
+  "hours": 180,
+  "year_level": 1,
+  "topics": [
+   "basics of complexity study",
+   "advanced binary search trees concepts",
+   "linked lists",
+   "introduction to graphs representation",
+   "introduction to heaps and priority queues in practice",
+   "stacks and queues in practice",
+   "hash tables and applications"
+  ],
+  "grade": "B-",
+  "year_taken": 2024
+ },
+ "ru_title": "Структуры данных",
+ "ru_topics": [
+  "анализ сложности",
+  "двоичные деревья поиска",
+  "связные списки",
+  "представление графов",
+  "кучи и очереди с приоритетом",
+  "стеки и очереди",
+  "хеш-таблицы"
+ ],
+ "id": "tc_021",
+ "layout": "english"
+}

@@ -1,0 +1,18 @@
+University: Partner University B (SYNTHETIC)
+Course: CSE274 — Principles of Calculus I
+ECTS: 6
+Total hours: 180
+Year of study: 1
+Topics:
+- introduction to continuity
+- applications of derivatives and applications
+- derivatives
+- advanced integrals
+- advanced sequences and series and applications
+- limits
+- introduction to applications of integrals
+- advanced techniques of integration concepts
+
+Transcript entry:
+Grade: 4
+Completed: 2025

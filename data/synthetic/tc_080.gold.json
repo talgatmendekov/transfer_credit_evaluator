@@ -1,0 +1,36 @@
+{
+ "kind": "equivalent",
+ "target": "CS101",
+ "gold_decision": "none",
+ "record": {
+  "university": "Partner University A",
+  "code": "MAT167",
+  "title": "Introduction to Programming and Applications",
+  "ects": 4,
+  "hours": 120,
+  "year_level": 1,
+  "topics": [
+   "debugging",
+   "functions in practice",
+   "basics of arrays and lists",
+   "basics of file input and output in practice",
+   "advanced variables and data types",
+   "basics of loops",
+   "conditionals"
+  ],
+  "grade": "D",
+  "year_taken": 2022
+ },
+ "ru_title": "Основы программирования",
+ "ru_topics": [
+  "отладка программ",
+  "функции",
+  "массивы и списки",
+  "работа с файлами",
+  "переменные и типы данных",
+  "циклы",
+  "условные операторы"
+ ],
+ "id": "tc_080",
+ "layout": "prose"
+}

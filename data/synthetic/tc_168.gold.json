@@ -1,0 +1,38 @@
+{
+ "kind": "equivalent",
+ "target": "MATH101",
+ "gold_decision": "full",
+ "record": {
+  "university": "Partner University B",
+  "code": "CSE274",
+  "title": "Principles of Calculus I",
+  "ects": 6,
+  "hours": 180,
+  "year_level": 1,
+  "topics": [
+   "introduction to continuity",
+   "applications of derivatives and applications",
+   "derivatives",
+   "advanced integrals",
+   "advanced sequences and series and applications",
+   "limits",
+   "introduction to applications of integrals",
+   "advanced techniques of integration concepts"
+  ],
+  "grade": "4",
+  "year_taken": 2025
+ },
+ "ru_title": "Математический анализ I",
+ "ru_topics": [
+  "непрерывность",
+  "приложения производной",
+  "производные",
+  "интегралы",
+  "последовательности и ряды",
+  "пределы",
+  "приложения интеграла",
+  "методы интегрирования"
+ ],
+ "id": "tc_168",
+ "layout": "english"
+}

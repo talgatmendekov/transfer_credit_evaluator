@@ -1,0 +1,36 @@
+{
+ "kind": "equivalent",
+ "target": "MATH201",
+ "gold_decision": "none",
+ "record": {
+  "university": "Partner University A",
+  "code": "CSE394",
+  "title": "Linear Algebra",
+  "ects": 6,
+  "hours": 180,
+  "year_level": 2,
+  "topics": [
+   "systems of linear equations and applications",
+   "advanced linear transformations and applications",
+   "introduction to determinants",
+   "basics of matrices and applications",
+   "eigenvalues and eigenvectors in practice",
+   "orthogonality and applications",
+   "basics of vector spaces in practice"
+  ],
+  "grade": "A-",
+  "year_taken": 2017
+ },
+ "ru_title": "Линейная алгебра",
+ "ru_topics": [
+  "системы линейных уравнений",
+  "линейные преобразования",
+  "определители",
+  "матрицы",
+  "собственные значения и векторы",
+  "ортогональность",
+  "векторные пространства"
+ ],
+ "id": "tc_107",
+ "layout": "prose"
+}

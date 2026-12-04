@@ -1,0 +1,15 @@
+Университет: Partner University C (СИНТЕТИЧЕСКИЙ)
+Дисциплина: INF265 — Academic Writing
+Кредиты ECTS: 4
+Трудоёмкость, часов: 120
+Курс: 3
+Темы дисциплины:
+1. basics of essay structure
+2. advanced peer review
+3. advanced citation styles in practice
+4. paraphrasing
+5. advanced argumentation concepts
+
+Выписка из зачётной книжки:
+Оценка: 4
+Год окончания: 2025

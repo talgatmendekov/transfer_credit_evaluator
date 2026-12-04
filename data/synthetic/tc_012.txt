@@ -1,0 +1,17 @@
+University: Partner University B (SYNTHETIC)
+Course: MAT486 — Linear Algebra I
+ECTS: 7
+Total hours: 210
+Year of study: 2
+Topics:
+- advanced orthogonality
+- systems of linear equations concepts
+- derivatives concepts
+- limits
+- basics of applications of integrals
+- introduction to techniques of integration
+- advanced matrices and applications
+
+Transcript entry:
+Grade: B
+Completed: 2024

@@ -1,0 +1,26 @@
+{
+ "kind": "unrelated",
+ "target": null,
+ "gold_decision": "none",
+ "record": {
+  "university": "Partner University A",
+  "code": "INF477",
+  "title": "Microeconomics",
+  "ects": 4,
+  "hours": 120,
+  "year_level": 2,
+  "topics": [
+   "basics of supply and demand",
+   "producer theory",
+   "introduction to market structures",
+   "introduction to game theory fundamentals",
+   "consumer theory"
+  ],
+  "grade": "4",
+  "year_taken": 2026
+ },
+ "ru_title": null,
+ "ru_topics": null,
+ "id": "tc_016",
+ "layout": "russian"
+}

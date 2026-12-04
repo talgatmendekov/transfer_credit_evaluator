@@ -1,0 +1,38 @@
+{
+ "kind": "equivalent",
+ "target": "CS301",
+ "gold_decision": "full",
+ "record": {
+  "university": "Partner University B",
+  "code": "CMP485",
+  "title": "Introduction to Operating Systems",
+  "ects": 6,
+  "hours": 180,
+  "year_level": 3,
+  "topics": [
+   "memory management and applications",
+   "processes and threads",
+   "introduction to deadlocks concepts",
+   "advanced file systems and applications",
+   "basics of synchronization concepts",
+   "input output systems in practice",
+   "CPU scheduling and applications",
+   "advanced virtual memory concepts"
+  ],
+  "grade": "B-",
+  "year_taken": 2026
+ },
+ "ru_title": "Операционные системы",
+ "ru_topics": [
+  "управление памятью",
+  "процессы и потоки",
+  "взаимоблокировки",
+  "файловые системы",
+  "синхронизация",
+  "системы ввода-вывода",
+  "планирование процессора",
+  "виртуальная память"
+ ],
+ "id": "tc_004",
+ "layout": "russian"
+}

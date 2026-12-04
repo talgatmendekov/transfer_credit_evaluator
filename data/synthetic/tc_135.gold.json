@@ -1,0 +1,34 @@
+{
+ "kind": "equivalent",
+ "target": "CS101",
+ "gold_decision": "elective",
+ "record": {
+  "university": "Partner University B",
+  "code": "CSE306",
+  "title": "Principles of Introduction to Programming",
+  "ects": 3,
+  "hours": 90,
+  "year_level": 1,
+  "topics": [
+   "functions",
+   "variables and data types concepts",
+   "recursion basics",
+   "basics of arrays and lists",
+   "advanced file input and output",
+   "advanced loops and applications"
+  ],
+  "grade": "A-",
+  "year_taken": 2023
+ },
+ "ru_title": "Основы программирования",
+ "ru_topics": [
+  "функции",
+  "переменные и типы данных",
+  "основы рекурсии",
+  "массивы и списки",
+  "работа с файлами",
+  "циклы"
+ ],
+ "id": "tc_135",
+ "layout": "english"
+}

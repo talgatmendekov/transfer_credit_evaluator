@@ -1,0 +1,32 @@
+{
+ "kind": "partial",
+ "target": "CS402",
+ "gold_decision": "none",
+ "record": {
+  "university": "Partner University B",
+  "code": "CSE161",
+  "title": "Machine Learning and Applications",
+  "ects": 6,
+  "hours": 180,
+  "year_level": 4,
+  "topics": [
+   "introduction to network layers model in practice",
+   "clustering",
+   "advanced DNS",
+   "support vector machines and applications",
+   "HTTP and web protocols"
+  ],
+  "grade": "2",
+  "year_taken": 2019
+ },
+ "ru_title": "Машинное обучение",
+ "ru_topics": [
+  "модель сетевых уровней",
+  "кластеризация",
+  "DNS",
+  "метод опорных векторов",
+  "HTTP и веб-протоколы"
+ ],
+ "id": "tc_139",
+ "layout": "russian"
+}

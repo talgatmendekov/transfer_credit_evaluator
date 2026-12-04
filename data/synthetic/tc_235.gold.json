@@ -1,0 +1,36 @@
+{
+ "kind": "equivalent",
+ "target": "CS102",
+ "gold_decision": "elective",
+ "record": {
+  "university": "Partner University D",
+  "code": "MAT239",
+  "title": "Data Structures and Applications",
+  "ects": 3,
+  "hours": 90,
+  "year_level": 2,
+  "topics": [
+   "balanced trees in practice",
+   "heaps and priority queues concepts",
+   "graphs representation concepts",
+   "stacks and queues",
+   "advanced linked lists and applications",
+   "basics of complexity study",
+   "binary search trees in practice"
+  ],
+  "grade": "B+",
+  "year_taken": 2026
+ },
+ "ru_title": "Структуры данных",
+ "ru_topics": [
+  "сбалансированные деревья",
+  "кучи и очереди с приоритетом",
+  "представление графов",
+  "стеки и очереди",
+  "связные списки",
+  "анализ сложности",
+  "двоичные деревья поиска"
+ ],
+ "id": "tc_235",
+ "layout": "russian"
+}

@@ -1,0 +1,14 @@
+University: Partner University A (SYNTHETIC)
+Course: CSE343 — Microeconomics
+ECTS: 4
+Total hours: 120
+Year of study: 3
+Topics:
+- producer theory concepts
+- advanced market structures in practice
+- advanced welfare economics in practice
+- game theory fundamentals and applications
+
+Transcript entry:
+Grade: B-
+Completed: 2025

@@ -1,0 +1,34 @@
+{
+ "kind": "partial",
+ "target": "CS303",
+ "gold_decision": "elective",
+ "record": {
+  "university": "Partner University A",
+  "code": "INF305",
+  "title": "Web Development I",
+  "ects": 6,
+  "hours": 180,
+  "year_level": 3,
+  "topics": [
+   "input output systems in practice",
+   "responsive design",
+   "advanced JavaScript concepts",
+   "virtual memory and applications",
+   "advanced client server architecture",
+   "introduction to CPU scheduling and applications"
+  ],
+  "grade": "A",
+  "year_taken": 2025
+ },
+ "ru_title": "Веб-разработка",
+ "ru_topics": [
+  "системы ввода-вывода",
+  "адаптивный дизайн",
+  "JavaScript",
+  "виртуальная память",
+  "клиент-серверная архитектура",
+  "планирование процессора"
+ ],
+ "id": "tc_225",
+ "layout": "english"
+}

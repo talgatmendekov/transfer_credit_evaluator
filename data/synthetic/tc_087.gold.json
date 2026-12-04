@@ -1,0 +1,34 @@
+{
+ "kind": "equivalent",
+ "target": "CS102",
+ "gold_decision": "elective",
+ "record": {
+  "university": "Partner University B",
+  "code": "CSE283",
+  "title": "Data Structures",
+  "ects": 4,
+  "hours": 120,
+  "year_level": 1,
+  "topics": [
+   "heaps and priority queues",
+   "introduction to linked lists and applications",
+   "introduction to stacks and queues",
+   "complexity analysis",
+   "introduction to graphs representation",
+   "introduction to binary search trees"
+  ],
+  "grade": "C",
+  "year_taken": 2025
+ },
+ "ru_title": "Структуры данных",
+ "ru_topics": [
+  "кучи и очереди с приоритетом",
+  "связные списки",
+  "стеки и очереди",
+  "анализ сложности",
+  "представление графов",
+  "двоичные деревья поиска"
+ ],
+ "id": "tc_087",
+ "layout": "english"
+}

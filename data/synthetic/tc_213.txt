@@ -1,0 +1,17 @@
+University: Partner University D (SYNTHETIC)
+Course: INF390 — Introduction to Computer Networks
+ECTS: 6
+Total hours: 180
+Year of study: 4
+Topics:
+- network security basics in practice
+- IP addressing and routing
+- introduction to DNS in practice
+- HTTP and web protocols concepts
+- advanced wireless networks and applications
+- advanced TCP and UDP
+- socket programming
+
+Transcript entry:
+Grade: D
+Completed: 2026

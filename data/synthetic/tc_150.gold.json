@@ -1,0 +1,34 @@
+{
+ "kind": "equivalent",
+ "target": "CS403",
+ "gold_decision": "full",
+ "record": {
+  "university": "Partner University B",
+  "code": "MAT222",
+  "title": "Principles of Computer Security",
+  "ects": 6,
+  "hours": 180,
+  "year_level": 4,
+  "topics": [
+   "advanced malware in practice",
+   "advanced access control",
+   "security policies and applications",
+   "advanced web application security",
+   "network attacks and applications",
+   "basics of cryptography basics"
+  ],
+  "grade": "3",
+  "year_taken": 2025
+ },
+ "ru_title": "Компьютерная безопасность",
+ "ru_topics": [
+  "вредоносное ПО",
+  "управление доступом",
+  "политики безопасности",
+  "безопасность веб-приложений",
+  "сетевые атаки",
+  "основы криптографии"
+ ],
+ "id": "tc_150",
+ "layout": "english"
+}

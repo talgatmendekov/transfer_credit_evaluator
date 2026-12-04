@@ -1,0 +1,32 @@
+{
+ "kind": "partial",
+ "target": "CS102",
+ "gold_decision": "elective",
+ "record": {
+  "university": "Partner University D",
+  "code": "CMP109",
+  "title": "Introduction to Data Structures",
+  "ects": 6,
+  "hours": 180,
+  "year_level": 1,
+  "topics": [
+   "intelligent agents",
+   "heaps and priority queues",
+   "graphs representation in practice",
+   "introduction to constraint satisfaction",
+   "probabilistic reasoning"
+  ],
+  "grade": "B",
+  "year_taken": 2023
+ },
+ "ru_title": "Структуры данных",
+ "ru_topics": [
+  "интеллектуальные агенты",
+  "кучи и очереди с приоритетом",
+  "представление графов",
+  "удовлетворение ограничений",
+  "вероятностный вывод"
+ ],
+ "id": "tc_097",
+ "layout": "russian"
+}

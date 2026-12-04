@@ -1,0 +1,36 @@
+{
+ "kind": "partial",
+ "target": "MATH201",
+ "gold_decision": "none",
+ "record": {
+  "university": "Partner University D",
+  "code": "MAT373",
+  "title": "Introduction to Linear Algebra",
+  "ects": 6,
+  "hours": 180,
+  "year_level": 2,
+  "topics": [
+   "introduction to transactions",
+   "basics of query optimization",
+   "eigenvalues and eigenvectors and applications",
+   "NoSQL databases in practice",
+   "introduction to linear transformations concepts",
+   "orthogonality in practice",
+   "entity relationship modelling"
+  ],
+  "grade": "F",
+  "year_taken": 2025
+ },
+ "ru_title": "Линейная алгебра",
+ "ru_topics": [
+  "транзакции",
+  "оптимизация запросов",
+  "собственные значения и векторы",
+  "NoSQL базы данных",
+  "линейные преобразования",
+  "ортогональность",
+  "ER-моделирование"
+ ],
+ "id": "tc_176",
+ "layout": "prose"
+}

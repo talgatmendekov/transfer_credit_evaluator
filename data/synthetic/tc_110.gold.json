@@ -1,0 +1,26 @@
+{
+ "kind": "unrelated",
+ "target": null,
+ "gold_decision": "none",
+ "record": {
+  "university": "Partner University B",
+  "code": "CMP399",
+  "title": "Academic Writing",
+  "ects": 6,
+  "hours": 180,
+  "year_level": 1,
+  "topics": [
+   "introduction to essay structure",
+   "citation styles and applications",
+   "paraphrasing and applications",
+   "peer review in practice",
+   "argumentation"
+  ],
+  "grade": "5",
+  "year_taken": 2024
+ },
+ "ru_title": null,
+ "ru_topics": null,
+ "id": "tc_110",
+ "layout": "prose"
+}

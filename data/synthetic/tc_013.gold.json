@@ -1,0 +1,36 @@
+{
+ "kind": "partial",
+ "target": "CS101",
+ "gold_decision": "elective",
+ "record": {
+  "university": "Partner University C",
+  "code": "CMP197",
+  "title": "Principles of Introduction to Programming",
+  "ects": 5,
+  "hours": 150,
+  "year_level": 1,
+  "topics": [
+   "intelligent agents",
+   "introduction to conditionals",
+   "uninformed search and applications",
+   "introduction to variables and data types and applications",
+   "introduction to propositional logic and applications",
+   "recursion basics in practice",
+   "introduction to Markov decision processes"
+  ],
+  "grade": "3",
+  "year_taken": 2026
+ },
+ "ru_title": "Основы программирования",
+ "ru_topics": [
+  "интеллектуальные агенты",
+  "условные операторы",
+  "неинформированный поиск",
+  "переменные и типы данных",
+  "логика высказываний",
+  "основы рекурсии",
+  "марковские процессы принятия решений"
+ ],
+ "id": "tc_013",
+ "layout": "russian"
+}

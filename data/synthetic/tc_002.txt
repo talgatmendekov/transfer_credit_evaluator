@@ -1,0 +1,1 @@
+Partner University C (synthetic) offers CMP478, "Fundamentals of Web Development", a year-3 course worth 6 ECTS (180 hours of work). The course covers basics of access control, introduction to deployment, JavaScript and applications, web application security and applications and cryptography basics. The student completed it in 2024 with a final grade of A.

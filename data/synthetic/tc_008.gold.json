@@ -1,0 +1,34 @@
+{
+ "kind": "partial",
+ "target": "CS303",
+ "gold_decision": "elective",
+ "record": {
+  "university": "Partner University B",
+  "code": "CMP106",
+  "title": "Introduction to Web Development",
+  "ects": 3,
+  "hours": 90,
+  "year_level": 2,
+  "topics": [
+   "logistic regression concepts",
+   "REST APIs concepts",
+   "regularization",
+   "basics of neural networks in practice",
+   "basics of support vector machines",
+   "responsive design"
+  ],
+  "grade": "A",
+  "year_taken": 2026
+ },
+ "ru_title": "Веб-разработка",
+ "ru_topics": [
+  "логистическая регрессия",
+  "REST API",
+  "регуляризация",
+  "нейронные сети",
+  "метод опорных векторов",
+  "адаптивный дизайн"
+ ],
+ "id": "tc_008",
+ "layout": "prose"
+}

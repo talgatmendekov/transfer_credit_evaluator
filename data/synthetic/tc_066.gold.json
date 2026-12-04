@@ -1,0 +1,38 @@
+{
+ "kind": "equivalent",
+ "target": "CS402",
+ "gold_decision": "none",
+ "record": {
+  "university": "Partner University C",
+  "code": "MAT103",
+  "title": "Machine Learning",
+  "ects": 5,
+  "hours": 150,
+  "year_level": 3,
+  "topics": [
+   "advanced neural networks",
+   "model evaluation and applications",
+   "clustering in practice",
+   "introduction to linear regression concepts",
+   "basics of decision trees and applications",
+   "regularization",
+   "support vector machines in practice",
+   "introduction to logistic regression and applications"
+  ],
+  "grade": "2",
+  "year_taken": 2017
+ },
+ "ru_title": "Машинное обучение",
+ "ru_topics": [
+  "нейронные сети",
+  "оценка моделей",
+  "кластеризация",
+  "линейная регрессия",
+  "деревья решений",
+  "регуляризация",
+  "метод опорных векторов",
+  "логистическая регрессия"
+ ],
+ "id": "tc_066",
+ "layout": "english"
+}

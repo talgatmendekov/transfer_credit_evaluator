@@ -1,0 +1,36 @@
+{
+ "kind": "equivalent",
+ "target": "MATH201",
+ "gold_decision": "none",
+ "record": {
+  "university": "Partner University D",
+  "code": "CSE266",
+  "title": "Linear Algebra I",
+  "ects": 6,
+  "hours": 180,
+  "year_level": 2,
+  "topics": [
+   "singular value decomposition",
+   "introduction to linear transformations concepts",
+   "advanced systems of linear equations in practice",
+   "vector spaces",
+   "matrices concepts",
+   "introduction to eigenvalues and eigenvectors concepts",
+   "determinants"
+  ],
+  "grade": "A-",
+  "year_taken": 2019
+ },
+ "ru_title": "Линейная алгебра",
+ "ru_topics": [
+  "сингулярное разложение",
+  "линейные преобразования",
+  "системы линейных уравнений",
+  "векторные пространства",
+  "матрицы",
+  "собственные значения и векторы",
+  "определители"
+ ],
+ "id": "tc_232",
+ "layout": "russian"
+}

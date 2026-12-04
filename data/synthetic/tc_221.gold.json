@@ -1,0 +1,34 @@
+{
+ "kind": "partial",
+ "target": "CS302",
+ "gold_decision": "elective",
+ "record": {
+  "university": "Partner University B",
+  "code": "MAT203",
+  "title": "Fundamentals of Computer Networks",
+  "ects": 6,
+  "hours": 180,
+  "year_level": 4,
+  "topics": [
+   "basics of network layers model",
+   "HTML and CSS",
+   "TCP and UDP",
+   "authentication on the web and applications",
+   "introduction to web frameworks and applications",
+   "introduction to JavaScript concepts"
+  ],
+  "grade": "A",
+  "year_taken": 2024
+ },
+ "ru_title": "Компьютерные сети",
+ "ru_topics": [
+  "модель сетевых уровней",
+  "HTML и CSS",
+  "TCP и UDP",
+  "аутентификация в вебе",
+  "веб-фреймворки",
+  "JavaScript"
+ ],
+ "id": "tc_221",
+ "layout": "prose"
+}

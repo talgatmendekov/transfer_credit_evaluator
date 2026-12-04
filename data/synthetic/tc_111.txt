@@ -1,0 +1,17 @@
+University: Partner University A (SYNTHETIC)
+Course: CSE429 — Software Engineering I
+ECTS: 4
+Total hours: 120
+Year of study: 4
+Topics:
+- advanced project estimation in practice
+- advanced software development life cycle in practice
+- basics of requirements engineering
+- advanced software testing
+- basics of agile methods
+- basics of design patterns
+- version control concepts
+
+Transcript entry:
+Grade: B+
+Completed: 2025

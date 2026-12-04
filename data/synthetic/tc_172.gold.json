@@ -1,0 +1,36 @@
+{
+ "kind": "equivalent",
+ "target": "MATH202",
+ "gold_decision": "elective",
+ "record": {
+  "university": "Partner University C",
+  "code": "CSE105",
+  "title": "Probability and Statistics and Applications",
+  "ects": 4,
+  "hours": 120,
+  "year_level": 2,
+  "topics": [
+   "introduction to linear regression fundamentals in practice",
+   "random variables",
+   "introduction to distributions concepts",
+   "conditional probability concepts",
+   "basics of hypothesis testing in practice",
+   "introduction to expectation and variance",
+   "probability axioms in practice"
+  ],
+  "grade": "C",
+  "year_taken": 2022
+ },
+ "ru_title": "Теория вероятностей и статистика",
+ "ru_topics": [
+  "основы линейной регрессии",
+  "случайные величины",
+  "распределения",
+  "условная вероятность",
+  "проверка гипотез",
+  "математическое ожидание и дисперсия",
+  "аксиомы вероятности"
+ ],
+ "id": "tc_172",
+ "layout": "russian"
+}

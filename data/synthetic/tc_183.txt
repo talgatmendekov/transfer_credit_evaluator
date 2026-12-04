@@ -1,0 +1,17 @@
+University: Partner University A (SYNTHETIC)
+Course: CSE141 — Calculus I
+ECTS: 6
+Total hours: 180
+Year of study: 1
+Topics:
+- derivatives concepts
+- basics of integrals
+- basics of sequences and series
+- introduction to applications of integrals
+- continuity
+- limits
+- applications of derivatives concepts
+
+Transcript entry:
+Grade: B-
+Completed: 2023

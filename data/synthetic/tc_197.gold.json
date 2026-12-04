@@ -1,0 +1,25 @@
+{
+ "kind": "unrelated",
+ "target": null,
+ "gold_decision": "none",
+ "record": {
+  "university": "Partner University B",
+  "code": "CMP231",
+  "title": "World History",
+  "ects": 4,
+  "hours": 120,
+  "year_level": 1,
+  "topics": [
+   "ancient civilizations and applications",
+   "the middle ages and applications",
+   "world wars",
+   "industrial revolution and applications"
+  ],
+  "grade": "B",
+  "year_taken": 2025
+ },
+ "ru_title": null,
+ "ru_topics": null,
+ "id": "tc_197",
+ "layout": "prose"
+}

@@ -1,0 +1,27 @@
+{
+ "kind": "unrelated",
+ "target": null,
+ "gold_decision": "none",
+ "record": {
+  "university": "Partner University D",
+  "code": "CSE479",
+  "title": "Academic Writing",
+  "ects": 6,
+  "hours": 180,
+  "year_level": 2,
+  "topics": [
+   "essay structure in practice",
+   "introduction to citation styles concepts",
+   "research papers concepts",
+   "peer review concepts",
+   "paraphrasing",
+   "basics of argumentation and applications"
+  ],
+  "grade": "2",
+  "year_taken": 2023
+ },
+ "ru_title": null,
+ "ru_topics": null,
+ "id": "tc_060",
+ "layout": "english"
+}

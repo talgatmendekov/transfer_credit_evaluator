@@ -1,0 +1,34 @@
+{
+ "kind": "equivalent",
+ "target": "CS401",
+ "gold_decision": "elective",
+ "record": {
+  "university": "Partner University A",
+  "code": "CMP431",
+  "title": "Fundamentals of Artificial Intelligence",
+  "ects": 4,
+  "hours": 120,
+  "year_level": 3,
+  "topics": [
+   "probabilistic reasoning",
+   "advanced propositional logic and applications",
+   "intelligent agents concepts",
+   "constraint satisfaction",
+   "basics of heuristic search",
+   "Markov decision processes in practice"
+  ],
+  "grade": "B+",
+  "year_taken": 2024
+ },
+ "ru_title": "Искусственный интеллект",
+ "ru_topics": [
+  "вероятностный вывод",
+  "логика высказываний",
+  "интеллектуальные агенты",
+  "удовлетворение ограничений",
+  "эвристический поиск",
+  "марковские процессы принятия решений"
+ ],
+ "id": "tc_067",
+ "layout": "russian"
+}

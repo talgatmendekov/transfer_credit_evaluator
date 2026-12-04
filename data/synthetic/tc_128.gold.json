@@ -1,0 +1,38 @@
+{
+ "kind": "equivalent",
+ "target": "CS402",
+ "gold_decision": "full",
+ "record": {
+  "university": "Partner University D",
+  "code": "CSE466",
+  "title": "Machine Learning and Applications",
+  "ects": 6,
+  "hours": 180,
+  "year_level": 3,
+  "topics": [
+   "advanced decision trees",
+   "basics of regularization",
+   "advanced clustering in practice",
+   "introduction to neural networks in practice",
+   "model evaluation in practice",
+   "support vector machines and applications",
+   "introduction to linear regression concepts",
+   "logistic regression and applications"
+  ],
+  "grade": "B-",
+  "year_taken": 2024
+ },
+ "ru_title": "Машинное обучение",
+ "ru_topics": [
+  "деревья решений",
+  "регуляризация",
+  "кластеризация",
+  "нейронные сети",
+  "оценка моделей",
+  "метод опорных векторов",
+  "линейная регрессия",
+  "логистическая регрессия"
+ ],
+ "id": "tc_128",
+ "layout": "prose"
+}

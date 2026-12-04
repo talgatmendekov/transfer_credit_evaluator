@@ -1,0 +1,34 @@
+{
+ "kind": "partial",
+ "target": "MATH201",
+ "gold_decision": "elective",
+ "record": {
+  "university": "Partner University B",
+  "code": "CMP233",
+  "title": "Fundamentals of Linear Algebra",
+  "ects": 5,
+  "hours": 150,
+  "year_level": 1,
+  "topics": [
+   "linear transformations",
+   "graph search",
+   "advanced sorting methods and applications",
+   "dynamic programming and applications",
+   "basics of singular value decomposition concepts",
+   "introduction to divide and conquer in practice"
+  ],
+  "grade": "B+",
+  "year_taken": 2025
+ },
+ "ru_title": "Линейная алгебра",
+ "ru_topics": [
+  "линейные преобразования",
+  "поиск в графах",
+  "алгоритмы сортировки",
+  "динамическое программирование",
+  "сингулярное разложение",
+  "разделяй и властвуй"
+ ],
+ "id": "tc_227",
+ "layout": "prose"
+}

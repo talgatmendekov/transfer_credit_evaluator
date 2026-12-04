@@ -1,0 +1,27 @@
+{
+ "kind": "unrelated",
+ "target": null,
+ "gold_decision": "none",
+ "record": {
+  "university": "Partner University B",
+  "code": "MAT454",
+  "title": "Graphic Design",
+  "ects": 4,
+  "hours": 120,
+  "year_level": 3,
+  "topics": [
+   "branding",
+   "advanced vector graphics in practice",
+   "basics of typography in practice",
+   "advanced color theory",
+   "advanced layout and composition concepts",
+   "advanced portfolio"
+  ],
+  "grade": "D",
+  "year_taken": 2017
+ },
+ "ru_title": null,
+ "ru_topics": null,
+ "id": "tc_198",
+ "layout": "english"
+}

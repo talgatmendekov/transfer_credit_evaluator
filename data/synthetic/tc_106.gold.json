@@ -1,0 +1,38 @@
+{
+ "kind": "partial",
+ "target": "MATH201",
+ "gold_decision": "none",
+ "record": {
+  "university": "Partner University B",
+  "code": "CSE432",
+  "title": "Linear Algebra and Applications",
+  "ects": 6,
+  "hours": 180,
+  "year_level": 1,
+  "topics": [
+   "conditionals concepts",
+   "debugging concepts",
+   "basics of singular value decomposition",
+   "orthogonality and applications",
+   "eigenvalues and eigenvectors",
+   "basics of arrays and lists in practice",
+   "loops in practice",
+   "advanced vector spaces"
+  ],
+  "grade": "2",
+  "year_taken": 2017
+ },
+ "ru_title": "Линейная алгебра",
+ "ru_topics": [
+  "условные операторы",
+  "отладка программ",
+  "сингулярное разложение",
+  "ортогональность",
+  "собственные значения и векторы",
+  "массивы и списки",
+  "циклы",
+  "векторные пространства"
+ ],
+ "id": "tc_106",
+ "layout": "russian"
+}

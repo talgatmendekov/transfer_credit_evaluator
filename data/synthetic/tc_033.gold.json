@@ -1,0 +1,36 @@
+{
+ "kind": "equivalent",
+ "target": "CS303",
+ "gold_decision": "full",
+ "record": {
+  "university": "Partner University C",
+  "code": "INF466",
+  "title": "Web Development",
+  "ects": 5,
+  "hours": 150,
+  "year_level": 2,
+  "topics": [
+   "introduction to client server architecture in practice",
+   "advanced authentication on the web",
+   "web frameworks and applications",
+   "REST APIs",
+   "basics of responsive design",
+   "basics of HTML and CSS concepts",
+   "introduction to JavaScript concepts"
+  ],
+  "grade": "C",
+  "year_taken": 2025
+ },
+ "ru_title": "Веб-разработка",
+ "ru_topics": [
+  "клиент-серверная архитектура",
+  "аутентификация в вебе",
+  "веб-фреймворки",
+  "REST API",
+  "адаптивный дизайн",
+  "HTML и CSS",
+  "JavaScript"
+ ],
+ "id": "tc_033",
+ "layout": "english"
+}

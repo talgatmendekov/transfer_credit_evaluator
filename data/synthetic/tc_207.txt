@@ -1,0 +1,14 @@
+University: Partner University D (SYNTHETIC)
+Course: CSE145 — Graphic Design
+ECTS: 4
+Total hours: 120
+Year of study: 2
+Topics:
+- basics of typography concepts
+- basics of color theory
+- basics of layout and composition concepts
+- introduction to portfolio
+
+Transcript entry:
+Grade: D+
+Completed: 2022

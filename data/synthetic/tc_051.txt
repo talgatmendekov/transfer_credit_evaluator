@@ -1,0 +1,16 @@
+University: Partner University C (SYNTHETIC)
+Course: INF366 — Microeconomics
+ECTS: 5
+Total hours: 150
+Year of study: 1
+Topics:
+- market structures in practice
+- game theory fundamentals
+- producer theory
+- introduction to supply and demand
+- basics of welfare economics
+- introduction to consumer theory concepts
+
+Transcript entry:
+Grade: B
+Completed: 2025

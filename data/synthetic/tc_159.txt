@@ -1,0 +1,17 @@
+University: Partner University B (SYNTHETIC)
+Course: MAT127 — Fundamentals of Operating Systems
+ECTS: 4
+Total hours: 120
+Year of study: 3
+Topics:
+- introduction to memory management
+- basics of synchronization
+- basics of virtual memory and applications
+- advanced deadlocks
+- advanced input output systems concepts
+- introduction to file systems and applications
+- CPU scheduling concepts
+
+Transcript entry:
+Grade: B+
+Completed: 2026

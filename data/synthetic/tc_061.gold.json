@@ -1,0 +1,36 @@
+{
+ "kind": "equivalent",
+ "target": "CS202",
+ "gold_decision": "full",
+ "record": {
+  "university": "Partner University C",
+  "code": "CSE240",
+  "title": "Databases and Applications",
+  "ects": 5,
+  "hours": 150,
+  "year_level": 1,
+  "topics": [
+   "basics of transactions in practice",
+   "basics of normalization",
+   "NoSQL databases and applications",
+   "entity relationship modelling and applications",
+   "advanced SQL queries and applications",
+   "relational model concepts",
+   "advanced indexing and applications"
+  ],
+  "grade": "A",
+  "year_taken": 2026
+ },
+ "ru_title": "Базы данных",
+ "ru_topics": [
+  "транзакции",
+  "нормализация",
+  "NoSQL базы данных",
+  "ER-моделирование",
+  "SQL-запросы",
+  "реляционная модель",
+  "индексирование"
+ ],
+ "id": "tc_061",
+ "layout": "russian"
+}

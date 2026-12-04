@@ -1,0 +1,34 @@
+{
+ "kind": "equivalent",
+ "target": "CS302",
+ "gold_decision": "full",
+ "record": {
+  "university": "Partner University B",
+  "code": "MAT281",
+  "title": "Computer Networks",
+  "ects": 6,
+  "hours": 180,
+  "year_level": 4,
+  "topics": [
+   "basics of network layers model in practice",
+   "IP addressing and routing",
+   "DNS concepts",
+   "advanced HTTP and web protocols",
+   "network security fundamentals",
+   "advanced socket coding"
+  ],
+  "grade": "A",
+  "year_taken": 2024
+ },
+ "ru_title": "Компьютерные сети",
+ "ru_topics": [
+  "модель сетевых уровней",
+  "IP-адресация и маршрутизация",
+  "DNS",
+  "HTTP и веб-протоколы",
+  "основы сетевой безопасности",
+  "программирование сокетов"
+ ],
+ "id": "tc_229",
+ "layout": "russian"
+}

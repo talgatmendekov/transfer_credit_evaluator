@@ -1,0 +1,38 @@
+{
+ "kind": "equivalent",
+ "target": "CS102",
+ "gold_decision": "full",
+ "record": {
+  "university": "Partner University A",
+  "code": "CSE479",
+  "title": "Introduction to Data Structures",
+  "ects": 6,
+  "hours": 180,
+  "year_level": 1,
+  "topics": [
+   "basics of binary search trees",
+   "balanced trees concepts",
+   "hash tables",
+   "basics of graphs representation",
+   "introduction to linked lists and applications",
+   "advanced complexity analysis in practice",
+   "introduction to stacks and queues in practice",
+   "advanced heaps and priority queues and applications"
+  ],
+  "grade": "C+",
+  "year_taken": 2023
+ },
+ "ru_title": "Структуры данных",
+ "ru_topics": [
+  "двоичные деревья поиска",
+  "сбалансированные деревья",
+  "хеш-таблицы",
+  "представление графов",
+  "связные списки",
+  "анализ сложности",
+  "стеки и очереди",
+  "кучи и очереди с приоритетом"
+ ],
+ "id": "tc_068",
+ "layout": "prose"
+}

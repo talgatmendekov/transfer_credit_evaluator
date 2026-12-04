@@ -1,0 +1,36 @@
+{
+ "kind": "equivalent",
+ "target": "CS301",
+ "gold_decision": "elective",
+ "record": {
+  "university": "Partner University D",
+  "code": "CMP297",
+  "title": "Fundamentals of Operating Systems",
+  "ects": 4,
+  "hours": 120,
+  "year_level": 2,
+  "topics": [
+   "basics of file systems in practice",
+   "introduction to processes and threads concepts",
+   "input output systems",
+   "basics of virtual memory concepts",
+   "advanced deadlocks",
+   "introduction to CPU scheduling and applications",
+   "basics of synchronization"
+  ],
+  "grade": "4",
+  "year_taken": 2023
+ },
+ "ru_title": "Операционные системы",
+ "ru_topics": [
+  "файловые системы",
+  "процессы и потоки",
+  "системы ввода-вывода",
+  "виртуальная память",
+  "взаимоблокировки",
+  "планирование процессора",
+  "синхронизация"
+ ],
+ "id": "tc_030",
+ "layout": "english"
+}

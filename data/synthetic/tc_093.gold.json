@@ -1,0 +1,36 @@
+{
+ "kind": "equivalent",
+ "target": "CS102",
+ "gold_decision": "full",
+ "record": {
+  "university": "Partner University A",
+  "code": "CSE108",
+  "title": "Data Structures",
+  "ects": 5,
+  "hours": 150,
+  "year_level": 1,
+  "topics": [
+   "linked lists and applications",
+   "basics of complexity analysis concepts",
+   "heaps and priority queues in practice",
+   "introduction to balanced trees",
+   "introduction to binary search trees in practice",
+   "stacks and queues",
+   "hash tables concepts"
+  ],
+  "grade": "B+",
+  "year_taken": 2025
+ },
+ "ru_title": "Структуры данных",
+ "ru_topics": [
+  "связные списки",
+  "анализ сложности",
+  "кучи и очереди с приоритетом",
+  "сбалансированные деревья",
+  "двоичные деревья поиска",
+  "стеки и очереди",
+  "хеш-таблицы"
+ ],
+ "id": "tc_093",
+ "layout": "english"
+}

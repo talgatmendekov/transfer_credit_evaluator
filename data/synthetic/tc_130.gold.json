@@ -1,0 +1,34 @@
+{
+ "kind": "equivalent",
+ "target": "CS401",
+ "gold_decision": "full",
+ "record": {
+  "university": "Partner University B",
+  "code": "INF106",
+  "title": "Principles of Artificial Intelligence",
+  "ects": 6,
+  "hours": 180,
+  "year_level": 4,
+  "topics": [
+   "advanced probabilistic reasoning concepts",
+   "introduction to machine learning basics",
+   "propositional logic",
+   "basics of uninformed search and applications",
+   "intelligent agents concepts",
+   "constraint satisfaction in practice"
+  ],
+  "grade": "4",
+  "year_taken": 2022
+ },
+ "ru_title": "Искусственный интеллект",
+ "ru_topics": [
+  "вероятностный вывод",
+  "основы машинного обучения",
+  "логика высказываний",
+  "неинформированный поиск",
+  "интеллектуальные агенты",
+  "удовлетворение ограничений"
+ ],
+ "id": "tc_130",
+ "layout": "russian"
+}

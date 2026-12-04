@@ -1,0 +1,25 @@
+{
+ "kind": "unrelated",
+ "target": null,
+ "gold_decision": "none",
+ "record": {
+  "university": "Partner University C",
+  "code": "CMP176",
+  "title": "Graphic Design",
+  "ects": 6,
+  "hours": 180,
+  "year_level": 1,
+  "topics": [
+   "typography and applications",
+   "portfolio in practice",
+   "introduction to layout and composition",
+   "color theory in practice"
+  ],
+  "grade": "4",
+  "year_taken": 2026
+ },
+ "ru_title": null,
+ "ru_topics": null,
+ "id": "tc_144",
+ "layout": "english"
+}

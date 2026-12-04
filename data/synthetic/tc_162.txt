@@ -1,0 +1,15 @@
+University: Partner University A (SYNTHETIC)
+Course: CMP188 — Machine Learning
+ECTS: 7
+Total hours: 210
+Year of study: 3
+Topics:
+- advanced neural networks
+- advanced CPU scheduling and applications
+- virtual memory in practice
+- introduction to processes and threads and applications
+- support vector machines
+
+Transcript entry:
+Grade: A-
+Completed: 2019

@@ -1,0 +1,36 @@
+{
+ "kind": "equivalent",
+ "target": "CS201",
+ "gold_decision": "full",
+ "record": {
+  "university": "Partner University C",
+  "code": "INF320",
+  "title": "Principles of Algorithms",
+  "ects": 6,
+  "hours": 180,
+  "year_level": 1,
+  "topics": [
+   "basics of greedy methods",
+   "sorting algorithms and applications",
+   "asymptotic analysis in practice",
+   "divide and conquer concepts",
+   "introduction to NP-completeness concepts",
+   "introduction to dynamic programming",
+   "graph search concepts"
+  ],
+  "grade": "A",
+  "year_taken": 2026
+ },
+ "ru_title": "Алгоритмы",
+ "ru_topics": [
+  "жадные алгоритмы",
+  "алгоритмы сортировки",
+  "асимптотический анализ",
+  "разделяй и властвуй",
+  "NP-полнота",
+  "динамическое программирование",
+  "поиск в графах"
+ ],
+ "id": "tc_171",
+ "layout": "english"
+}

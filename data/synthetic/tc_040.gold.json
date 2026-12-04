@@ -1,0 +1,36 @@
+{
+ "kind": "equivalent",
+ "target": "CS303",
+ "gold_decision": "none",
+ "record": {
+  "university": "Partner University D",
+  "code": "MAT107",
+  "title": "Principles of Web Development",
+  "ects": 6,
+  "hours": 180,
+  "year_level": 3,
+  "topics": [
+   "basics of deployment",
+   "HTML and CSS",
+   "authentication on the web in practice",
+   "introduction to web frameworks",
+   "advanced client server architecture",
+   "basics of JavaScript",
+   "REST APIs and applications"
+  ],
+  "grade": "D+",
+  "year_taken": 2024
+ },
+ "ru_title": "Веб-разработка",
+ "ru_topics": [
+  "развёртывание приложений",
+  "HTML и CSS",
+  "аутентификация в вебе",
+  "веб-фреймворки",
+  "клиент-серверная архитектура",
+  "JavaScript",
+  "REST API"
+ ],
+ "id": "tc_040",
+ "layout": "russian"
+}

@@ -1,0 +1,36 @@
+{
+ "kind": "partial",
+ "target": "CS302",
+ "gold_decision": "none",
+ "record": {
+  "university": "Partner University D",
+  "code": "MAT391",
+  "title": "Computer Networks",
+  "ects": 5,
+  "hours": 150,
+  "year_level": 3,
+  "topics": [
+   "introduction to random variables and applications",
+   "basics of network security basics",
+   "introduction to IP addressing and routing and applications",
+   "hypothesis testing concepts",
+   "linear regression basics",
+   "introduction to DNS in practice",
+   "introduction to expectation and variance"
+  ],
+  "grade": "2",
+  "year_taken": 2023
+ },
+ "ru_title": "Компьютерные сети",
+ "ru_topics": [
+  "случайные величины",
+  "основы сетевой безопасности",
+  "IP-адресация и маршрутизация",
+  "проверка гипотез",
+  "основы линейной регрессии",
+  "DNS",
+  "математическое ожидание и дисперсия"
+ ],
+ "id": "tc_177",
+ "layout": "english"
+}

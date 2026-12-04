@@ -1,0 +1,38 @@
+{
+ "kind": "equivalent",
+ "target": "CS401",
+ "gold_decision": "full",
+ "record": {
+  "university": "Partner University C",
+  "code": "INF127",
+  "title": "Fundamentals of Artificial Intelligence",
+  "ects": 7,
+  "hours": 210,
+  "year_level": 4,
+  "topics": [
+   "introduction to machine learning basics",
+   "introduction to heuristic search",
+   "intelligent agents in practice",
+   "uninformed search",
+   "constraint satisfaction in practice",
+   "basics of Markov decision processes",
+   "probabilistic reasoning",
+   "propositional logic"
+  ],
+  "grade": "3",
+  "year_taken": 2022
+ },
+ "ru_title": "Искусственный интеллект",
+ "ru_topics": [
+  "основы машинного обучения",
+  "эвристический поиск",
+  "интеллектуальные агенты",
+  "неинформированный поиск",
+  "удовлетворение ограничений",
+  "марковские процессы принятия решений",
+  "вероятностный вывод",
+  "логика высказываний"
+ ],
+ "id": "tc_049",
+ "layout": "russian"
+}

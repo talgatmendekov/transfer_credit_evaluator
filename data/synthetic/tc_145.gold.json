@@ -1,0 +1,36 @@
+{
+ "kind": "equivalent",
+ "target": "MATH202",
+ "gold_decision": "none",
+ "record": {
+  "university": "Partner University A",
+  "code": "CSE196",
+  "title": "Introduction to Probability and Statistics",
+  "ects": 6,
+  "hours": 180,
+  "year_level": 3,
+  "topics": [
+   "central limit theorem",
+   "introduction to distributions and applications",
+   "introduction to expectation and variance concepts",
+   "conditional probability",
+   "introduction to probability axioms and applications",
+   "introduction to random variables",
+   "introduction to linear regression fundamentals in practice"
+  ],
+  "grade": "D",
+  "year_taken": 2022
+ },
+ "ru_title": "Теория вероятностей и статистика",
+ "ru_topics": [
+  "центральная предельная теорема",
+  "распределения",
+  "математическое ожидание и дисперсия",
+  "условная вероятность",
+  "аксиомы вероятности",
+  "случайные величины",
+  "основы линейной регрессии"
+ ],
+ "id": "tc_145",
+ "layout": "russian"
+}

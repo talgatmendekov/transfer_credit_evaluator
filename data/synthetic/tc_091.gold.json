@@ -1,0 +1,36 @@
+{
+ "kind": "partial",
+ "target": "CS201",
+ "gold_decision": "none",
+ "record": {
+  "university": "Partner University A",
+  "code": "INF431",
+  "title": "Algorithms and Applications",
+  "ects": 6,
+  "hours": 180,
+  "year_level": 2,
+  "topics": [
+   "requirements engineering",
+   "basics of project estimation",
+   "basics of version control",
+   "introduction to NP-completeness",
+   "sorting methods and applications",
+   "asymptotic analysis in practice",
+   "advanced agile methods and applications"
+  ],
+  "grade": "B+",
+  "year_taken": 2017
+ },
+ "ru_title": "Алгоритмы",
+ "ru_topics": [
+  "инженерия требований",
+  "оценка проектов",
+  "системы контроля версий",
+  "NP-полнота",
+  "алгоритмы сортировки",
+  "асимптотический анализ",
+  "гибкие методологии"
+ ],
+ "id": "tc_091",
+ "layout": "russian"
+}

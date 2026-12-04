@@ -1,0 +1,34 @@
+{
+ "kind": "equivalent",
+ "target": "CS101",
+ "gold_decision": "elective",
+ "record": {
+  "university": "Partner University C",
+  "code": "CSE336",
+  "title": "Introduction to Introduction to Programming",
+  "ects": 4,
+  "hours": 120,
+  "year_level": 1,
+  "topics": [
+   "advanced debugging",
+   "basics of recursion basics and applications",
+   "loops",
+   "functions",
+   "file input and output in practice",
+   "advanced conditionals concepts"
+  ],
+  "grade": "5",
+  "year_taken": 2024
+ },
+ "ru_title": "Основы программирования",
+ "ru_topics": [
+  "отладка программ",
+  "основы рекурсии",
+  "циклы",
+  "функции",
+  "работа с файлами",
+  "условные операторы"
+ ],
+ "id": "tc_125",
+ "layout": "prose"
+}

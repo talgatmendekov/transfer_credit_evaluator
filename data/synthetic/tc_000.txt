@@ -1,0 +1,17 @@
+University: Partner University A (SYNTHETIC)
+Course: CSE305 — Fundamentals of Machine Learning
+ECTS: 6
+Total hours: 180
+Year of study: 4
+Topics:
+- advanced regularization and applications
+- linear regression
+- clustering
+- basics of model evaluation in practice
+- advanced support vector machines in practice
+- basics of logistic regression and applications
+- neural networks and applications
+
+Transcript entry:
+Grade: 4
+Completed: 2025

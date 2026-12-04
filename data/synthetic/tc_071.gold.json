@@ -1,0 +1,32 @@
+{
+ "kind": "partial",
+ "target": "CS101",
+ "gold_decision": "elective",
+ "record": {
+  "university": "Partner University C",
+  "code": "CSE473",
+  "title": "Introduction to Introduction to Programming",
+  "ects": 5,
+  "hours": 150,
+  "year_level": 2,
+  "topics": [
+   "basics of sorting algorithms",
+   "introduction to file input and output in practice",
+   "introduction to loops and applications",
+   "basics of graph search concepts",
+   "asymptotic analysis"
+  ],
+  "grade": "B+",
+  "year_taken": 2025
+ },
+ "ru_title": "Основы программирования",
+ "ru_topics": [
+  "алгоритмы сортировки",
+  "работа с файлами",
+  "циклы",
+  "поиск в графах",
+  "асимптотический анализ"
+ ],
+ "id": "tc_071",
+ "layout": "prose"
+}

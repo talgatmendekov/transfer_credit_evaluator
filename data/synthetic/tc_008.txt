@@ -1,0 +1,1 @@
+Partner University B (synthetic) offers CMP106, "Introduction to Web Development", a year-2 course worth 3 ECTS (90 hours of work). The course covers logistic regression concepts, REST APIs concepts, regularization, basics of neural networks in practice, basics of support vector machines and responsive design. The student completed it in 2026 with a final grade of A.

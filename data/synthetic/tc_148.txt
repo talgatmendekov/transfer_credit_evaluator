@@ -1,0 +1,15 @@
+Университет: Partner University B (СИНТЕТИЧЕСКИЙ)
+Дисциплина: INF475 — Microeconomics
+Кредиты ECTS: 6
+Трудоёмкость, часов: 180
+Курс: 1
+Темы дисциплины:
+1. welfare economics
+2. basics of consumer theory
+3. introduction to supply and demand
+4. producer theory
+5. market structures
+
+Выписка из зачётной книжки:
+Оценка: A-
+Год окончания: 2025

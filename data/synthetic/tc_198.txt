@@ -1,0 +1,16 @@
+University: Partner University B (SYNTHETIC)
+Course: MAT454 — Graphic Design
+ECTS: 4
+Total hours: 120
+Year of study: 3
+Topics:
+- branding
+- advanced vector graphics in practice
+- basics of typography in practice
+- advanced color theory
+- advanced layout and composition concepts
+- advanced portfolio
+
+Transcript entry:
+Grade: D
+Completed: 2017

@@ -1,0 +1,38 @@
+{
+ "kind": "equivalent",
+ "target": "CS302",
+ "gold_decision": "elective",
+ "record": {
+  "university": "Partner University C",
+  "code": "CMP267",
+  "title": "Computer Networks I",
+  "ects": 3,
+  "hours": 90,
+  "year_level": 3,
+  "topics": [
+   "IP addressing and routing in practice",
+   "socket programming concepts",
+   "introduction to TCP and UDP",
+   "advanced HTTP and web protocols in practice",
+   "basics of network security fundamentals",
+   "wireless networks",
+   "DNS",
+   "advanced network layers model in practice"
+  ],
+  "grade": "A",
+  "year_taken": 2023
+ },
+ "ru_title": "Компьютерные сети",
+ "ru_topics": [
+  "IP-адресация и маршрутизация",
+  "программирование сокетов",
+  "TCP и UDP",
+  "HTTP и веб-протоколы",
+  "основы сетевой безопасности",
+  "беспроводные сети",
+  "DNS",
+  "модель сетевых уровней"
+ ],
+ "id": "tc_156",
+ "layout": "english"
+}

@@ -1,0 +1,36 @@
+{
+ "kind": "partial",
+ "target": "MATH201",
+ "gold_decision": "elective",
+ "record": {
+  "university": "Partner University C",
+  "code": "CMP182",
+  "title": "Fundamentals of Linear Algebra",
+  "ects": 6,
+  "hours": 180,
+  "year_level": 2,
+  "topics": [
+   "vector spaces and applications",
+   "agile methods",
+   "advanced project estimation and applications",
+   "introduction to orthogonality and applications",
+   "requirements engineering",
+   "introduction to singular value decomposition",
+   "basics of systems of linear equations"
+  ],
+  "grade": "B",
+  "year_taken": 2026
+ },
+ "ru_title": "Линейная алгебра",
+ "ru_topics": [
+  "векторные пространства",
+  "гибкие методологии",
+  "оценка проектов",
+  "ортогональность",
+  "инженерия требований",
+  "сингулярное разложение",
+  "системы линейных уравнений"
+ ],
+ "id": "tc_053",
+ "layout": "prose"
+}

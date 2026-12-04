@@ -1,0 +1,36 @@
+{
+ "kind": "partial",
+ "target": "CS102",
+ "gold_decision": "elective",
+ "record": {
+  "university": "Partner University B",
+  "code": "CSE169",
+  "title": "Data Structures",
+  "ects": 6,
+  "hours": 180,
+  "year_level": 1,
+  "topics": [
+   "basics of network security basics in practice",
+   "introduction to HTTP and web protocols",
+   "heaps and priority queues in practice",
+   "advanced IP addressing and routing and applications",
+   "advanced network layers model",
+   "introduction to hash tables concepts",
+   "advanced complexity analysis in practice"
+  ],
+  "grade": "A-",
+  "year_taken": 2025
+ },
+ "ru_title": "Структуры данных",
+ "ru_topics": [
+  "основы сетевой безопасности",
+  "HTTP и веб-протоколы",
+  "кучи и очереди с приоритетом",
+  "IP-адресация и маршрутизация",
+  "модель сетевых уровней",
+  "хеш-таблицы",
+  "анализ сложности"
+ ],
+ "id": "tc_098",
+ "layout": "prose"
+}

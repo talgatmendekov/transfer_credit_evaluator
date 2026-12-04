@@ -1,0 +1,36 @@
+{
+ "kind": "equivalent",
+ "target": "CS402",
+ "gold_decision": "none",
+ "record": {
+  "university": "Partner University C",
+  "code": "MAT378",
+  "title": "Machine Learning I",
+  "ects": 5,
+  "hours": 150,
+  "year_level": 4,
+  "topics": [
+   "introduction to regularization",
+   "decision trees and applications",
+   "support vector machines and applications",
+   "neural networks",
+   "introduction to model evaluation",
+   "clustering concepts",
+   "advanced linear regression concepts"
+  ],
+  "grade": "D",
+  "year_taken": 2025
+ },
+ "ru_title": "Машинное обучение",
+ "ru_topics": [
+  "регуляризация",
+  "деревья решений",
+  "метод опорных векторов",
+  "нейронные сети",
+  "оценка моделей",
+  "кластеризация",
+  "линейная регрессия"
+ ],
+ "id": "tc_104",
+ "layout": "prose"
+}

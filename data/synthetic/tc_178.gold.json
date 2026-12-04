@@ -1,0 +1,34 @@
+{
+ "kind": "partial",
+ "target": "MATH201",
+ "gold_decision": "elective",
+ "record": {
+  "university": "Partner University C",
+  "code": "CMP453",
+  "title": "Principles of Linear Algebra",
+  "ects": 5,
+  "hours": 150,
+  "year_level": 2,
+  "topics": [
+   "client server architecture",
+   "advanced eigenvalues and eigenvectors concepts",
+   "REST APIs in practice",
+   "basics of vector spaces",
+   "systems of linear equations",
+   "advanced JavaScript concepts"
+  ],
+  "grade": "C+",
+  "year_taken": 2022
+ },
+ "ru_title": "Линейная алгебра",
+ "ru_topics": [
+  "клиент-серверная архитектура",
+  "собственные значения и векторы",
+  "REST API",
+  "векторные пространства",
+  "системы линейных уравнений",
+  "JavaScript"
+ ],
+ "id": "tc_178",
+ "layout": "russian"
+}

@@ -1,0 +1,38 @@
+{
+ "kind": "equivalent",
+ "target": "CS202",
+ "gold_decision": "elective",
+ "record": {
+  "university": "Partner University D",
+  "code": "CMP318",
+  "title": "Principles of Databases",
+  "ects": 4,
+  "hours": 120,
+  "year_level": 2,
+  "topics": [
+   "normalization",
+   "introduction to indexing",
+   "introduction to SQL queries in practice",
+   "relational model",
+   "NoSQL databases",
+   "advanced transactions concepts",
+   "introduction to query optimization",
+   "basics of entity relationship modelling and applications"
+  ],
+  "grade": "3",
+  "year_taken": 2026
+ },
+ "ru_title": "Базы данных",
+ "ru_topics": [
+  "нормализация",
+  "индексирование",
+  "SQL-запросы",
+  "реляционная модель",
+  "NoSQL базы данных",
+  "транзакции",
+  "оптимизация запросов",
+  "ER-моделирование"
+ ],
+ "id": "tc_201",
+ "layout": "english"
+}

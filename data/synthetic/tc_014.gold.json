@@ -1,0 +1,27 @@
+{
+ "kind": "unrelated",
+ "target": null,
+ "gold_decision": "none",
+ "record": {
+  "university": "Partner University B",
+  "code": "INF178",
+  "title": "Graphic Design",
+  "ects": 6,
+  "hours": 180,
+  "year_level": 1,
+  "topics": [
+   "color theory",
+   "portfolio and applications",
+   "introduction to vector graphics concepts",
+   "typography in practice",
+   "layout and composition",
+   "branding"
+  ],
+  "grade": "B-",
+  "year_taken": 2025
+ },
+ "ru_title": null,
+ "ru_topics": null,
+ "id": "tc_014",
+ "layout": "prose"
+}

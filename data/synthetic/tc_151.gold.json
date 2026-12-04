@@ -1,0 +1,36 @@
+{
+ "kind": "equivalent",
+ "target": "CS101",
+ "gold_decision": "full",
+ "record": {
+  "university": "Partner University B",
+  "code": "CSE342",
+  "title": "Introduction to Programming",
+  "ects": 6,
+  "hours": 180,
+  "year_level": 1,
+  "topics": [
+   "loops concepts",
+   "advanced debugging concepts",
+   "variables and data types in practice",
+   "file input and output concepts",
+   "advanced arrays and lists",
+   "introduction to recursion basics concepts",
+   "conditionals"
+  ],
+  "grade": "B+",
+  "year_taken": 2023
+ },
+ "ru_title": "Основы программирования",
+ "ru_topics": [
+  "циклы",
+  "отладка программ",
+  "переменные и типы данных",
+  "работа с файлами",
+  "массивы и списки",
+  "основы рекурсии",
+  "условные операторы"
+ ],
+ "id": "tc_151",
+ "layout": "russian"
+}

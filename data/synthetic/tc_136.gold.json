@@ -1,0 +1,27 @@
+{
+ "kind": "unrelated",
+ "target": null,
+ "gold_decision": "none",
+ "record": {
+  "university": "Partner University B",
+  "code": "INF262",
+  "title": "Microeconomics",
+  "ects": 6,
+  "hours": 180,
+  "year_level": 1,
+  "topics": [
+   "basics of welfare economics",
+   "advanced market structures",
+   "supply and demand in practice",
+   "producer theory",
+   "game theory basics concepts",
+   "consumer theory"
+  ],
+  "grade": "C+",
+  "year_taken": 2024
+ },
+ "ru_title": null,
+ "ru_topics": null,
+ "id": "tc_136",
+ "layout": "russian"
+}

@@ -1,0 +1,26 @@
+{
+ "kind": "unrelated",
+ "target": null,
+ "gold_decision": "none",
+ "record": {
+  "university": "Partner University C",
+  "code": "CSE415",
+  "title": "World History",
+  "ects": 4,
+  "hours": 120,
+  "year_level": 2,
+  "topics": [
+   "introduction to world wars",
+   "advanced ancient civilizations concepts",
+   "the middle ages and applications",
+   "basics of industrial revolution concepts",
+   "advanced cold war in practice"
+  ],
+  "grade": "B",
+  "year_taken": 2025
+ },
+ "ru_title": null,
+ "ru_topics": null,
+ "id": "tc_228",
+ "layout": "english"
+}

@@ -1,0 +1,36 @@
+{
+ "kind": "equivalent",
+ "target": "CS303",
+ "gold_decision": "none",
+ "record": {
+  "university": "Partner University B",
+  "code": "INF454",
+  "title": "Web Development",
+  "ects": 5,
+  "hours": 150,
+  "year_level": 4,
+  "topics": [
+   "web frameworks",
+   "client server architecture",
+   "introduction to responsive design",
+   "basics of authentication on the web",
+   "introduction to deployment and applications",
+   "JavaScript in practice",
+   "introduction to REST APIs in practice"
+  ],
+  "grade": "2",
+  "year_taken": 2019
+ },
+ "ru_title": "Веб-разработка",
+ "ru_topics": [
+  "веб-фреймворки",
+  "клиент-серверная архитектура",
+  "адаптивный дизайн",
+  "аутентификация в вебе",
+  "развёртывание приложений",
+  "JavaScript",
+  "REST API"
+ ],
+ "id": "tc_024",
+ "layout": "english"
+}

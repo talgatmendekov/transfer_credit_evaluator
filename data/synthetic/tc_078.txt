@@ -1,0 +1,17 @@
+University: Partner University B (SYNTHETIC)
+Course: INF202 — Computer Security
+ECTS: 3
+Total hours: 90
+Year of study: 4
+Topics:
+- basics of security policies in practice
+- access control concepts
+- advanced cryptography fundamentals
+- basics of network attacks
+- basics of secure coding concepts
+- basics of authentication
+- introduction to malware
+
+Transcript entry:
+Grade: 4
+Completed: 2017

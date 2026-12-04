@@ -1,0 +1,34 @@
+{
+ "kind": "partial",
+ "target": "CS302",
+ "gold_decision": "elective",
+ "record": {
+  "university": "Partner University A",
+  "code": "CMP140",
+  "title": "Introduction to Computer Networks",
+  "ects": 5,
+  "hours": 150,
+  "year_level": 4,
+  "topics": [
+   "basics of shortest paths",
+   "asymptotic analysis in practice",
+   "advanced NP-completeness and applications",
+   "introduction to network layers model",
+   "DNS",
+   "greedy algorithms"
+  ],
+  "grade": "A-",
+  "year_taken": 2023
+ },
+ "ru_title": "Компьютерные сети",
+ "ru_topics": [
+  "кратчайшие пути",
+  "асимптотический анализ",
+  "NP-полнота",
+  "модель сетевых уровней",
+  "DNS",
+  "жадные алгоритмы"
+ ],
+ "id": "tc_211",
+ "layout": "russian"
+}

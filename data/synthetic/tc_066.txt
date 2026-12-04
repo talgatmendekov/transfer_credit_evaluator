@@ -1,0 +1,18 @@
+University: Partner University C (SYNTHETIC)
+Course: MAT103 — Machine Learning
+ECTS: 5
+Total hours: 150
+Year of study: 3
+Topics:
+- advanced neural networks
+- model evaluation and applications
+- clustering in practice
+- introduction to linear regression concepts
+- basics of decision trees and applications
+- regularization
+- support vector machines in practice
+- introduction to logistic regression and applications
+
+Transcript entry:
+Grade: 2
+Completed: 2017

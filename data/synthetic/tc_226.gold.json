@@ -1,0 +1,26 @@
+{
+ "kind": "unrelated",
+ "target": null,
+ "gold_decision": "none",
+ "record": {
+  "university": "Partner University C",
+  "code": "CMP357",
+  "title": "Microeconomics",
+  "ects": 6,
+  "hours": 180,
+  "year_level": 2,
+  "topics": [
+   "basics of supply and demand",
+   "welfare economics concepts",
+   "advanced producer theory",
+   "game theory basics",
+   "consumer theory in practice"
+  ],
+  "grade": "D",
+  "year_taken": 2026
+ },
+ "ru_title": null,
+ "ru_topics": null,
+ "id": "tc_226",
+ "layout": "russian"
+}

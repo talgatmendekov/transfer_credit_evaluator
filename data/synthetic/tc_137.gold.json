@@ -1,0 +1,27 @@
+{
+ "kind": "unrelated",
+ "target": null,
+ "gold_decision": "none",
+ "record": {
+  "university": "Partner University C",
+  "code": "CSE119",
+  "title": "Academic Writing",
+  "ects": 4,
+  "hours": 120,
+  "year_level": 2,
+  "topics": [
+   "introduction to essay structure",
+   "advanced paraphrasing",
+   "peer review concepts",
+   "research papers",
+   "basics of citation styles",
+   "introduction to argumentation and applications"
+  ],
+  "grade": "B-",
+  "year_taken": 2025
+ },
+ "ru_title": null,
+ "ru_topics": null,
+ "id": "tc_137",
+ "layout": "prose"
+}

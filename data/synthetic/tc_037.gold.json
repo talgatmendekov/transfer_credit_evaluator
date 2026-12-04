@@ -1,0 +1,27 @@
+{
+ "kind": "unrelated",
+ "target": null,
+ "gold_decision": "none",
+ "record": {
+  "university": "Partner University C",
+  "code": "MAT281",
+  "title": "Microeconomics",
+  "ects": 6,
+  "hours": 180,
+  "year_level": 1,
+  "topics": [
+   "introduction to supply and demand",
+   "producer theory and applications",
+   "advanced game theory basics",
+   "advanced welfare economics concepts",
+   "consumer theory",
+   "basics of market structures and applications"
+  ],
+  "grade": "B-",
+  "year_taken": 2022
+ },
+ "ru_title": null,
+ "ru_topics": null,
+ "id": "tc_037",
+ "layout": "russian"
+}

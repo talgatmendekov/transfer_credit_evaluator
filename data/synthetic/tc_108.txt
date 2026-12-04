@@ -1,0 +1,16 @@
+University: Partner University B (SYNTHETIC)
+Course: CSE283 — Fundamentals of Calculus I
+ECTS: 5
+Total hours: 150
+Year of study: 1
+Topics:
+- introduction to limits
+- advanced propositional logic
+- constraint satisfaction
+- probabilistic reasoning in practice
+- sequences and series in practice
+- applications of derivatives
+
+Transcript entry:
+Grade: D
+Completed: 2025

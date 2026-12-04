@@ -1,0 +1,34 @@
+{
+ "kind": "equivalent",
+ "target": "CS402",
+ "gold_decision": "none",
+ "record": {
+  "university": "Partner University D",
+  "code": "INF296",
+  "title": "Fundamentals of Machine Learning",
+  "ects": 5,
+  "hours": 150,
+  "year_level": 3,
+  "topics": [
+   "introduction to linear regression and applications",
+   "basics of logistic regression and applications",
+   "neural networks",
+   "decision trees in practice",
+   "advanced support vector machines",
+   "introduction to clustering in practice"
+  ],
+  "grade": "B",
+  "year_taken": 2019
+ },
+ "ru_title": "Машинное обучение",
+ "ru_topics": [
+  "линейная регрессия",
+  "логистическая регрессия",
+  "нейронные сети",
+  "деревья решений",
+  "метод опорных векторов",
+  "кластеризация"
+ ],
+ "id": "tc_102",
+ "layout": "english"
+}

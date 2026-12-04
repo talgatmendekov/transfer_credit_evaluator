@@ -1,0 +1,16 @@
+University: Partner University D (SYNTHETIC)
+Course: CMP390 — Introduction to Databases
+ECTS: 4
+Total hours: 120
+Year of study: 2
+Topics:
+- entity relationship modelling concepts
+- introduction to NoSQL databases
+- query optimization concepts
+- advanced indexing concepts
+- normalization
+- basics of relational model
+
+Transcript entry:
+Grade: F
+Completed: 2026

@@ -1,0 +1,38 @@
+{
+ "kind": "equivalent",
+ "target": "CS301",
+ "gold_decision": "full",
+ "record": {
+  "university": "Partner University B",
+  "code": "INF184",
+  "title": "Principles of Operating Systems",
+  "ects": 7,
+  "hours": 210,
+  "year_level": 4,
+  "topics": [
+   "introduction to processes and threads",
+   "input output systems",
+   "basics of virtual memory",
+   "basics of synchronization in practice",
+   "file systems concepts",
+   "introduction to deadlocks in practice",
+   "CPU scheduling",
+   "introduction to memory handling and applications"
+  ],
+  "grade": "3",
+  "year_taken": 2024
+ },
+ "ru_title": "Операционные системы",
+ "ru_topics": [
+  "процессы и потоки",
+  "системы ввода-вывода",
+  "виртуальная память",
+  "синхронизация",
+  "файловые системы",
+  "взаимоблокировки",
+  "планирование процессора",
+  "управление памятью"
+ ],
+ "id": "tc_121",
+ "layout": "russian"
+}

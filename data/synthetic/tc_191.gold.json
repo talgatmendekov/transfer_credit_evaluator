@@ -1,0 +1,34 @@
+{
+ "kind": "partial",
+ "target": "CS301",
+ "gold_decision": "none",
+ "record": {
+  "university": "Partner University C",
+  "code": "CMP345",
+  "title": "Operating Systems and Applications",
+  "ects": 5,
+  "hours": 150,
+  "year_level": 2,
+  "topics": [
+   "file systems and applications",
+   "memory handling",
+   "introduction to CPU scheduling and applications",
+   "introduction to balanced trees and applications",
+   "introduction to hash tables concepts",
+   "stacks and queues concepts"
+  ],
+  "grade": "D+",
+  "year_taken": 2026
+ },
+ "ru_title": "Операционные системы",
+ "ru_topics": [
+  "файловые системы",
+  "управление памятью",
+  "планирование процессора",
+  "сбалансированные деревья",
+  "хеш-таблицы",
+  "стеки и очереди"
+ ],
+ "id": "tc_191",
+ "layout": "prose"
+}

@@ -1,0 +1,36 @@
+{
+ "kind": "equivalent",
+ "target": "CS101",
+ "gold_decision": "none",
+ "record": {
+  "university": "Partner University C",
+  "code": "CSE320",
+  "title": "Introduction to Programming",
+  "ects": 3,
+  "hours": 90,
+  "year_level": 1,
+  "topics": [
+   "advanced conditionals in practice",
+   "arrays and lists",
+   "basics of debugging and applications",
+   "introduction to file input and output",
+   "recursion basics",
+   "variables and data types",
+   "introduction to functions in practice"
+  ],
+  "grade": "C",
+  "year_taken": 2019
+ },
+ "ru_title": "Основы программирования",
+ "ru_topics": [
+  "условные операторы",
+  "массивы и списки",
+  "отладка программ",
+  "работа с файлами",
+  "основы рекурсии",
+  "переменные и типы данных",
+  "функции"
+ ],
+ "id": "tc_109",
+ "layout": "russian"
+}

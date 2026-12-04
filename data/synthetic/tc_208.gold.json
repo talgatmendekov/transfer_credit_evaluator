@@ -1,0 +1,36 @@
+{
+ "kind": "equivalent",
+ "target": "CS302",
+ "gold_decision": "full",
+ "record": {
+  "university": "Partner University C",
+  "code": "CMP452",
+  "title": "Computer Networks and Applications",
+  "ects": 5,
+  "hours": 150,
+  "year_level": 3,
+  "topics": [
+   "basics of wireless networks",
+   "advanced HTTP and web protocols",
+   "introduction to socket coding",
+   "basics of network layers model",
+   "DNS in practice",
+   "introduction to network security fundamentals concepts",
+   "TCP and UDP"
+  ],
+  "grade": "C+",
+  "year_taken": 2026
+ },
+ "ru_title": "Компьютерные сети",
+ "ru_topics": [
+  "беспроводные сети",
+  "HTTP и веб-протоколы",
+  "программирование сокетов",
+  "модель сетевых уровней",
+  "DNS",
+  "основы сетевой безопасности",
+  "TCP и UDP"
+ ],
+ "id": "tc_208",
+ "layout": "russian"
+}

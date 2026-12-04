@@ -1,0 +1,34 @@
+{
+ "kind": "equivalent",
+ "target": "CS201",
+ "gold_decision": "none",
+ "record": {
+  "university": "Partner University B",
+  "code": "MAT153",
+  "title": "Introduction to Algorithms",
+  "ects": 5,
+  "hours": 150,
+  "year_level": 3,
+  "topics": [
+   "basics of divide and conquer and applications",
+   "sorting algorithms in practice",
+   "basics of dynamic programming concepts",
+   "NP-completeness",
+   "greedy algorithms",
+   "graph search"
+  ],
+  "grade": "F",
+  "year_taken": 2017
+ },
+ "ru_title": "Алгоритмы",
+ "ru_topics": [
+  "разделяй и властвуй",
+  "алгоритмы сортировки",
+  "динамическое программирование",
+  "NP-полнота",
+  "жадные алгоритмы",
+  "поиск в графах"
+ ],
+ "id": "tc_095",
+ "layout": "prose"
+}

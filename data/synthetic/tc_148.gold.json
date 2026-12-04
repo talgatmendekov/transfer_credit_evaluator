@@ -1,0 +1,26 @@
+{
+ "kind": "unrelated",
+ "target": null,
+ "gold_decision": "none",
+ "record": {
+  "university": "Partner University B",
+  "code": "INF475",
+  "title": "Microeconomics",
+  "ects": 6,
+  "hours": 180,
+  "year_level": 1,
+  "topics": [
+   "welfare economics",
+   "basics of consumer theory",
+   "introduction to supply and demand",
+   "producer theory",
+   "market structures"
+  ],
+  "grade": "A-",
+  "year_taken": 2025
+ },
+ "ru_title": null,
+ "ru_topics": null,
+ "id": "tc_148",
+ "layout": "russian"
+}

@@ -1,0 +1,1 @@
+Partner University B (synthetic) offers INF221, "Principles of Computer Security", a year-4 course worth 3 ECTS (90 hours of work). The course covers web application security and applications, SQL queries in practice, advanced secure coding in practice, relational model and introduction to query optimization. The student completed it in 2019 with a final grade of B+.

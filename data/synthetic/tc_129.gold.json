@@ -1,0 +1,34 @@
+{
+ "kind": "partial",
+ "target": "CS102",
+ "gold_decision": "elective",
+ "record": {
+  "university": "Partner University C",
+  "code": "CSE349",
+  "title": "Data Structures and Applications",
+  "ects": 5,
+  "hours": 150,
+  "year_level": 1,
+  "topics": [
+   "basics of heaps and priority queues and applications",
+   "divide and conquer and applications",
+   "shortest paths and applications",
+   "introduction to greedy algorithms in practice",
+   "graphs representation in practice",
+   "advanced binary search trees concepts"
+  ],
+  "grade": "5",
+  "year_taken": 2025
+ },
+ "ru_title": "Структуры данных",
+ "ru_topics": [
+  "кучи и очереди с приоритетом",
+  "разделяй и властвуй",
+  "кратчайшие пути",
+  "жадные алгоритмы",
+  "представление графов",
+  "двоичные деревья поиска"
+ ],
+ "id": "tc_129",
+ "layout": "english"
+}

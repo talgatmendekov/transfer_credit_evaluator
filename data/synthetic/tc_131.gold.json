@@ -1,0 +1,36 @@
+{
+ "kind": "equivalent",
+ "target": "CS401",
+ "gold_decision": "full",
+ "record": {
+  "university": "Partner University A",
+  "code": "INF328",
+  "title": "Introduction to Artificial Intelligence",
+  "ects": 7,
+  "hours": 210,
+  "year_level": 4,
+  "topics": [
+   "advanced intelligent agents",
+   "Markov decision processes",
+   "constraint satisfaction",
+   "machine learning basics concepts",
+   "uninformed search concepts",
+   "probabilistic reasoning",
+   "propositional logic concepts"
+  ],
+  "grade": "B+",
+  "year_taken": 2025
+ },
+ "ru_title": "Искусственный интеллект",
+ "ru_topics": [
+  "интеллектуальные агенты",
+  "марковские процессы принятия решений",
+  "удовлетворение ограничений",
+  "основы машинного обучения",
+  "неинформированный поиск",
+  "вероятностный вывод",
+  "логика высказываний"
+ ],
+ "id": "tc_131",
+ "layout": "prose"
+}

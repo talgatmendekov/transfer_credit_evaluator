@@ -1,0 +1,17 @@
+University: Partner University B (SYNTHETIC)
+Course: MAT342 — Calculus I and Applications
+ECTS: 6
+Total hours: 180
+Year of study: 1
+Topics:
+- applications of integrals concepts
+- techniques of integration in practice
+- applications of derivatives in practice
+- continuity
+- integrals
+- introduction to sequences and series concepts
+- advanced derivatives
+
+Transcript entry:
+Grade: B
+Completed: 2022

@@ -1,0 +1,36 @@
+{
+ "kind": "equivalent",
+ "target": "CS402",
+ "gold_decision": "none",
+ "record": {
+  "university": "Partner University C",
+  "code": "CMP468",
+  "title": "Machine Learning",
+  "ects": 5,
+  "hours": 150,
+  "year_level": 4,
+  "topics": [
+   "introduction to support vector machines",
+   "advanced logistic regression in practice",
+   "neural networks",
+   "linear regression and applications",
+   "decision trees",
+   "basics of model evaluation in practice",
+   "clustering in practice"
+  ],
+  "grade": "F",
+  "year_taken": 2025
+ },
+ "ru_title": "Машинное обучение",
+ "ru_topics": [
+  "метод опорных векторов",
+  "логистическая регрессия",
+  "нейронные сети",
+  "линейная регрессия",
+  "деревья решений",
+  "оценка моделей",
+  "кластеризация"
+ ],
+ "id": "tc_182",
+ "layout": "prose"
+}

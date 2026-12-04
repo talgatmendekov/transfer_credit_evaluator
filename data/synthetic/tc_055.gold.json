@@ -1,0 +1,38 @@
+{
+ "kind": "equivalent",
+ "target": "CS101",
+ "gold_decision": "full",
+ "record": {
+  "university": "Partner University C",
+  "code": "MAT427",
+  "title": "Introduction to Programming I",
+  "ects": 5,
+  "hours": 150,
+  "year_level": 1,
+  "topics": [
+   "advanced recursion basics",
+   "advanced functions",
+   "debugging in practice",
+   "basics of file input and output",
+   "variables and data types in practice",
+   "arrays and lists and applications",
+   "loops and applications",
+   "introduction to conditionals concepts"
+  ],
+  "grade": "5",
+  "year_taken": 2026
+ },
+ "ru_title": "Основы программирования",
+ "ru_topics": [
+  "основы рекурсии",
+  "функции",
+  "отладка программ",
+  "работа с файлами",
+  "переменные и типы данных",
+  "массивы и списки",
+  "циклы",
+  "условные операторы"
+ ],
+ "id": "tc_055",
+ "layout": "russian"
+}

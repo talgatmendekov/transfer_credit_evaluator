@@ -1,0 +1,36 @@
+{
+ "kind": "partial",
+ "target": "CS301",
+ "gold_decision": "elective",
+ "record": {
+  "university": "Partner University C",
+  "code": "INF261",
+  "title": "Introduction to Operating Systems",
+  "ects": 6,
+  "hours": 180,
+  "year_level": 2,
+  "topics": [
+   "basics of CPU scheduling and applications",
+   "advanced uninformed search",
+   "basics of file systems in practice",
+   "advanced constraint satisfaction",
+   "basics of heuristic search",
+   "synchronization",
+   "intelligent agents in practice"
+  ],
+  "grade": "A",
+  "year_taken": 2024
+ },
+ "ru_title": "Операционные системы",
+ "ru_topics": [
+  "планирование процессора",
+  "неинформированный поиск",
+  "файловые системы",
+  "удовлетворение ограничений",
+  "эвристический поиск",
+  "синхронизация",
+  "интеллектуальные агенты"
+ ],
+ "id": "tc_216",
+ "layout": "english"
+}

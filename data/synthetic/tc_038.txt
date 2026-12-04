@@ -1,0 +1,1 @@
+Partner University C (synthetic) offers CSE175, "Data Structures and Applications", a year-1 course worth 6 ECTS (180 hours of work). The course covers basics of heaps and priority queues, basics of graphs representation, complexity analysis, balanced trees, stacks and queues concepts and linked lists in practice. The student completed it in 2019 with a final grade of C+.

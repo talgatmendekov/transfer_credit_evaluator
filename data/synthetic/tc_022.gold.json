@@ -1,0 +1,38 @@
+{
+ "kind": "partial",
+ "target": "CS402",
+ "gold_decision": "elective",
+ "record": {
+  "university": "Partner University D",
+  "code": "MAT116",
+  "title": "Machine Learning and Applications",
+  "ects": 5,
+  "hours": 150,
+  "year_level": 4,
+  "topics": [
+   "query optimization",
+   "introduction to NoSQL databases",
+   "support vector machines",
+   "introduction to logistic regression and applications",
+   "indexing",
+   "linear regression",
+   "advanced entity relationship modelling",
+   "advanced model evaluation concepts"
+  ],
+  "grade": "A",
+  "year_taken": 2026
+ },
+ "ru_title": "Машинное обучение",
+ "ru_topics": [
+  "оптимизация запросов",
+  "NoSQL базы данных",
+  "метод опорных векторов",
+  "логистическая регрессия",
+  "индексирование",
+  "линейная регрессия",
+  "ER-моделирование",
+  "оценка моделей"
+ ],
+ "id": "tc_022",
+ "layout": "russian"
+}

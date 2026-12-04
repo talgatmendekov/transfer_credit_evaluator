@@ -1,0 +1,39 @@
+# Transfer-credit policy as rules.  !!! PLACEHOLDER thresholds and clause numbers:
+# confirm every TODO with the Registrar / the official transfer regulation.
+
+min_grade_points: 2.0          # grade C or better (TODO)
+max_years_since: 5             # course taken within 5 years (TODO)
+grade_points: {A: 4.0, A-: 3.67, B+: 3.33, B: 3.0, B-: 2.67, C+: 2.33, C: 2.0, C-: 1.67, D+: 1.33, D: 1.0, F: 0.0, FX: 0.0,
+               "5": 4.0, "4": 3.0, "3": 2.0, "2": 0.0}   # also the 5-point Russian/Kyrgyz scale
+
+rules:
+  - id: T1
+    head: grade_ok
+    body: ["grade_points >= min_grade_points"]
+    source: "Transfer Regulation §T.1 — grade C (or 3 on the 5-point scale) or better (TODO)"
+  - id: T2
+    head: recent
+    body: ["years_since <= max_years_since"]
+    source: "Transfer Regulation §T.2 — taken within the last 5 years (TODO)"
+  - id: T3
+    head: content_equivalent
+    body: ["match_probability >= 0.75", "topic_coverage >= 0.6"]
+    source: "Transfer Regulation §T.3 — content substantially equivalent (TODO)"
+  - id: T4
+    head: workload_equivalent
+    body: ["credit_ratio >= 0.8"]
+    source: "Transfer Regulation §T.4 — at least 80% of our ECTS / contact hours (TODO)"
+  - id: T5
+    head: full_credit
+    body: [grade_ok, recent, content_equivalent, workload_equivalent]
+    source: "Transfer Regulation §T.5 — credit the matched Ala-Too course in full (TODO)"
+  - id: T6
+    head: content_related
+    body: ["match_probability >= 0.15"]
+    source: "Transfer Regulation §T.6 — related content; threshold tuned on dev data (TODO)"
+  - id: T7
+    head: elective_credit
+    body: [grade_ok, recent, content_related, "not full_credit"]
+    source: "Transfer Regulation §T.6 — credit as a free elective, not as the matched course (TODO)"
+
+goals: [full_credit, elective_credit]

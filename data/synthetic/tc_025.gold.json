@@ -1,0 +1,26 @@
+{
+ "kind": "unrelated",
+ "target": null,
+ "gold_decision": "none",
+ "record": {
+  "university": "Partner University C",
+  "code": "CSE402",
+  "title": "Microeconomics",
+  "ects": 5,
+  "hours": 150,
+  "year_level": 2,
+  "topics": [
+   "supply and demand in practice",
+   "introduction to consumer theory concepts",
+   "basics of game theory basics concepts",
+   "introduction to producer theory",
+   "welfare economics and applications"
+  ],
+  "grade": "B-",
+  "year_taken": 2022
+ },
+ "ru_title": null,
+ "ru_topics": null,
+ "id": "tc_025",
+ "layout": "russian"
+}

@@ -1,0 +1,34 @@
+{
+ "kind": "partial",
+ "target": "CS401",
+ "gold_decision": "elective",
+ "record": {
+  "university": "Partner University B",
+  "code": "MAT246",
+  "title": "Fundamentals of Artificial Intelligence",
+  "ects": 3,
+  "hours": 90,
+  "year_level": 4,
+  "topics": [
+   "introduction to heuristic search",
+   "advanced file systems and applications",
+   "CPU scheduling",
+   "basics of input output systems",
+   "synchronization",
+   "uninformed search concepts"
+  ],
+  "grade": "B",
+  "year_taken": 2025
+ },
+ "ru_title": "Искусственный интеллект",
+ "ru_topics": [
+  "эвристический поиск",
+  "файловые системы",
+  "планирование процессора",
+  "системы ввода-вывода",
+  "синхронизация",
+  "неинформированный поиск"
+ ],
+ "id": "tc_052",
+ "layout": "russian"
+}

@@ -1,0 +1,18 @@
+University: Partner University B (SYNTHETIC)
+Course: CMP354 — Principles of Web Development
+ECTS: 6
+Total hours: 180
+Year of study: 2
+Topics:
+- advanced responsive design
+- authentication on the web
+- basics of web frameworks and applications
+- REST APIs
+- advanced client server architecture
+- deployment in practice
+- advanced JavaScript in practice
+- HTML and CSS concepts
+
+Transcript entry:
+Grade: B+
+Completed: 2025

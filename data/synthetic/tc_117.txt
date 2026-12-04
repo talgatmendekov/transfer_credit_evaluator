@@ -1,0 +1,17 @@
+University: Partner University B (SYNTHETIC)
+Course: CSE260 — Machine Learning
+ECTS: 7
+Total hours: 210
+Year of study: 4
+Topics:
+- basics of decision trees and applications
+- support vector machines in practice
+- basics of regularization and applications
+- model evaluation in practice
+- logistic regression
+- neural networks
+- advanced clustering
+
+Transcript entry:
+Grade: A
+Completed: 2026

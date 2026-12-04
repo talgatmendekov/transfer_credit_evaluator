@@ -1,0 +1,36 @@
+{
+ "kind": "partial",
+ "target": "CS303",
+ "gold_decision": "elective",
+ "record": {
+  "university": "Partner University C",
+  "code": "MAT214",
+  "title": "Fundamentals of Web Development",
+  "ects": 4,
+  "hours": 120,
+  "year_level": 3,
+  "topics": [
+   "HTML and CSS",
+   "singular value decomposition and applications",
+   "JavaScript",
+   "linear transformations concepts",
+   "eigenvalues and eigenvectors in practice",
+   "basics of determinants concepts",
+   "client server architecture in practice"
+  ],
+  "grade": "4",
+  "year_taken": 2025
+ },
+ "ru_title": "Веб-разработка",
+ "ru_topics": [
+  "HTML и CSS",
+  "сингулярное разложение",
+  "JavaScript",
+  "линейные преобразования",
+  "собственные значения и векторы",
+  "определители",
+  "клиент-серверная архитектура"
+ ],
+ "id": "tc_045",
+ "layout": "english"
+}

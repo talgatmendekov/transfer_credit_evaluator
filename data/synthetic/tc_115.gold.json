@@ -1,0 +1,34 @@
+{
+ "kind": "partial",
+ "target": "MATH202",
+ "gold_decision": "elective",
+ "record": {
+  "university": "Partner University B",
+  "code": "CMP335",
+  "title": "Probability and Statistics I",
+  "ects": 3,
+  "hours": 90,
+  "year_level": 3,
+  "topics": [
+   "conditional probability in practice",
+   "basics of neural networks and applications",
+   "expectation and variance in practice",
+   "decision trees",
+   "hypothesis testing and applications",
+   "clustering concepts"
+  ],
+  "grade": "4",
+  "year_taken": 2026
+ },
+ "ru_title": "Теория вероятностей и статистика",
+ "ru_topics": [
+  "условная вероятность",
+  "нейронные сети",
+  "математическое ожидание и дисперсия",
+  "деревья решений",
+  "проверка гипотез",
+  "кластеризация"
+ ],
+ "id": "tc_115",
+ "layout": "russian"
+}

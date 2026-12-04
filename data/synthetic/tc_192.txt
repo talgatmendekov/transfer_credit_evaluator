@@ -1,0 +1,15 @@
+University: Partner University B (SYNTHETIC)
+Course: CMP383 — Introduction to Calculus I
+ECTS: 4
+Total hours: 120
+Year of study: 1
+Topics:
+- advanced wireless networks in practice
+- basics of TCP and UDP
+- integrals in practice
+- network security fundamentals
+- applications of derivatives and applications
+
+Transcript entry:
+Grade: B
+Completed: 2017

@@ -1,0 +1,14 @@
+University: Partner University D (SYNTHETIC)
+Course: INF218 — World History
+ECTS: 4
+Total hours: 120
+Year of study: 2
+Topics:
+- decolonization and applications
+- ancient civilizations
+- introduction to world wars in practice
+- basics of the middle ages
+
+Transcript entry:
+Grade: 5
+Completed: 2023

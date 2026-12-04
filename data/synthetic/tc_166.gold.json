@@ -1,0 +1,34 @@
+{
+ "kind": "equivalent",
+ "target": "MATH201",
+ "gold_decision": "full",
+ "record": {
+  "university": "Partner University A",
+  "code": "CSE313",
+  "title": "Introduction to Linear Algebra",
+  "ects": 6,
+  "hours": 180,
+  "year_level": 2,
+  "topics": [
+   "advanced singular value decomposition",
+   "vector spaces",
+   "systems of linear equations concepts",
+   "eigenvalues and eigenvectors",
+   "orthogonality concepts",
+   "determinants in practice"
+  ],
+  "grade": "5",
+  "year_taken": 2026
+ },
+ "ru_title": "Линейная алгебра",
+ "ru_topics": [
+  "сингулярное разложение",
+  "векторные пространства",
+  "системы линейных уравнений",
+  "собственные значения и векторы",
+  "ортогональность",
+  "определители"
+ ],
+ "id": "tc_166",
+ "layout": "russian"
+}
